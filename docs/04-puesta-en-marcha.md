@@ -60,3 +60,12 @@ Son un punto de partida prudente. Manda lo que indique el fabricante de la fresa
 | Entrada | En rampa, nunca en picada |
 
 Si el canto sale quemado, el avance es bajo para esas vueltas. Si vibra o se frena, bajen la profundidad.
+
+No pasen de 5000 mm/min con dos pasadas, y cambien la fresa antes de que se gaste: gastada, hace más del doble de fuerza. Los 3000 mm/min son para empezar. Para producir conviene subir, porque muy lento calienta el canto.
+
+## Límites de velocidad
+
+| Eje | Movimiento rápido | Aceleración |
+| --- | --- | --- |
+| Largo y ancho | 10 m/min | 1 m/s² |
+| Vertical | 3 m/min | 0,5 m/s² |

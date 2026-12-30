@@ -33,6 +33,25 @@ Una persona de 90 kg apoyada en un travesaño dio 2,5 contra 2, pero el programa
 | Poste | 2200 N a 1,3 m | 1,84, sin aprobar del todo. Cede 25 mm | 1,5 |
 | Travesaño | 900 N | 2,79, sin aprobar del todo | 2 |
 
+## La máquina trabajando, simulado
+
+**Hay que corregir:**
+
+- **Aspiración:** una de 1,5 kW se queda corta. Hace falta una de 2,2 kW, monofásica.
+- **Parada de emergencia:** hay que cortar los 36 V de los motores, no solo los 220 V, porque las fuentes siguen cargadas un instante.
+- **Alarmas:** si se apaga uno de los dos motores del puente, el otro sigue y el puente se tuerce. La alarma de cualquier motor tiene que parar todo.
+- **Puentes que sostienen las piezas:** los de 6 x 3 mm son chicos. Van de 10 x 5 mm.
+
+**Alcanza, estimado:**
+
+| Qué | Resultado |
+| --- | --- |
+| Empuje de los motores al cortar | De 3 a 5 veces lo necesario |
+| Distancia de frenado | 6 mm con rampa a 5 m/min y 28 mm a 15 m/min |
+| Freno del eje vertical | 11 veces el peso del cabezal |
+| Motor de la fresa, 10 mm de profundidad a 5000 mm/min | Usa 454 W con fresa nueva y 911 W gastada, de 1650 disponibles |
+| Consumo total | Unos 18 A cortando y hasta 35 A en el peor caso |
+
 ## Lo que no se puede saber sin probarlo
 
 - Si los anclajes aguantan en el piso real. Cada uno puede recibir de 11 a 15 kN de tiro: lo confirma el proveedor.
