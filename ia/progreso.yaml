@@ -1,0 +1,15 @@
+# Estado real de la fabricación. Se actualiza al final de cada jornada.
+diseno:
+  version: en revisión
+  apto_para_comprar: false
+  revision_por_persona_calificada: pendiente
+taller:
+  tension: 220 V monofásica
+  electricista: pendiente
+etapa_actual: 0
+etapas_terminadas: []
+# Una entrada por control: {fecha, etapa, que, esperado, medido, aprobado}
+mediciones: []
+# Una entrada por pieza comprada distinta del modelo: {pieza, modelo, recibido, impacto}
+diferencias: []
+problemas_abiertos: []
