@@ -1,0 +1,53 @@
+{
+ "title": "Mordaza a 10 N·m",
+ "format": "5.163",
+ "target": 1.5,
+ "body": "mordaza_der_1",
+ "inputs": [
+  "mordaza_der_1.mass"
+ ],
+ "partMaterial": "6061-T6",
+ "madeFor": {
+  "loads": "source=d1jd780q2166136261;axis=z;parts=0ucv7,1,0 16nm1,3,0 1brny,1,0 1s0xs,6,0 216l2,1,0 399nh,1,0 4q9lt,1,0 63w56,8,0 6a79w,4,1 6d197,2,0 6pjqz,10,0 6skzx,2,0 6xjpr,4,0 753ig,8,0 af0xz,1,0 an07s,6,0 bimk7,2,0 eiz6e,2,2 eqo5k,16,0 fciym,10,0 fcuev,2,0 gn05u,4,0 hsw9t,1,0 i9wc4,8,0 id3xz,1,0 ivhjk,1,0 lihxj,2,0 ma1eo,3,0 mxjbk,6,0 mxoux,6,0 ncy7y,4,0 of9mu,1,0 ok1hq,1,0 pr4ua,4,0 pwlc2,2,0 pzrhm,2,0 q7bk7,4,0 qf5gz,195,1 ryfzs,1,0 s2t0u,3,0 sctin,1,0 sj77u,2,0 t4wkr,1,0 th8of,1,0 tr3vz,2,0 uh8lf,3,0 v9ffg,44,0 vqcza,1,0 x1c4z,1,0 xnkpn,1,0 xwjar,1,0 yud2a,4,0 yuhp3,15,0 z6ixy,1,0 zf9hb,4,0 zzpt5,1,0;6a79w:contact=-28,70,-28,20 -20,20,-20,20 0,67,0,0;eiz6e:contact=-28,70,45,45,70,70 -20,20,-20,-20,20,20 0,67,0,18,18,36;qf5gz:contact=-28,70,-6,6 -20,20,-6,6 0,67,0,67;qf5gz:material=Steel;mordaza_der_1.mass @ mordaza_der_1.mass:g1:228.9915 @ mordaza_der_1.mass=228.9915;6a79w:layout=1700000,642.8,960,-1575,93,98,40,67;making=mgin63;weighed=14wg50z,1y85q8;#=94kz5m",
+  "touches": "0=0.39;0:qf5gz=0.39;1=0;2=1;2:6a79w=1",
+  "strength": "formed=;settings=1o5yncp;layers=",
+  "answer": "source=dn0auf02166136261;axis=z;solid=4212191341;strength=3673184331;up=[0,0,1];asked=1592073508;seconds=1",
+  "edges": "hz657x=x -9~9 -28~58 middle max0:-3 min1:3,y -9~9 -20~20 middle min2:4.5 min3:-4.5|ranura concave [0,0,-1] from [-7.5,-4.5,52.16] to [-3,4.5,67] 0t7z-m3x4-156-llqh-@e0ny|ranura concave [0,0,-1] from [3,-4.5,52.53] to [7.5,4.5,67] 0t7z-10xk-156-oj61-@yabd|ranura flat [0,-1,0] from [-3,4.5,52.32] to [3,4.5,67] 0t7z-lpm3-99-@je6k|ranura flat [0,1,0] from [-3,-4.5,52.32] to [3,-4.5,67] 0t7z-lpm3-99-@dggt"
+ },
+ "partBox": [
+  [-28,-20,0],
+  [70,20,67]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Arandela",
+   "faces": [
+    "cuerpo flat [0,0,1] from [-28,-20,67] to [58,20,67] 0t7z-lpm3-97-@v1uk"
+   ],
+   "between": {
+    "x": ["-9 mm","9 mm"],
+    "y": ["-9 mm","9 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Placa",
+   "faces": [
+    "cuerpo flat [0,0,-1] from [45,-20,54] to [70,20,54] 0t7z-ndzl-100-v6ma-fqqk-@zbzz"
+   ],
+   "force": [0,0,"1613 N"],
+   "supports": false
+  },
+  {
+   "name": "Talón",
+   "faces": [
+    "cuerpo flat [0,0,-1] from [-28,-20,0] to [-12,20,0] 0t7z-kx01-100-v6ma-b5m1-@wvxm"
+   ],
+   "force": [0,0,"4637 N"],
+   "supports": false
+  }
+ ]
+}

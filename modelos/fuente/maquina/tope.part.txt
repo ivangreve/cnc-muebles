@@ -3,9 +3,13 @@ part "Tope de goma" {
   material "Rubber" (density: 1200 kg/m3)
   color "#3a3d41"
   bought
-  designation "Tope de goma 30x30 M8"
-  sketch s on xy { p = circle(d: 30 mm) }
-  goma = extrude(s, 30 mm)
-  blando = fillet(edges(goma.top, goma.sides), 4 mm)
+  designation "Tope de goma 50x40, dureza 60, espiga M10, con disco de acero en la punta"
+  // why: grande y blando, para frenar el puente aunque pegue en uno solo
+  sketch s on xy { p = circle(d: 50 mm) }
+  goma = extrude(s, 37 mm)
+  sketch d on goma.top { p = circle(d: 50 mm) }
+  // why: el disco reparte el canto de la placa, que mide 12,7 mm
+  disco = extrude(d, 3 mm)
+  color disco "#b4b9bf"
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

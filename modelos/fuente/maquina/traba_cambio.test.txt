@@ -1,0 +1,48 @@
+{
+ "title": "Fresa trabada, cambio",
+ "format": "5.163",
+ "target": 2,
+ "body": "eje_z.cambio",
+ "inputs": [
+  "eje_z.abrazadera.mass"
+ ],
+ "partMaterial": "S235 steel",
+ "madeFor": {
+  "loads": "source=d1jd780q2166136261;axis=z;parts=0ucv7,1,0 16nm1,3,0 1brny,1,0 1s0xs,6,0 216l2,1,0 399nh,1,0 4q9lt,1,0 63w56,8,0 6a79w,4,0 6d197,2,0 6pjqz,10,0 6skzx,2,0 6xjpr,4,0 753ig,8,0 af0xz,1,0 an07s,6,0 bimk7,2,0 eiz6e,2,0 eqo5k,16,0 fciym,11,0 fcuev,2,0 gn05u,4,0 hsw9t,1,0 i9wc4,8,0 id3xz,1,0 ivhjk,1,0 lihxj,2,0 ma1eo,3,0 mxjbk,6,0 mxoux,6,0 ncy7y,4,0 of9mu,1,0 ok1hq,1,1 pr4ua,4,0 pwlc2,2,0 pzrhm,2,2 q7bk7,4,0 qf5gz,195,8 ryfzs,1,0 s2t0u,3,0 sctin,1,0 sj77u,2,0 t4wkr,1,0 th8of,1,0 tr3vz,2,0 uh8lf,3,0 v9ffg,44,0 vqcza,1,0 x1c4z,1,0 xnkpn,1,1 xwjar,1,0 yud2a,4,0 yuhp3,15,0 z6ixy,1,0 zf9hb,4,0;ok1hq:contact=-100,100,-100,100 -98.1,-85.4,-85.4,-85.4 1005,1115,1005,1115;pzrhm:contact=-100,100,-76,68,-68,76 -98.1,-85.4,-98.1,-98.1,-85.4,-85.4 1005,1115,1056,1056,1064,1064;qf5gz:contact=-100,100,-91,-91,-58,-58,46,46,79,79,-79,-79,-46,-46,58,58,91,91 -98.1,-85.4,-98.1,-98.1,-98.1,-98.1,-98.1,-98.1,-98.1,-98.1,-87.3,-87.3,-87.3,-87.3,-85.4,-85.4,-85.4,-85.4 1005,1115,1014,1014,1029,1029,1079,1079,1094,1094,1026,1026,1041,1041,1091,1091,1106,1106;xnkpn:contact=-100,100,-65,65 -98.1,-85.4,-98.1,-98.1 1005,1115,1015,1105;qf5gz:material=Steel;eje_z.abrazadera.mass @ eje_z.abrazadera.mass:g1:2218.91 @ eje_z.abrazadera.mass=2218.91;qf5gz:layout=86500,1310.2,214.1,-202.5,679.9,200,12.7,110;xnkpn:layout=14600,0,0,-154.1,1060,200,12.7,110;making=42tpww;weighed=g0sojo,qhhciq;#=z0061p",
+  "touches": "0=1;0:qf5gz=1;1=1;1:qf5gz=0.94",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=1780105837;yield=235",
+  "answer": "source=d1jd780q2166136261;axis=z;solid=4055957388;strength=2506472245;up=[0,0,1];asked=1175815567;seconds=6",
+  "edges": "6k98s6=x 0~0 -55.4~55.4 middle min:-55.4 max:55.4,y -158.1~-158.1 -98.1~-85.4 near min:-98.1 min:-98.1,z 846~846 1031.6~1088.4 near min:1031.6 min:1031.6"
+ },
+ "partBox": [
+  [-100,-98.1,1005],
+  [100,-85.4,1115]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Tornillos",
+   "faces": [
+    "a_cambio hole [0,1,0] from [-89.5,-98.1,1015.5] to [-80.5,-85.4,1024.5] 0t7z-lbb2-314-0iqo-ngmf-@0eru",
+    "a_cambio hole [0,1,0] from [80.5,-98.1,1015.5] to [89.5,-85.4,1024.5] 0t7z-em1k-314-o449-79n6-@sxsx",
+    "a_cambio hole [0,1,0] from [-89.5,-98.1,1095.5] to [-80.5,-85.4,1104.5] 0t7z-c520-314-79n6-o449-@v024",
+    "a_cambio hole [0,1,0] from [80.5,-98.1,1095.5] to [89.5,-85.4,1104.5] 0t7z-nsam-314-ngmf-0iqo-@dufn"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Fresa",
+   "faces": [
+    "a_soporte hole [0,1,0] from [-55.4,-98.1,1031.6] to [-48.6,-85.4,1038.4] 0t7z-lbb2-314-xftv-zh99-@7arz",
+    "a_soporte hole [0,1,0] from [48.6,-98.1,1031.6] to [55.4,-85.4,1038.4] 0t7z-em1k-314-vamq-rcmw-@qryw",
+    "a_soporte hole [0,1,0] from [-55.4,-98.1,1081.6] to [-48.6,-85.4,1088.4] 0t7z-c520-314-rcmw-vamq-@aijx",
+    "a_soporte hole [0,1,0] from [48.6,-98.1,1081.6] to [55.4,-85.4,1088.4] 0t7z-nsam-314-zh99-xftv-@6wom"
+   ],
+   "through": [0,"-158.1 mm","846 mm"],
+   "force": [0,"500 N",0],
+   "supports": false
+  }
+ ]
+}

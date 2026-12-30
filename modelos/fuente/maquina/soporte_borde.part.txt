@@ -1,0 +1,24 @@
+partdown 3
+part "Soporte del borde del cabezal" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then bend then coat
+  or made by cnc_router then bend, material "6061-T6"
+  // why: de chapa y tomado del soporte del husillo; la zapata impresa no aguantaba el empujon
+  sketch s on yz { p = polygon([[-210.1 mm, 1102 mm], [-214.1 mm, 1102 mm], [-214.1 mm, 1016 mm], [-349 mm, 1016 mm], [-349 mm, 903 mm], [-345 mm, 903 mm], [-345 mm, 1012 mm], [-210.1 mm, 1012 mm]]) }
+  cuerpo = extrude(s, 168 mm, both: true)
+  // Paso de la manguera de 100 mm
+  sketch v on xy(1016 mm) { p = rect(114 mm, 108 mm, center: [0, -274 mm], corner: 10 mm) }
+  ventana = cut(v, depth: 8 mm)
+  // Los 4 tornillos del soporte del husillo, y 2 del borde
+  sketch a on xz(214.1 mm) { p = repeat(circle(d: 9 mm), at: [[-52 mm, 1035 mm], [52 mm, 1035 mm], [-52 mm, 1085 mm], [52 mm, 1085 mm]]) }
+  a_husillo = cut(a, depth: 8 mm)
+  sketch b on xz(349 mm) { p = repeat(circle(d: 4.5 mm), at: [[-72 mm, 923 mm], [72 mm, 923 mm]]) }
+  a_borde = cut(b, depth: 8 mm)
+  // why: 3,2 mm de arandelas, para que el tornillo de 130 mm no toque la placa de atras
+  frame t1 = place(origin: [-52 mm, -217.3 mm, 1035 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame t2 = place(origin: [52 mm, -217.3 mm, 1035 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame t3 = place(origin: [-52 mm, -217.3 mm, 1085 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame t4 = place(origin: [52 mm, -217.3 mm, 1085 mm], z: [0, -1, 0], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

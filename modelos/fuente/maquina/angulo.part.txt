@@ -1,13 +1,14 @@
 partdown 3
 part "Angulo de bandeja" {
-  material "S235 steel" (density: 7850 kg/m3)
-  color "#8d939a"
-  bought
-  designation "Angulo 45x45x5 x 60 mm, 3 agujeros de 9 mm"
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then bend then coat
+  or bought
+  // why: brazo largo, para que la bandeja pase por afuera de las diagonales
   // Origen en el rincon de arriba, contra la pata
-  sketch s on xz { p = polygon([[0, 0], [45 mm, 0], [45 mm, -5 mm], [5 mm, -5 mm], [5 mm, -45 mm], [0, -45 mm]]) }
+  sketch s on xz { p = polygon([[0, 0], [95 mm, 0], [95 mm, -5 mm], [5 mm, -5 mm], [5 mm, -45 mm], [0, -45 mm]]) }
   cuerpo = extrude(s, 60 mm, both: true)
   a_pata = hole(cuerpo.left, at: [[-20 mm, -28 mm], [20 mm, -28 mm]], d: 9 mm)
-  a_bandeja = hole(cuerpo.top, at: [26 mm, 0], d: 9 mm)
+  a_bandeja = hole(cuerpo.top, at: [71 mm, 0], d: 9 mm)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -6,7 +6,7 @@
  "before": [
   {
    "title": "Medí el lugar y la electricidad",
-   "note": "Con su cerco ocupa unos 3,9 x 5,3 m. Sumá 3 m adelante para entrar las placas, y 1 m atrás para abrir el tablero.\nPiso firme y nivelado. Fijate que las vigas de 3,2 m pasen por la puerta.\nPreguntale a un electricista matriculado si tu conexión de 220 V aguanta máquina y aspiradora juntas: pueden ser 6 kW.",
+   "note": "Con su cerco ocupa unos 3,9 x 5,3 m. Sumá 3 m adelante para entrar las placas, y 1 m atrás para abrir el tablero.\nPiso firme y nivelado. Fijate que las vigas de 3,2 m pasen por la puerta.\nPreguntale a un electricista matriculado si tu conexión de 220 V aguanta máquina y aspiradora juntas: pueden ser 7 kW.",
    "do": {
     "tool": "tape_measure",
     "on": "wall"
@@ -104,6 +104,33 @@
    }
   },
   {
+   "name": "Ángulo de acero 40x40x4 mm, barra de 6 m",
+   "note": "Para las 6 diagonales. Sirve también el de 1 1/2 x 3/16 pulgadas.",
+   "size": [
+    "6000 mm",
+    "40 mm",
+    "40 mm"
+   ],
+   "color": "#8d939a",
+   "kerf": "3 mm",
+   "holdable": [
+    0,
+    0
+   ],
+   "pieces": [
+    "diagonal.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Cortá las 6 diagonales",
+    "note": "4 de un largo y 2 del otro, con las medidas del plano de corte. Limá las puntas: quedan a la altura de las piernas.",
+    "do": {
+     "tool": "chop_saw",
+     "on": "crosscuts"
+    }
+   }
+  },
+  {
    "name": "Tuercas T para ranura 8, M5",
    "note": "Guías, cremalleras, clips y paradas.",
    "count": 420
@@ -115,8 +142,8 @@
   },
   {
    "name": "Tuercas T para ranura 8, M8",
-   "note": "Placas, mordazas, bandejas y tablero. Las del cerco van en su lista.",
-   "count": 130
+   "note": "De acero, del tipo pesado. Placas, diagonales, mordazas, bandejas y tablero. Las del cerco van en su lista.",
+   "count": 150
   },
   {
    "name": "Tornillos Allen M5 x 20",
@@ -174,7 +201,7 @@
   {
    "name": "Tornillos M4 x 12 con tuerca autofrenante",
    "note": "Bordes sensibles.",
-   "count": 30
+   "count": 35
   },
   {
    "name": "Tornillos para madera 4 x 20",
@@ -182,7 +209,7 @@
    "count": 60
   },
   {
-   "name": "Tuercas M6 y M8, 10 de cada una"
+   "name": "Tuercas M6, M8 y M10, 10 de cada una"
   },
   {
    "name": "Arandelas M5, M6, M8 y M10",
@@ -216,7 +243,7 @@
   },
   {
    "name": "Driver de lazo cerrado para NEMA 23, 24 a 48 V",
-   "note": "Tipo CL57T, compatible con los motores que compres. Mejor todo como kit.",
+   "note": "Tipo CL57T, compatible con los motores que compres. Mejor todo como kit. Con salida de alarma.",
    "count": 4
   },
   {
@@ -251,7 +278,7 @@
   },
   {
    "name": "Relé de seguridad configurable, 24 V",
-   "note": "Con rearme manual, evaluador para bordes de 8k2 y función de habilitación de 3 posiciones. Entradas para 6 paradas, 2 trabas, 6 bordes y selector de modo. Comprá relé y bordes al mismo proveedor. Las trabas, la botonera y el mando colgante vienen con el cerco.",
+   "note": "Con rearme manual, evaluador para bordes de 8k2 y función de habilitación de 3 posiciones. Entradas para 6 paradas, 2 trabas, el pulsador «Zona libre», 7 bordes y selector de modo. Comprá relé y bordes al mismo proveedor. Las trabas, la botonera y el mando colgante vienen con el cerco.",
    "count": 1
   },
   {
@@ -265,12 +292,14 @@
    "count": 1
   },
   {
-   "name": "Contactor 40 A (AC-1), bobina 24 V CC, contactos guiados",
-   "count": 2
+   "name": "Contactor para corriente continua, 36 V CC y 30 A, bobina 24 V CC, contactos guiados",
+   "count": 2,
+   "note": "Tiene que decir que corta corriente continua: uno común de 220 V puede quedar pegado. Van en serie, entre las fuentes y los drivers."
   },
   {
    "name": "Relé 24 V para el freno",
-   "count": 1
+   "count": 1,
+   "note": "Con varistor para la bobina del freno, sin diodo común: el diodo lo demora."
   },
   {
    "name": "Llave general trabable, 40 A",
@@ -284,7 +313,7 @@
   },
   {
    "name": "Térmicas bipolares",
-   "note": "Una de 32 A para el variador, dos de 10 A y una de 16 A para la aspiradora. Las confirma el electricista."
+   "note": "Las elige el electricista: una para el variador, dos para las fuentes y una propia para la aspiradora, que aguante su arranque."
   },
   {
    "name": "Riel DIN, cablecanal, borneras, punteras y prensacables",
@@ -307,13 +336,13 @@
    "note": "20 m, con terminales de ojal."
   },
   {
-   "name": "Aspiradora de viruta 220 V monofásica, 1,5 kW o más",
-   "note": "Boca de 100 mm y filtro fino. Suma mucho un ciclón separador antes. Va afuera del cerco.",
+   "name": "Aspiradora de viruta 220 V monofásica, 2,2 kW",
+   "note": "Unos 2700 Pa y 2300 m³/h, boca de 100 mm y filtro fino. Una de 1,5 kW se queda corta. Va afuera del cerco, lo más cerca posible.",
    "count": 1
   },
   {
-   "name": "Manguera antiestática de 100 mm",
-   "note": "8 m, con alambre para la tierra y 4 abrazaderas. Llega hasta la boca del cerco."
+   "name": "Manguera antiestática de 100 mm, lisa por dentro",
+   "note": "Medí el recorrido y comprá lo justo, hasta 8 m. Con alambre para la tierra y 4 abrazaderas."
   },
   {
    "name": "Fresa de compresión de 6 mm, de repuesto",
@@ -362,6 +391,10 @@
   {
    "name": "Programas",
    "note": "FreeCAD para diseñar y generar cortes, y gSender o ioSender para manejar la máquina. Los tres son gratis. FreeCAD se maneja con Python, útil para automatizar pedidos."
+  },
+  {
+   "name": "Fijación de los 6 pies al piso",
+   "note": "La define quien conozca el piso. Cada pie: 500 N de costado, 2 agujeros de 11 mm."
   },
   {
    "name": "Tornillos fresados M10 x 30",
@@ -960,6 +993,35 @@
   },
   {
    "parts": [
+    "calce.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
     "bandera.part"
    ],
    "inputs": [
@@ -1021,6 +1083,70 @@
   },
   {
    "parts": [
+    "angulo.part"
+   ],
+   "inputs": [
+    "method = Laser and bend"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Chapa de 5 mm. Son 3.",
+     "outsourced": true,
+     "do": "none"
+    },
+    {
+     "title": "Pedí el plegado",
+     "note": "Con el mismo proveedor del láser.",
+     "outsourced": true,
+     "do": "none"
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Pintura en polvo, del mismo color.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "soporte_borde.part"
+   ],
+   "inputs": [
+    "method = Laser and bend"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Chapa de 4 mm.",
+     "outsourced": true,
+     "do": "none"
+    },
+    {
+     "title": "Pedí el plegado",
+     "note": "Con el mismo proveedor del láser.",
+     "outsourced": true,
+     "do": "none"
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Pintura en polvo, del mismo color.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
     "carenado.part"
    ],
    "inputs": [
@@ -1048,6 +1174,32 @@
       "tool": "spray_booth",
       "on": "all"
      }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "diagonal.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Agujereá las puntas",
+     "note": "2 agujeros de 9 mm en cada punta, centrados en el ala que apoya. La distancia entre ellos está en el plano: no es 40 mm justos, porque la barra va inclinada.",
+     "do": {
+      "tool": "drill",
+      "on": "a_ini + a_fin",
+      "in": "vise",
+      "up": "+z"
+     }
+    },
+    {
+     "title": "Pintalas",
+     "note": "Antióxido y esmalte. Dejá sin pintar donde apoya en la pata.",
+     "do": "none"
     }
    ]
   },
@@ -1168,7 +1320,7 @@
  "steps": [
   {
    "title": "Armá los pies de las 6 patas",
-   "note": "Atornillá cada placa a la punta roscada de la pata con 4 M10 x 25.\nEnroscá el pie M16 y dejá la contratuerca floja.",
+   "note": "Atornillá cada placa a la punta roscada de la pata con 4 M10 x 25.\nEnroscá el pie M20 y dejá la contratuerca floja.",
    "moves": [
     {
      "add": "base_der_1",
@@ -1493,7 +1645,7 @@
   },
   {
    "title": "Atornillá las placas de esquina de adelante",
-   "note": "Antes, poné el tope de goma con su tuerca M8.\n4 M10 x 25 a la punta de la viga y 8 M8 con tuerca T. Las de atrás van después: por ahí entran los patines.",
+   "note": "Antes, poné el tope de goma con su tuerca M10: sin él, el puente pega contra acero.\n4 M10 x 35 a la punta de la viga y M8 x 25 con tuerca T. A la derecha dejá libres los 2 agujeros en pendiente: van con la diagonal.\nLas de atrás van después: por ahí entran los patines.",
    "moves": [
     {
      "add": "tope_del_der",
@@ -1531,6 +1683,11 @@
      "from": "-y"
     },
     {
+     "add": "t8d_del_izq",
+     "on": "esquina_del_izq",
+     "from": "-y"
+    },
+    {
      "add": "t10_del_izq",
      "on": "esquina_del_izq",
      "from": "-y"
@@ -1543,7 +1700,7 @@
   },
   {
    "title": "Nivelá y escuadrá la mesa",
-   "note": "De esto depende la precisión de toda la máquina.\n1. Nivelá con los pies: las dos vigas a la misma altura, sin torsión. Cruzá dos hilos entre esquinas: tienen que apenas tocarse en el centro.\n2. Medí las dos diagonales por arriba. Que difieran menos de 1 mm.\n3. Recién ahí apretá todo: M8 a 20 N·m, M10 a 35 N·m, y las contratuercas de los pies.",
+   "note": "De esto depende la precisión de toda la máquina.\n1. Nivelá con los pies: las dos vigas a la misma altura, sin torsión. Cruzá dos hilos entre esquinas: tienen que apenas tocarse en el centro.\n2. Medí las dos diagonales por arriba. Que difieran menos de 1 mm.\n3. Recién ahí apretá todo: M8 con tuerca T a 10 N·m, M10 a 35 N·m, y las contratuercas de los pies.",
    "do": [
     {
      "tool": "level",
@@ -1654,7 +1811,7 @@
   },
   {
    "title": "Cerrá con las placas de atrás",
-   "note": "Igual que adelante, con sus topes. Volvé a medir las diagonales.",
+   "note": "Igual que adelante, con sus topes. Acá los 2 agujeros libres quedan del lado izquierdo. Volvé a medir las diagonales.",
    "moves": [
     {
      "add": "tope_tras_der",
@@ -1668,6 +1825,11 @@
     },
     {
      "add": "t8_tras_der",
+     "on": "esquina_tras_der",
+     "from": "+y"
+    },
+    {
+     "add": "t8d_tras_der",
      "on": "esquina_tras_der",
      "from": "+y"
     },
@@ -1701,6 +1863,129 @@
     "tool": "hex_key",
     "on": "joints"
    }
+  },
+  {
+   "title": "Atornillá las 6 diagonales",
+   "note": "Sin ellas la mesa se bambolea cada vez que frena el puente.\nCon la mesa ya nivelada y a escuadra. Las 4 de los costados, con M8 x 14. Las de adelante y atrás, con M8 x 30: abajo llevan el calce de 16 mm, arriba pasan por la placa de esquina.\nTodas con tuerca T, a 10 N·m. Volvé a medir las dos diagonales de la mesa: que sigan iguales.",
+   "moves": [
+    {
+     "add": "diag_der_1",
+     "on": "pata_der_1",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "t_diag_der_1_a",
+      "t_diag_der_1_b",
+      "t_diag_der_1_c",
+      "t_diag_der_1_d"
+     ],
+     "on": "diag_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "diag_der_2",
+     "on": "pata_der_2",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "t_diag_der_2_a",
+      "t_diag_der_2_b",
+      "t_diag_der_2_c",
+      "t_diag_der_2_d"
+     ],
+     "on": "diag_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "diag_izq_1",
+     "on": "pata_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "t_diag_izq_1_a",
+      "t_diag_izq_1_b",
+      "t_diag_izq_1_c",
+      "t_diag_izq_1_d"
+     ],
+     "on": "diag_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "diag_izq_2",
+     "on": "pata_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "t_diag_izq_2_a",
+      "t_diag_izq_2_b",
+      "t_diag_izq_2_c",
+      "t_diag_izq_2_d"
+     ],
+     "on": "diag_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "calce_del",
+     "on": "pata_izq_1",
+     "from": "-y"
+    },
+    {
+     "add": "diag_del",
+     "on": "calce_del",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "t_diag_del_a",
+      "t_diag_del_b",
+      "t_diag_del_c",
+      "t_diag_del_d"
+     ],
+     "on": "diag_del",
+     "from": "-y"
+    },
+    {
+     "add": "calce_tras",
+     "on": "pata_der_3",
+     "from": "+y"
+    },
+    {
+     "add": "diag_tras",
+     "on": "calce_tras",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "t_diag_tras_a",
+      "t_diag_tras_b",
+      "t_diag_tras_c",
+      "t_diag_tras_d"
+     ],
+     "on": "diag_tras",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Fijá los 6 pies al piso",
+   "note": "Sin fijar, una frenada fuerte puede correr la máquina.\nCada pie trae 2 agujeros de 11 mm. La fijación la elige quien conozca ese piso: cada pie tiene que aguantar 500 N de costado, y entre todos 2500 N.\nFijate antes que no pasen caños ni cables. Después, volvé a controlar el nivel.",
+   "do": "none",
+   "show": [
+    "pie_der_1",
+    "pie_der_2",
+    "pie_der_3",
+    "pie_izq_1",
+    "pie_izq_2",
+    "pie_izq_3"
+   ]
   },
   {
    "title": "Colocá la cama de MDF",
@@ -2148,7 +2433,7 @@
   },
   {
    "title": "Montá el cabezal de fresado",
-   "note": "Todo el conjunto se cambia con 4 tornillos: los 2 pernos lo vuelven a su lugar.\nSoporte a la placa naranja con 4 M8 x 120. Metelo sobre los pernos y apretá 4 M8 x 25.\nHusillo desde arriba. Apretá el soporte parejo y sin forzar: si se deforma, se traban los rulemanes.\nPara cambiar el cabezal o la fresa, siempre: llave general cortada con candado, y el cabezal trabado. Subilo a 165 mm, sacá la chaveta y empujá el perno amarillo hasta que asome por la placa de adelante. Al terminar, sacalo, poné la chaveta y recién ahí el candado.",
+   "note": "Todo el conjunto se cambia con 4 tornillos: los 2 pernos lo vuelven a su lugar.\nSoporte del husillo y chapa del borde sensible a la placa naranja, juntos, con 4 M8 x 130 y dos arandelas en cada uno. Con uno más largo, la punta toca atrás.\nBorde sensible a la chapa, con 2 M4 x 12. Metelo sobre los pernos y apretá 4 M8 x 25.\nHusillo desde arriba. Apretá el soporte parejo y sin forzar: si se deforma, se traban los rulemanes.\nPara cambiar el cabezal o la fresa, siempre: llave general cortada con candado, y el cabezal trabado. Subilo a 165 mm, sacá la chaveta y empujá el perno amarillo hasta que asome por la placa de adelante. Al terminar, sacalo, poné la chaveta y recién ahí el candado.",
    "moves": [
     {
      "add": "eje_z.abrazadera",
@@ -2156,8 +2441,23 @@
      "from": "-y"
     },
     {
-     "add": "eje_z.t_abrazadera",
+     "add": "eje_z.soporte_borde",
      "on": "eje_z.abrazadera",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "eje_z.t_abrazadera_1",
+      "eje_z.t_abrazadera_2",
+      "eje_z.t_abrazadera_3",
+      "eje_z.t_abrazadera_4"
+     ],
+     "on": "eje_z.soporte_borde",
+     "from": "-y"
+    },
+    {
+     "add": "eje_z.borde",
+     "on": "eje_z.soporte_borde",
      "from": "-y"
     },
     {
@@ -2188,7 +2488,7 @@
   },
   {
    "title": "Colocá la zapata de aspiración",
-   "note": "Un espárrago M6 x 20 en cada rosca de abajo del soporte, y ahí las varillas.\nZapata con 2 M6 x 16. Pegá el cepillo en todo el borde: tiene que rozar la placa.\nGuía de manguera arriba, con 2 M5 x 20.\nLa aspiradora va afuera del cerco. La manguera sale por la boca metálica del panel de atrás, arriba a la izquierda: dejale largo para todo el recorrido.",
+   "note": "Un espárrago M6 x 20 en cada rosca de abajo del soporte, y ahí las varillas.\nZapata desde el costado, por debajo de la chapa, con 2 M6 x 16. Pegá el cepillo en todo el borde: tiene que rozar la placa.\nGuía de manguera arriba, con 2 M5 x 20.\nLa aspiradora va afuera del cerco. La manguera sale por la boca metálica del panel de atrás, arriba a la izquierda: que llegue a las cuatro esquinas de la mesa, y ni un metro más: cada metro de más le quita aire.",
    "moves": [
     {
      "add": [
@@ -2201,7 +2501,7 @@
     {
      "add": "eje_z.zapata",
      "on": "eje_z.varilla_der",
-     "from": "-y",
+     "from": "-x",
      "slide": [
       0,
       0,
@@ -2271,7 +2571,7 @@
   },
   {
    "title": "Colgá paradas, bandejas y clips",
-   "note": "4 paradas de emergencia en la mesa, dos adelante y dos atrás: M5 x 16 con tuerca T.\nBandeja del largo: 3 ángulos a las patas izquierdas, con M8 x 16. Bandeja del puente: 4 M8 arriba de la viga de atrás.\n6 clips impresos en el larguero izquierdo, para los cables fijos.",
+   "note": "4 paradas de emergencia en la mesa, dos adelante y dos atrás, y el pulsador azul «Zona libre» atrás: M5 x 16 con tuerca T.\nLa bandeja del largo pasa por afuera de las diagonales: 3 ángulos a las patas izquierdas, con M8 x 16. Bandeja del puente: 4 M8 arriba de la viga de atrás.\n6 clips impresos en el larguero izquierdo, para los cables fijos.",
    "moves": [
     {
      "add": [
@@ -2286,6 +2586,11 @@
       "parada_tras_der",
       "parada_tras_izq"
      ],
+     "on": "travesano_9",
+     "from": "+y"
+    },
+    {
+     "add": "acuse",
      "on": "travesano_9",
      "from": "+y"
     },
@@ -2466,7 +2771,7 @@
   },
   {
    "title": "Encargá el tablero a un electricista",
-   "note": "Los 220 V pueden matar: esta parte la hace un electricista matriculado, incluida la línea nueva hasta la pared.\nOrden: llave general trabable, diferencial, térmica propia para el variador y otra para las fuentes. La aspiradora va en una línea aparte.\nEl diferencial tiene que ser del tipo que pida el manual del variador: uno común puede no actuar o saltar solo.\nTierra en estrella a mesa, puente, cabezal, motor, tablero, manguera de aspiración, y marco, puertas y boca de manguera del cerco.\nMostrale también el paso siguiente.",
+   "note": "Los 220 V pueden matar: esta parte la hace un electricista matriculado, incluida la línea nueva hasta la pared.\nOrden: llave general trabable, diferencial, térmica propia para el variador y otra para las fuentes. La aspiradora va en una línea aparte, con su propia térmica: al arrancar pide varias veces su corriente normal, y eso lo calcula el electricista.\nEl diferencial tiene que ser del tipo que pida el manual del variador: uno común puede no actuar o saltar solo.\nTierra en estrella a mesa, puente, cabezal, motor, tablero, manguera de aspiración, y marco, puertas y boca de manguera del cerco.\nMostrale también el paso siguiente.",
    "do": {
     "tool": "screwdriver",
     "on": "tablero.puerta.back"
@@ -2475,7 +2780,7 @@
   },
   {
    "title": "Armá el circuito de parada",
-   "note": "De este circuito depende que la máquina pare: que lo haga y lo pruebe alguien con experiencia en seguridad de máquinas.\nDos canales. Las paradas en serie, con un contacto NC en cada canal, van al relé de seguridad. Los bordes sensibles van a su entrada propia, según el manual del relé.\nEl cerco es parte de este circuito, no un agregado: sumá las dos trabas de su puerta y la parada de la botonera, cada una con sus dos canales. Los bordes son de 8k2.\nLas trabas solo sueltan cuando un detector de velocidad cero confirma que el husillo paró. Nunca por tiempo.\nEl relé corta dos contactores en serie, que alimentan las fuentes de los motores. Al husillo le ordena frenar y después le corta la fuerza por la entrada STO del variador, con sus dos canales. La entrada de paro común no alcanza.\nEl relé también corta la alimentación del freno vertical: sin corriente, el freno traba.\nPara ajustar con la puerta abierta: selector con llave en modo ajuste y mando colgante. Solo mueve con la habilitación apretada a medias y una tecla mantenida, a 2 m/min como máximo, con el husillo siempre cortado. Que la velocidad la limite y vigile el circuito de seguridad, no solo el programa.\nAvisá también a la controladora, pero nunca uses solo el software para parar.\nRearme con botón: soltar una parada no puede hacer arrancar nada.",
+   "note": "De este circuito depende que la máquina pare: que lo haga y lo pruebe alguien con experiencia en seguridad de máquinas.\nDos canales. Las paradas en serie, con un contacto NC en cada canal, van al relé de seguridad. Los bordes sensibles van a su entrada propia, según el manual del relé.\nEl cerco es parte de este circuito, no un agregado: sumá las dos trabas de su puerta y la parada de la botonera, cada una con sus dos canales. Los bordes son de 8k2.\nLas trabas solo sueltan cuando un detector de velocidad cero confirma que el husillo paró. Nunca por tiempo.\nEl relé corta los 36 V entre las fuentes y los drivers, con dos contactores en serie aptos para corriente continua. No alcanza con cortar los 220 V: las fuentes quedan cargadas y los motores siguen empujando un momento. Al husillo le ordena frenar y después le corta la fuerza por la entrada STO del variador, con sus dos canales. La entrada de paro común no alcanza.\nEl relé también corta la alimentación del freno vertical: sin corriente, el freno traba. Que la bobina no lleve un diodo común en paralelo, porque lo demora: va un varistor, el que indique el fabricante.\nPara ajustar con la puerta abierta: selector con llave en modo ajuste y mando colgante. Solo mueve con la habilitación apretada a medias y una tecla mantenida, a 2 m/min como máximo, con el husillo siempre cortado. Que la velocidad la limite y vigile el circuito de seguridad, no solo el programa.\nAvisá también a la controladora, pero nunca uses solo el software para parar.\nRearme en dos pasos, para que nadie quede adentro: con la puerta abierta, una persona da toda la vuelta a la máquina y aprieta «Zona libre», atrás. Sale, cierra, y tiene 30 segundos para rearmar en la botonera. Si no, o si se abre la puerta, empieza de nuevo.\nAntes de cada arranque, la sirena suena 5 segundos. Soltar una parada no puede hacer arrancar nada.",
    "show": [
     "parada_del_der",
     "parada_del_izq",
@@ -2486,7 +2791,7 @@
   },
   {
    "title": "Conectá motores, sensores y husillo",
-   "note": "4 drivers a 36 V: corriente según la placa de cada motor, 1600 pulsos por vuelta en todos.\nLos dos motores del puente van a salidas separadas, cada uno con su sensor. Freno del eje vertical a 24 V, por un relé que lo suelta solo con los drivers listos y que recibe corriente a través del relé de seguridad.\nSensores PNP NC a 24 V.\nVariador: 220 V, 400 Hz máximo, 120 Hz mínimo, y la corriente de la placa del husillo. Hacelo antes de prenderlo: con los valores de fábrica se quema.\nInterruptor de flujo a una entrada de la controladora: si falta aire 2 segundos, detiene el avance, sube el cabezal y para el husillo. Que tampoco deje arrancar un corte sin aspiración.\nNunca desconectes el husillo con el variador encendido.",
+   "note": "4 drivers a 36 V, 1600 pulsos por vuelta. Corriente: la de la placa en los tres motores horizontales; en el vertical, 35 %, para que una fresa clavada no empuje con toda la fuerza.\nLas alarmas de los 4 drivers van unidas: con que falle uno, tienen que parar todos los ejes y el husillo. Si no, el puente se cruza.\nLos dos motores del puente van a salidas separadas, cada uno con su sensor. Freno del eje vertical a 24 V, por un relé que lo suelta solo con los drivers listos y que recibe corriente a través del relé de seguridad.\nSensores PNP NC a 24 V.\nVariador: 220 V, 400 Hz máximo, 120 Hz mínimo, y la corriente de la placa del husillo. Hacelo antes de prenderlo: con los valores de fábrica se quema.\nInterruptor de flujo a una entrada de la controladora: regulado para saltar cerca de 18 m/s; si falta aire 2 segundos, detiene el avance, sube el cabezal y para el husillo. Que tampoco deje arrancar un corte sin aspiración.\nNunca desconectes el husillo con el variador encendido.",
    "show": [
     "puente.motor_der",
     "puente.motor_izq",
@@ -2498,7 +2803,7 @@
   },
   {
    "title": "Probá las paradas sin fresa",
-   "note": "Con el cerco armado y cerrado, y nadie adentro mientras algo se mueve. No sigas si algo falla.\nPrimero, todo quieto y con el movimiento bloqueado por el especialista: apretá las 4 paradas de la mesa, de a una, y mirá en el tablero que caiga el relé de seguridad. Nunca las pruebes desde adentro con el puente andando.\nDespués, desde afuera, sin fresa y a baja velocidad: la parada de la botonera, cada puerta y cada uno de los 6 bordes. Los bordes, con un bloque de espuma que dejaste antes en el recorrido.\nEn marcha, las puertas no se tienen que poder abrir. Con una abierta, nada arranca.\nCada vez: los motores quedan sin fuerza, el husillo frena, el cabezal no cae, y nada arranca solo al soltar. El especialista desconecta un cable de cada circuito: también tiene que parar.\nModo ajuste: soltá la habilitación y después apretala a fondo. En los dos casos tiene que parar, y el husillo no puede girar en ese modo.\nApagá la aspiradora con un corte en el aire, sin fresa: la máquina tiene que detenerse.\nRepetí esta prueba todas las semanas, en el mismo orden.",
+   "note": "Con el cerco armado y cerrado, y nadie adentro mientras algo se mueve. No sigas si algo falla.\nPrimero, todo quieto y con el movimiento bloqueado por el especialista: apretá las 4 paradas de la mesa, de a una, y mirá en el tablero que caiga el relé de seguridad. Nunca las pruebes desde adentro con el puente andando.\nDespués, desde afuera, sin fresa y a baja velocidad: la parada de la botonera, cada puerta y cada uno de los 7 bordes, incluido el del cabezal. Los bordes, con un bloque de espuma que dejaste antes en el recorrido.\nEn marcha, las puertas no se tienen que poder abrir. Con una abierta, nada arranca.\nCada vez: los motores quedan sin fuerza, el husillo frena, el cabezal no cae, y nada arranca solo al soltar. El especialista desconecta un cable de cada circuito: también tiene que parar.\nRearme: tratá de rearmar afuera sin haber apretado «Zona libre». No tiene que poder.\nCon la fuerza de un driver cortada por el especialista, los otros tres tienen que parar con él.\nModo ajuste: soltá la habilitación y después apretala a fondo. En los dos casos tiene que parar, y el husillo no puede girar en ese modo.\nApagá la aspiradora con un corte en el aire, sin fresa: la máquina tiene que detenerse.\nRepetí esta prueba todas las semanas, en el mismo orden.",
    "do": {
     "tool": "hand",
     "on": "parada_del_der.hongo.top"
@@ -2509,7 +2814,7 @@
   },
   {
    "title": "Verificá sentido y medida de los ejes",
-   "note": "Con el puente en el medio, movelo de a 1 mm. Si los dos motores no van para el mismo lado, pará ya: invertí uno.\nPulsos por mm con 1600 por vuelta: largo y ancho 84,88; vertical 320.\nMové 2000 mm, abrí la puerta para cortar los motores, medí con cinta y corregí: valor nuevo = valor x pedido / medido.\nLímites por software: 2780 de largo, 1850 de ancho y 170 de alto.",
+   "note": "Con el puente en el medio, movelo de a 1 mm. Si los dos motores no van para el mismo lado, pará ya: invertí uno.\nPulsos por mm con 1600 por vuelta: largo y ancho 84,88; vertical 320.\nMové 2000 mm, abrí la puerta para cortar los motores, medí con cinta y corregí: valor nuevo = valor x pedido / medido.\nLímites por software: 2780 de largo, 1850 de ancho y 170 de alto.\nVelocidades máximas en la controladora: 10 m/min y 1 m/s² en largo y ancho; 3 m/min y 0,5 m/s² en el vertical. No pases nunca de 15 m/min: los topes se calcularon hasta ahí.",
    "do": {
     "tool": "tape_measure",
     "on": "cama_2.placa.top",
@@ -2559,7 +2864,7 @@
   },
   {
    "title": "Hacé el primer corte en MDF",
-   "note": "Una fresa rota o una pieza suelta sale despedida: todos fuera del cerco, con anteojos y protección auditiva. Antes de rearmar, mirá que no quede nadie adentro.\n11 mordazas bien apretadas, que pisan 25 mm de placa. En el programa, dejá 40 mm de borde sin cortar y marcalas como zona prohibida. Las piezas, con puentes de 6 x 3 mm para que no se suelten.\nCompresión de 6 mm: 18000 rpm, 3000 mm/min, dos pasadas; la primera de 10 mm. Aspiración siempre prendida.\nCortá un cuadrado de 500 mm y medilo: buscá menos de 0,3 mm de error.",
+   "note": "Una fresa rota o una pieza suelta sale despedida: todos fuera del cerco, con anteojos y protección auditiva. Antes de rearmar, mirá que no quede nadie adentro.\n11 mordazas a 10 N·m, no más: la mordaza se dobla. Pisan 25 mm de placa. En el programa, dejá 40 mm de borde sin cortar y marcalas como zona prohibida. Cada pieza, con 4 puentes o más, de 10 x 5 mm, para que no se suelte. Las chicas, además, atornilladas a la cama en el sobrante. Entre pieza y pieza, 6 o 12 mm: con 8 queda una tira suelta que sale despedida.\nCompresión de 6 mm: 18000 rpm, 3000 mm/min, dos pasadas; la primera de 10 mm. Aspiración siempre prendida.\nCortá un cuadrado de 500 mm y medilo: buscá menos de 0,3 mm de error.",
    "moves": [
     {
      "add": "mordaza_der_1",
@@ -2679,14 +2984,14 @@
   },
   {
    "title": "Pasá a melamina y subí de a poco",
-   "note": "El polvo de MDP hace mal y se prende: aspiración, barbijo P2 y matafuego a mano. Nunca la dejes cortando sola.\nSubí de a 500 mm/min, hasta 5000, mirando el canto. Si quema, avanzá más rápido; si vibra, bajá.\nPara el armario: probá primero la ranura del LED, de 18 x 7 mm, en un recorte con el perfil.",
+   "note": "El polvo de MDP hace mal y se prende: aspiración, barbijo P2 y matafuego a mano. Nunca la dejes cortando sola.\nSiempre en dos pasadas. Subí de a 500 mm/min, hasta 5000 y no más, mirando el canto. Si quema, avanzá más rápido; si vibra, bajá.\nCambiá la fresa cuando el canto empiece a astillar o cambie el ruido: gastada empuja mucho más y puede soltar la pieza.\nPara el armario: probá primero la ranura del LED, de 18 x 7 mm, en un recorte con el perfil.",
    "show": [
     "cama_2"
    ]
   },
   {
    "title": "Mantenela con esta rutina",
-   "note": "Cada día: vaciar la aspiradora, limpiar guías y cremalleras, revisar la fresa.\nCada semana: probar paradas, bordes y puertas, revisar cables y mangueras.\nCada mes: grasa en patines y tornillo, aceite fino en cremalleras, ajuste de tornillos y diagonales.\nCortá la llave general y ponele candado antes de meter las manos.",
+   "note": "Cada día: vaciar la aspiradora, limpiar guías y cremalleras, revisar la fresa.\nCada semana: probar paradas, bordes y puertas, revisar cables y mangueras.\nCada mes: grasa en patines y tornillo, aceite fino en cremalleras, torque de las 6 diagonales y las placas de esquina, topes de goma sin grietas, y medidas en diagonal.\nCortá la llave general y ponele candado antes de meter las manos.",
    "show": [
     "tablero"
    ]

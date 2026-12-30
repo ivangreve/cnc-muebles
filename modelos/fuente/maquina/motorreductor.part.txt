@@ -3,7 +3,7 @@ part "Motor con reductor 5:1" {
   material "Aluminium and steel" (density: 5000 kg/m3)
   color "#b4b9bf"
   bought
-  designation "NEMA 23 lazo cerrado 3 Nm + planetario 5:1"
+  designation "NEMA 23 lazo cerrado 3 Nm + planetario 5:1 de precision, juego 5 arcmin o menos"
   // Reductor planetario
   sketch red on xy { p = rect(57 mm, 57 mm, corner: 5 mm) }
   reductor = extrude(red, 60 mm)

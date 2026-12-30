@@ -1,0 +1,44 @@
+{
+ "title": "Golpe en el borde del cabezal",
+ "format": "5.163",
+ "target": 1.5,
+ "maxDeflection": "4 mm",
+ "body": "eje_z.soporte_borde",
+ "inputs": [
+  "eje_z.borde.mass"
+ ],
+ "partMaterial": "S235 steel",
+ "madeFor": {
+  "loads": "source=d1jd780q2166136261;axis=z;parts=0ucv7,1,1 16nm1,3,0 1brny,1,0 1s0xs,6,0 216l2,1,0 399nh,1,0 4q9lt,1,0 63w56,8,0 6a79w,4,0 6d197,2,0 6pjqz,10,0 6skzx,2,0 6xjpr,4,0 753ig,8,0 af0xz,1,0 an07s,6,0 bimk7,2,0 eiz6e,2,0 eqo5k,16,0 fciym,11,0 fcuev,2,0 gn05u,4,0 hsw9t,1,0 i9wc4,8,0 id3xz,1,1 ivhjk,1,0 lihxj,2,0 ma1eo,3,0 mxjbk,6,0 mxoux,6,0 ncy7y,4,0 of9mu,1,0 ok1hq,1,0 pr4ua,4,0 pwlc2,2,0 pzrhm,2,0 q7bk7,4,0 qf5gz,195,4 ryfzs,1,0 s2t0u,3,0 sctin,1,0 sj77u,2,0 t4wkr,1,0 th8of,1,0 tr3vz,2,0 uh8lf,3,0 v9ffg,44,0 vqcza,1,0 xnkpn,1,1 xwjar,1,0 yud2a,4,0 yuhp3,15,0 z6ixy,1,1 zf9hb,4,0 zzpt5,1,0;0ucv7:contact=-84,84,-84,84 -349,-210.1,-330,-210.1 903,1102,903,963;id3xz:contact=-84,84,-84,84 -349,-210.1,-349,-349 903,1102,905,941;qf5gz:contact=-84,84,-58,-58,46,46,-46,-46,58,58 -349,-210.1,-225.3,-225.3,-225.3,-225.3,-210.1,-210.1,-210.1,-210.1 903,1102,1029,1029,1079,1079,1041,1041,1091,1091;xnkpn:contact=-84,84,-65,65 -349,-210.1,-210.1,-210.1 903,1102,1015,1102;z6ixy:contact=-84,84,-84,84 -349,-210.1,-328,-210.1 903,1102,903,903;qf5gz:material=Steel;xnkpn:material=Aluminium;eje_z.borde.mass @ eje_z.borde.mass:g1:44.89182 @ eje_z.borde.mass=44.89182;id3xz:layout=6050,0,0,-361.5,923,168,138.9,199;making=42tpww;weighed=142543y,qhhciq;#=11o24kw",
+  "touches": "0=1;0:qf5gz=1;0:xnkpn=0.37;1=0.34;1:id3xz=0.34",
+  "strength": "formed=bend;settings=1o5yncp;layers=;figures=1780105837;yield=235",
+  "answer": "source=d1jd780q2166136261;axis=z;solid=3867097405;strength=2506472245;up=[0,0,1];asked=1053004144;seconds=5"
+ },
+ "partBox": [
+  [-84,-349,903],
+  [84,-210.1,1102]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Tornillos",
+   "faces": [
+    "a_husillo hole [0,1,0] from [-56.5,-214.1,1030.5] to [-47.5,-210.1,1039.5] 0t7z-lbb2-139-xftv-zh99-@qus0",
+    "a_husillo hole [0,1,0] from [-56.5,-214.1,1080.5] to [-47.5,-210.1,1089.5] 0t7z-c520-139-rcmw-vamq-@9xcm",
+    "a_husillo hole [0,1,0] from [47.5,-214.1,1030.5] to [56.5,-210.1,1039.5] 0t7z-em1k-139-vamq-rcmw-@cxtj",
+    "a_husillo hole [0,1,0] from [47.5,-214.1,1080.5] to [56.5,-210.1,1089.5] 0t7z-nsam-139-zh99-xftv-@d0vp"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Persona",
+   "faces": [
+    "cuerpo flat [0,-1,0] from [-84,-349,903] to [84,-349,1016] 0t7z-m3x4-100-u4le-@zbzz"
+   ],
+   "force": [0,"150 N",0],
+   "supports": false
+  }
+ ]
+}

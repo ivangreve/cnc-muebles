@@ -8,7 +8,7 @@ part "Placa de pie" {
   sketch s on xy { p = rect(80 mm, 80 mm, corner: 4 mm) }
   placa = extrude(s, 8 mm)
   a_puntas = hole(placa.bottom, at: grid(center: [0, 0], count: [2, 2], step: [40 mm, 40 mm]), d: 11 mm)
-  centro = hole(placa.top, at: [0, 0], thread: "M16")
+  centro = hole(placa.top, at: [0, 0], thread: "M20")
   frame t10 = axis(a_puntas, at: placa.bottom)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

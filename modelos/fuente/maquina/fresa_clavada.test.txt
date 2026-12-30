@@ -1,0 +1,78 @@
+{
+ "title": "Fresa clavada, cabezal",
+ "format": "5.163",
+ "target": 1.5,
+ "body": "cabezal.placa",
+ "inputs": [
+  "eje_z.placa.mass"
+ ],
+ "partMaterial": "S235 steel",
+ "madeFor": {
+  "loads": "source=d1jd780q2166136261;axis=z;parts=0ucv7,1,0 16nm1,3,0 1brny,1,0 1s0xs,6,0 216l2,1,0 399nh,1,1 4q9lt,1,1 63w56,8,2 6a79w,4,0 6d197,2,0 6pjqz,10,0 6skzx,2,0 6xjpr,4,0 753ig,8,0 af0xz,1,0 an07s,6,0 bimk7,2,0 eiz6e,2,0 eqo5k,16,4 fciym,11,0 fcuev,2,0 gn05u,4,0 hsw9t,1,0 i9wc4,8,0 id3xz,1,0 ivhjk,1,0 lihxj,2,0 ma1eo,3,0 mxjbk,6,0 mxoux,6,0 ncy7y,4,0 ok1hq,1,0 pr4ua,4,0 pwlc2,2,0 pzrhm,2,0 q7bk7,4,0 qf5gz,195,4 ryfzs,1,1 s2t0u,3,0 sctin,1,1 sj77u,2,0 t4wkr,1,1 th8of,1,0 tr3vz,2,0 uh8lf,3,0 v9ffg,44,2 vqcza,1,0 x1c4z,1,0 xnkpn,1,0 xwjar,1,0 yud2a,4,0 yuhp3,15,0 z6ixy,1,0 zf9hb,4,0 zzpt5,1,0;399nh:contact=-100,100,-100,100 -42.7,-30,-42.7,-30 925,1372,1372,1372;4q9lt:contact=-100,100,-14.9,15 -42.7,-30,-42.7,-37.7 925,1372,1012,1372;63w56:contact=-100,100,-85,65,-65,85 -42.7,-30,-42.7,-42.7,-42.7,-42.7 925,1372,930,930,1360,1360;eqo5k:contact=-100,100,-98.8,-98.8,21.3,21.3,-21.3,-21.3,98.8,98.8 -42.7,-30,-30,-30,-30,-30,-30,-30,-30,-30 925,1372,998,998,1118,1118,1042,1042,1162,1162;qf5gz:contact=-100,100,-89.5,-49.5,40.5,80.5,-80.5,-40.5,49.5,89.5 -42.7,-30,-40.8,-40.8,-40.8,-40.8,-31.9,-31.9,-31.9,-31.9 925,1372,1354.7,1354.7,1354.7,1354.7,1372,1372,1372,1372;ryfzs:contact=-100,100,-80,80 -42.7,-30,-30,-30 925,1372,1190,1198;sctin:contact=-100,100,-60,-30 -42.7,-30,-42.7,-30 925,1372,1325,1355;t4wkr:contact=-100,100,-26,26 -42.7,-30,-42.7,-32.7 925,1372,1070,1110;v9ffg:contact=-100,100,-70,30,-30,70 -42.7,-30,-30,-30,-30,-30 925,1372,1198,1198,1278,1278;63w56:material=Bearing steel;eje_z.placa.mass @ eje_z.placa.mass:g1:5091.817 @ eje_z.placa.mass=5091.817;qf5gz:layout=86500,1310.2,214.1,-202.5,709.9,200,12.7,447;ok1hq:layout=52000,0,0,-79,1090,200,12.7,447;making=42tpww;weighed=1t02uhx,qhhciq;#=1jwb8nl",
+  "touches": "0=0.26;0:63w56=0.26;1=0.99;1:qf5gz=0.98;2=0;3=0.39",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=1780105837;yield=235",
+  "answer": "source=d1jd780q2166136261;axis=z;solid=761535775;strength=2506472245;up=[0,0,1];asked=2535669152;seconds=39",
+  "edges": "csoioz=x 0~0 -87.5~87.5 middle max0:-42.5 min1:42.5,y -52.7~-52.7 -38.85~-33.85 near min:-38.85 min:-38.85,z 1372~1372 1352~1372 near max:1372 max:1372|a_superior hole [0,0,-1] from [-47.5,-38.85,1352] to [-42.5,-33.85,1372] 0t7z-r8c9-314-dla1-i1w9-@wg3x|a_superior hole [0,0,-1] from [42.5,-38.85,1352] to [47.5,-33.85,1372] 0t7z-em1k-314-9hb2-zs2k-@fdq0"
+ },
+ "partBox": [
+  [-100,-42.7,925],
+  [100,-30,1372]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Patines",
+   "faces": [
+    "a_patines hole [0,-1,0] from [-46.75,-42.7,999.25] to [-37.25,-37.2,1008.75] 0t7z-p5zp-182-jbz2-4jbn-@o0va",
+    "a_patines hole [0,-1,0] from [-46.75,-42.7,1031.25] to [-37.25,-37.2,1040.75] 0t7z-ye2l-182-4jbn-jbz2-@8kk1",
+    "a_patines hole [0,-1,0] from [-46.75,-42.7,1119.25] to [-37.25,-37.2,1128.75] 0t7z-2bwy-182-olss-b8lo-@5jmw",
+    "a_patines hole [0,-1,0] from [-46.75,-42.7,1151.25] to [-37.25,-37.2,1160.75] 0t7z-evp5-182-b8lo-olss-@wcrv",
+    "a_patines hole [0,-1,0] from [-82.75,-42.7,999.25] to [-73.25,-37.2,1008.75] 0t7z-f42l-182-2ao6-h54b-@zxey",
+    "a_patines hole [0,-1,0] from [-82.75,-42.7,1031.25] to [-73.25,-37.2,1040.75] 0t7z-929h-182-h54b-2ao6-@r6l1",
+    "a_patines hole [0,-1,0] from [-82.75,-42.7,1119.25] to [-73.25,-37.2,1128.75] 0t7z-rl62-182-bmh0-aa04-@6fzg",
+    "a_patines hole [0,-1,0] from [-82.75,-42.7,1151.25] to [-73.25,-37.2,1160.75] 0t7z-4lo1-182-aa04-bmh0-@qia7",
+    "a_patines hole [0,-1,0] from [37.25,-42.7,999.25] to [46.75,-37.2,1008.75] 0t7z-9clm-182-3juh-jxq0-@37zy",
+    "a_patines hole [0,-1,0] from [37.25,-42.7,1031.25] to [46.75,-37.2,1040.75] 0t7z-n94i-182-jxq0-3juh-@rond",
+    "a_patines hole [0,-1,0] from [37.25,-42.7,1119.25] to [46.75,-37.2,1128.75] 0t7z-41iz-182-cvnb-38yb-@r4bn",
+    "a_patines hole [0,-1,0] from [37.25,-42.7,1151.25] to [46.75,-37.2,1160.75] 0t7z-h528-182-38yb-cvnb-@radc",
+    "a_patines hole [0,-1,0] from [73.25,-42.7,999.25] to [82.75,-37.2,1008.75] 0t7z-zfo1-182-y3vb-g6o6-@irk9",
+    "a_patines hole [0,-1,0] from [73.25,-42.7,1031.25] to [82.75,-37.2,1040.75] 0t7z-zsll-182-g6o6-y3vb-@uawu",
+    "a_patines hole [0,-1,0] from [73.25,-42.7,1119.25] to [82.75,-37.2,1128.75] 0t7z-nvtq-182-f9nd-vhbt-@he87",
+    "a_patines hole [0,-1,0] from [73.25,-42.7,1151.25] to [82.75,-37.2,1160.75] 0t7z-en0l-182-vhbt-f9nd-@wfms"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Tornillo",
+   "faces": [
+    "a_superior hole [0,0,-1] from [-87.5,-38.85,1352] to [-82.5,-33.85,1372] 0t7z-lbb2-314-zs2k-i1w9-@1pg6",
+    "a_superior hole [0,0,-1] from [-47.5,-38.85,1352] to [-42.5,-33.85,1372] 0t7z-r8c9-314-dla1-i1w9-@wg3x",
+    "a_superior hole [0,0,-1] from [42.5,-38.85,1352] to [47.5,-33.85,1372] 0t7z-em1k-314-9hb2-zs2k-@fdq0",
+    "a_superior hole [0,0,-1] from [82.5,-38.85,1352] to [87.5,-33.85,1372] 0t7z-xpmj-314-i1w9-zs2k-@64tr"
+   ],
+   "through": [0,"-52.7 mm","1372 mm"],
+   "force": [0,0,"3390 N"],
+   "supports": false
+  },
+  {
+   "name": "Guías abajo",
+   "faces": [
+    "a_guias hole [0,1,0] from [-77.1,-42.7,962.9] to [-72.9,-30,967.1] 0t7z-cs4x-314-xxph-r8fg-@whak",
+    "a_guias hole [0,1,0] from [72.9,-42.7,962.9] to [77.1,-30,967.1] 0t7z-a4e2-314-2eok-wetd-@ldt9"
+   ],
+   "force": [0,"-2100 N",0],
+   "supports": false
+  },
+  {
+   "name": "Guías arriba",
+   "faces": [
+    "a_guias hole [0,1,0] from [-77.1,-42.7,1142.9] to [-72.9,-30,1147.1] 0t7z-4upn-314-73xp-r8fg-@yh0h",
+    "a_guias hole [0,1,0] from [72.9,-42.7,1142.9] to [77.1,-30,1147.1] 0t7z-0lr4-314-s8po-wetd-@yysb"
+   ],
+   "force": [0,"2100 N",0],
+   "supports": false
+  }
+ ]
+}

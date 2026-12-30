@@ -2,58 +2,57 @@
 
 Todos son **estimaciones por computadora o cuentas a mano**. Nadie construyó ni probó esta máquina. "Margen" es cuántas veces más carga aguanta la pieza antes de empezar a deformarse para siempre.
 
-## Lo que falló en la máquina y se está corrigiendo
+## Máquina: resistencia
 
-| Qué | Carga | Resultado | Pedido | Arreglo en curso |
-| --- | --- | --- | --- | --- |
-| Placa de esquina que frena el puente al final del recorrido | 3700 N por tope | **Falla: 0,38** | 1,5 | Placa más gruesa y límite de velocidad |
-| Mesa, bamboleo | Vibra a unos 3,8 Hz | **Baila demasiado** | 10 Hz | Diagonales en los costados, adelante y atrás |
-| Prensa de la placa | Tornillo M8 a 20 N·m | **Falla por poco: 1,45** | 1,5 | Menos apriete o prensa más alta |
-| Pies sin anclar | 2000 N de los motores | **Sin margen** | — | Anclarlos al piso |
-
-## Máquina: lo que dio bien, estimado
-
-| Qué | Carga | Resultado | Pedido |
+| Qué | Carga | Margen | Pedido |
 | --- | --- | --- | --- |
-| Placa lateral del puente | 1000 N de costado | 5,9 | 3 |
-| Placa del cabezal | 3390 N, fresa clavada | 4,4 | 1,5 |
-| Placa superior del eje vertical | 3390 N | 3,6 | 1,5 |
-| Placa del husillo | 500 N, fresa trabada | 12,8 | 2 |
-| Placa de cambio de cabezal | 500 N, fresa trabada | 8,7 | 2 |
-| Movimiento de la punta de la fresa | 150 N de corte | 0,26 a 0,29 mm | 0,3 mm. Entra justo |
+| Placa de esquina, si el puente pega en un solo tope a 10 m/min | 5500 N | 1,77 | 1,5 |
+| Placa lateral del puente en ese golpe | 5500 N y la inercia | 8,7 | 1,5 |
+| Placa lateral del puente al frenar de costado | 500 N de costado y el peso | 5,9 | 3 |
+| Prensa de la placa, apretada a 10 N·m | 1613 N sobre la placa | 2,9 | 1,5 |
+| Placa del cabezal, fresa clavada | 3390 N | 4,4 | 1,5 |
+| Placa superior del eje vertical, fresa clavada | 3390 N | 3,5 | 1,5 |
+| Placa del husillo, fresa trabada | 500 N | 12,9 | 2 |
+| Placa de cambio de cabezal, fresa trabada | 500 N | 8,7 | 2 |
+| Soporte del borde sensible del cabezal | 150 N | 2,2 | 1,5 |
+| Una persona de 94 kg apoyada en un travesaño | 920 N | 2,5, **solo estimado, no aprobado** | 2 |
 
-Una persona de 90 kg apoyada en un travesaño dio 2,5 contra 2, pero el programa lo toma como estimación y no como aprobado.
+Los tornillos M8 con tuerca T van a **10 N·m**. A 15 N·m, en el peor caso, la ranura del perfil puede fallar.
 
-## Jaula
+## Máquina: rigidez
 
-| Qué | Carga | Resultado | Pedido |
-| --- | --- | --- | --- |
-| Base y anclajes | Una persona cae contra un poste, 2200 N a 1,3 m | 1,35 | 1,3 |
-| Alguien colgado de la puerta | 80 kg en la punta | 2,93 | 2 |
-| Poste | 2200 N a 1,3 m | 1,84, sin aprobar del todo. Cede 25 mm | 1,5 |
-| Travesaño | 900 N | 2,79, sin aprobar del todo | 2 |
+| Qué | Antes de reforzar | Ahora |
+| --- | --- | --- |
+| Vibración más baja de la mesa | 3,8 Hz | 10 Hz. **Justo en el mínimo que buscábamos**; con uniones flojas baja a 9 |
+| Bamboleo con 400 N a lo largo | 1,1 mm | 0,08 mm |
+| Bamboleo con 1000 N de costado | 2,1 mm | 0,4 mm |
+| Punta de la fresa con 150 N de corte | 0,26 a 0,29 mm | 0,17 a 0,22 mm |
 
-## La máquina trabajando, simulado
+Por eso importa revisar el apriete de las uniones todos los meses.
 
-**Hay que corregir:**
-
-- **Aspiración:** una de 1,5 kW se queda corta. Hace falta una de 2,2 kW, monofásica.
-- **Parada de emergencia:** hay que cortar los 36 V de los motores, no solo los 220 V, porque las fuentes siguen cargadas un instante.
-- **Alarmas:** si se apaga uno de los dos motores del puente, el otro sigue y el puente se tuerce. La alarma de cualquier motor tiene que parar todo.
-- **Puentes que sostienen las piezas:** los de 6 x 3 mm son chicos. Van de 10 x 5 mm.
-
-**Alcanza, estimado:**
+## Máquina: trabajando
 
 | Qué | Resultado |
 | --- | --- |
 | Empuje de los motores al cortar | De 3 a 5 veces lo necesario |
-| Distancia de frenado | 6 mm con rampa a 5 m/min y 28 mm a 15 m/min |
+| Distancia de frenado con rampa | 6 mm a 5 m/min y 28 mm a 15 m/min |
 | Freno del eje vertical | 11 veces el peso del cabezal |
 | Motor de la fresa, 10 mm de profundidad a 5000 mm/min | Usa 454 W con fresa nueva y 911 W gastada, de 1650 disponibles |
-| Consumo total | Unos 18 A cortando y hasta 35 A en el peor caso |
+| Consumo total | Unos 18 A cortando y hasta 35 A en el peor caso. Se calculó con la aspiradora de 1,5 kW; la de 2,2 kW suma unos 4 A |
 
-## Lo que no se puede saber sin probarlo
+## Jaula
 
-- Si los anclajes aguantan en el piso real. Cada uno puede recibir de 11 a 15 kN de tiro: lo confirma el proveedor.
+| Qué | Carga | Margen | Pedido |
+| --- | --- | --- | --- |
+| Base y anclajes | Una persona cae contra un poste, 2200 N a 1,3 m | 1,35 | 1,3 |
+| Alguien colgado de la puerta | 80 kg en la punta | 2,9 | 2 |
+| Poste | 2200 N a 1,3 m | 1,8, solo estimado. Cede 25 mm | 1,5 |
+| Travesaño | 900 N | 2,8, solo estimado | 2 |
+
+## Lo que no se puede saber sin construirla
+
+- La rigidez y la escuadra reales, y si vibra al cortar.
+- Cuánto tarda de verdad en parar.
+- Si los pies y los anclajes aguantan en el piso real. Los pies tienen que resistir 2500 N de costado entre los seis.
 - Si el policarbonato frena un pedazo de fresa.
-- Cuánto vibra la máquina armada y cómo queda el canto.
+- Choques con dos o tres ejes moviéndose a la vez: el programa no pudo dar una respuesta exacta.

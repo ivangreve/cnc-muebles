@@ -135,10 +135,6 @@
    "note": "Para 56 varillas M12 a 90 mm. Que el proveedor confirme 15 kN de tiro por varilla en tu piso. Con su pistola, cepillo y soplador."
   },
   {
-   "name": "Bisagras: confirmá 80 kg o más cada una",
-   "note": "El modelo muestra 3 por hoja. Con 80 kg por bisagra tienen margen si alguien se cuelga."
-  },
-  {
    "name": "Tuercas y arandelas M5",
    "count": 4,
    "note": "Boca de la manguera."

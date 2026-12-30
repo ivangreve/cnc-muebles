@@ -1,0 +1,66 @@
+{
+ "title": "Frenada de costado",
+ "format": "5.163",
+ "target": 3,
+ "maxDeflection": "0.5 mm",
+ "body": "puente.placa_der",
+ "inputs": [
+  "puente.viga_del.mass + puente.viga_tras.mass"
+ ],
+ "partMaterial": "S235 steel",
+ "madeFor": {
+  "loads": "source=d1jd780q2166136261;axis=z;parts=0ucv7,1,0 16nm1,3,1 1brny,1,0 1s0xs,6,0 216l2,1,0 399nh,1,0 4q9lt,1,0 63w56,8,0 6a79w,4,2 6d197,2,0 6pjqz,10,0 6skzx,2,0 6xjpr,4,0 753ig,8,0 af0xz,1,0 an07s,6,0 bimk7,1,0 eiz6e,2,0 eqo5k,16,4 fciym,11,0 fcuev,2,1 gn05u,4,0 hsw9t,1,0 i9wc4,8,0 id3xz,1,0 ivhjk,1,0 lihxj,2,1 ma1eo,3,0 mxjbk,6,0 mxoux,6,0 ncy7y,4,0 of9mu,1,0 ok1hq,1,0 pr4ua,4,0 pwlc2,2,0 pzrhm,2,0 q7bk7,4,0 qf5gz,195,24 ryfzs,1,0 s2t0u,3,0 sctin,1,0 sj77u,2,0 t4wkr,1,0 th8of,1,0 tr3vz,2,0 uh8lf,3,0 v9ffg,44,0 vqcza,1,0 x1c4z,1,0 xnkpn,1,0 xwjar,1,0 yud2a,4,1 yuhp3,15,0 z6ixy,1,0 zf9hb,4,0 zzpt5,1,0;16nm1:contact=1050,1062.7,1050,1062.7 -130,170,-8.5,48.5 640,1175,706.5,763.5;6a79w:contact=1050,1062.7,1050,1050,1050,1050 -130,170,0,80,80,160 640,1175,1000,1000,1160,1160;eqo5k:contact=1050,1062.7,1050,1050,1050,1050,1050,1050,1050,1050 -130,170,-123.8,-123.8,86.3,86.3,-46.3,-46.3,163.8,163.8 640,1175,652,652,772,772,696,696,816,816;fcuev:contact=1050,1062.7,1050,1050 -130,170,-45,-27 640,1175,1071,1089;lihxj:contact=1050,1062.7,1062.7,1062.7 -130,170,-122,162 640,1175,645,995;qf5gz:contact=1050,1062.7,1050,1050,1062.7,1062.7 -130,170,-106.7,35,45,147.5 640,1175,654.3,844.3,854.3,1147.5;yud2a:contact=1050,1062.7,1050,1062.7 -130,170,-105.9,-94.1 640,1175,729.1,740.9;qf5gz:material=Steel;lihxj:material=Sheet steel;puente.viga_del.mass + puente.viga_tras.mass @ puente.viga_del.mass:g1:31001.52 puente.viga_tras.mass:g1:31001.52 @ puente.viga_del.mass+puente.viga_tras.mass=62003.04;6a79w:layout=1700000,642.8,0,-125,907,12.7,300,535;qf5gz:layout=86500,1310.2,-35.9,-202.5,709.9,12.7,300,535;making=42tpww;weighed=19fiuse,1o5yncp;#=13b0fqm",
+  "touches": "0=1;0:qf5gz=1;0:lihxj=0.25;1=1;1:qf5gz=1",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=1780105837;yield=235",
+  "answer": "source=d1jd780q2166136261;axis=z;solid=4118388801;strength=2506472245;up=[0,0,1];asked=29650061;seconds=11",
+  "edges": "pm90lr=x 1056~1056 1050~1062.7 middle min:1050 max:1062.7,y 80~80 14.5~145.5 middle max0:65.5 min1:94.5,z 1080~1080 1014.5~1145.5 middle min:1014.5 max:1145.5|a_viga hole [-1,0,0] from [1050,54.5,1014.5] to [1062.7,65.5,1025.5] 0t7z-9zj8-314-c2l9-4h2x-@j3bj|a_viga hole [-1,0,0] from [1050,94.5,1014.5] to [1062.7,105.5,1025.5] 0t7z-pvfi-314-anbo-65hd-@48qe"
+ },
+ "partBox": [
+  [1050,-130,640],
+  [1062.7,170,1175]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Patines",
+   "faces": [
+    "a_patines hole [-1,0,0] from [1050,-105.75,655.25] to [1062.7,-100.25,660.75] 0t7z-bziv-314-e0b8-mg6r-@yp7x",
+    "a_patines hole [-1,0,0] from [1050,-105.75,687.25] to [1062.7,-100.25,692.75] 0t7z-3fj7-314-w14j-0dec-@75zj",
+    "a_patines hole [-1,0,0] from [1050,-105.75,775.25] to [1062.7,-100.25,780.75] 0t7z-5xpr-314-uszt-efx9-@wnet",
+    "a_patines hole [-1,0,0] from [1050,-105.75,807.25] to [1062.7,-100.25,812.75] 0t7z-hgkk-314-o0v1-l821-@26eo",
+    "a_patines hole [-1,0,0] from [1050,-69.75,655.25] to [1062.7,-64.25,660.75] 0t7z-jv6r-314-0dec-w14j-@wddi",
+    "a_patines hole [-1,0,0] from [1050,-69.75,687.25] to [1062.7,-64.25,692.75] 0t7z-od7b-314-mg6r-e0b8-@sus8",
+    "a_patines hole [-1,0,0] from [1050,-69.75,775.25] to [1062.7,-64.25,780.75] 0t7z-se9n-314-l821-o0v1-@nqdq",
+    "a_patines hole [-1,0,0] from [1050,-69.75,807.25] to [1062.7,-64.25,812.75] 0t7z-45g8-314-efx9-uszt-@pjif",
+    "a_patines hole [-1,0,0] from [1050,104.25,655.25] to [1062.7,109.75,660.75] 0t7z-jfgv-314-66zs-cuuy-@bsf5",
+    "a_patines hole [-1,0,0] from [1050,104.25,687.25] to [1062.7,109.75,692.75] 0t7z-wom3-314-l3cf-uxnt-@wp1v",
+    "a_patines hole [-1,0,0] from [1050,104.25,775.25] to [1062.7,109.75,780.75] 0t7z-snjr-314-8v0l-sfew-@5ej2",
+    "a_patines hole [-1,0,0] from [1050,104.25,807.25] to [1062.7,109.75,812.75] 0t7z-7sp8-314-evu1-72cg-@o1es",
+    "a_patines hole [-1,0,0] from [1050,140.25,655.25] to [1062.7,145.75,660.75] 0t7z-yc6k-314-uxnt-l3cf-@j9e2",
+    "a_patines hole [-1,0,0] from [1050,140.25,687.25] to [1062.7,145.75,692.75] 0t7z-ny7s-314-cuuy-66zs-@9sp8",
+    "a_patines hole [-1,0,0] from [1050,140.25,775.25] to [1062.7,145.75,780.75] 0t7z-40sk-314-72cg-evu1-@ebk5",
+    "a_patines hole [-1,0,0] from [1050,140.25,807.25] to [1062.7,145.75,812.75] 0t7z-5wb5-314-sfew-8v0l-@yqa3"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Puente",
+   "faces": [
+    "a_viga hole [-1,0,0] from [1050,14.5,1014.5] to [1062.7,25.5,1025.5] 0t7z-jq2y-314-anbo-4h2x-@0q54",
+    "a_viga hole [-1,0,0] from [1050,54.5,1014.5] to [1062.7,65.5,1025.5] 0t7z-9zj8-314-c2l9-4h2x-@j3bj",
+    "a_viga hole [-1,0,0] from [1050,94.5,1014.5] to [1062.7,105.5,1025.5] 0t7z-pvfi-314-anbo-65hd-@48qe",
+    "a_viga hole [-1,0,0] from [1050,134.5,1014.5] to [1062.7,145.5,1025.5] 0t7z-zgqg-314-4h2x-anbo-@6kkt",
+    "a_viga hole [-1,0,0] from [1050,14.5,1134.5] to [1062.7,25.5,1145.5] 0t7z-f0ke-314-0bim-56hr-@lq18",
+    "a_viga hole [-1,0,0] from [1050,54.5,1134.5] to [1062.7,65.5,1145.5] 0t7z-1c0o-314-nnbv-56hr-@4ker",
+    "a_viga hole [-1,0,0] from [1050,94.5,1134.5] to [1062.7,105.5,1145.5] 0t7z-uky2-314-gfav-0bim-@r4qy",
+    "a_viga hole [-1,0,0] from [1050,134.5,1134.5] to [1062.7,145.5,1145.5] 0t7z-8490-314-56hr-0bim-@jns1"
+   ],
+   "through": ["1056 mm","80 mm","1080 mm"],
+   "force": ["500 N",0,"-903 N"],
+   "torque": ["55000 N·mm","-127000 N·mm","15000 N·mm"],
+   "supports": false
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+partdown 3
+part "Pulsador de zona libre" {
+  material "ABS"
+  color "#dcdfe1"
+  bought
+  designation "Pulsador azul con caja, 2 contactos NA, 24 V, cartel Zona libre"
+  // why: hay que entrar y apretarlo aca atras antes de rearmar afuera, asi alguien recorre la zona
+  sketch s on xy { p = rect(72 mm, 72 mm, corner: 6 mm) }
+  caja = extrude(s, 50 mm)
+  sketch h on caja.top { p = circle(d: 30 mm) }
+  boton = extrude(h, 10 mm)
+  color boton "#1f6fd0"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

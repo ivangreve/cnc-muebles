@@ -1,12 +1,15 @@
 partdown 3
-part "Pie regulable M16" {
+part "Pie regulable M20" {
   material "Steel and rubber" (density: 5000 kg/m3)
   color "#6b7178"
   bought
-  designation "Pie nivelador M16, base 80 mm, 500 kg"
-  sketch s on xz { p = polygon([[0, 0], [38 mm, 0], [40 mm, 3 mm], [40 mm, 10 mm], [14 mm, 18 mm], [8 mm, 18 mm], [8 mm, 66 mm], [0, 66 mm]]) }
+  designation "Pie nivelador M20, base 120 mm con 2 agujeros de fijacion, 500 kg"
+  sketch s on xz { p = polygon([[0, 0], [58 mm, 0], [60 mm, 3 mm], [60 mm, 10 mm], [16 mm, 18 mm], [10 mm, 18 mm], [10 mm, 66 mm], [0, 66 mm]]) }
   cuerpo = revolve(s, axis: y)
-  sketch t on xy(34 mm) { p = ngon(6, across: 24 mm) }
+  sketch t on xy(34 mm) { p = ngon(6, across: 30 mm) }
   tuerca = extrude(t, 13 mm)
+  // Para fijarlo una vez nivelada la mesa
+  sketch f on xy { p = repeat(circle(d: 11 mm), at: [[0, -45 mm], [0, 45 mm]]) }
+  fijacion = cut(f)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

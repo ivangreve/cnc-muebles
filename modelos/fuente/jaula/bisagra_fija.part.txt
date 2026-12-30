@@ -3,7 +3,7 @@ part "Bisagra, lado poste" {
   material "Steel" (density: 7850 kg/m3)
   color "#8d939a"
   bought
-  designation "Bisagra reforzada 120 mm para perfil ranura 8, 40 kg"
+  designation "Bisagra reforzada 120 mm para perfil ranura 8, 80 kg o mas"
   // Origen en el eje de giro
   sketch e on xy(-60 mm) { p = circle(d: 16 mm) }
   eje = extrude(e, 120 mm)

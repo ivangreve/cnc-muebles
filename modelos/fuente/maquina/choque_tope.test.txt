@@ -1,0 +1,49 @@
+{
+ "title": "Choque en un solo tope",
+ "format": "5.163",
+ "target": 1.5,
+ "body": "esquina_del_der",
+ "inputs": [
+  "puente.placa_der.mass + puente.viga_del.mass",
+  "esquina_del_der.t"
+ ],
+ "partMaterial": "S235 steel",
+ "madeFor": {
+  "loads": "source=d1jd780q2166136261;axis=z;parts=0ucv7,1,0 16nm1,3,0 1brny,1,0 1s0xs,6,0 216l2,1,0 399nh,1,0 4q9lt,1,0 63w56,8,0 6a79w,4,1 6d197,2,0 6pjqz,10,0 6skzx,2,0 6xjpr,4,0 753ig,8,0 af0xz,1,0 an07s,6,0 bimk7,2,0 eiz6e,2,0 eqo5k,16,0 fciym,11,0 fcuev,2,0 gn05u,4,0 hsw9t,1,0 i9wc4,8,0 id3xz,1,0 ivhjk,1,0 lihxj,2,0 ma1eo,3,0 mxjbk,6,0 mxoux,6,2 ncy7y,3,0 of9mu,1,0 ok1hq,1,0 pr4ua,4,1 pwlc2,2,0 pzrhm,2,0 q7bk7,4,0 qf5gz,195,12 ryfzs,1,0 s2t0u,3,0 sctin,1,0 sj77u,2,0 t4wkr,1,0 th8of,1,0 tr3vz,2,0 uh8lf,3,0 v9ffg,44,0 vqcza,1,0 x1c4z,1,0 xnkpn,1,0 xwjar,1,0 yud2a,4,0 yuhp3,15,2 z6ixy,1,0 zf9hb,4,0 zzpt5,1,0;6a79w:contact=720,1085,940,1020 -1446,-1430,-1430,-1430 440,812,654,812;mxoux:contact=720,1085,720,1020,1022.2,1060 -1446,-1430,-1446,-1433,-1446,-1430 440,812,440,440,630.5,633.6;pr4ua:contact=720,1085,1031,1081 -1446,-1430,-1430,-1430 440,812,730,780;qf5gz:contact=720,1085,754,923.3,936.7,1007.5 -1446,-1430,-1446,-1446,-1430,-1430 440,812,474,676.8,690.2,801.5;yuhp3:contact=720,1085,720,940,940,1020 -1446,-1430,-1430,-1430,-1430,-1430 440,812,440,734,654,812;qf5gz:material=Steel;puente.placa_der.mass + puente.viga_del.mass @ puente.placa_der.mass:g1:13788.23 puente.viga_del.mass:g1:31001.52 @ puente.placa_der.mass+puente.viga_del.mass=44789.75;esquina_del_der.t @ esquina_del_der.t:mm1:16 @ esquina_del_der.t=16;6a79w:layout=1700000,642.8,0,375,907,365,16,372;pr4ua:layout=10000,1900.4,0,170,755,365,16,372;bimk7:layout=321000,1056.3,0,520,907.5,365,16,372;making=mgin63;weighed=19fiuse,1o5yncp 1408cpf,3xya6z;#=14pdepc",
+  "touches": "0=1;0:qf5gz=1;1=1;1:pr4ua=1",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=1780105837;yield=235",
+  "answer": "source=dn0auf02166136261;axis=z;solid=2439228477;strength=2506472245;up=[0,0,1];asked=4018989120;seconds=5",
+  "edges": "1lcvgs1=x 1067~1067 720~1085 near max0:1061.5 max:1085,y -1430~-1430 -1430~-1430 near min:-1430 min:-1430,z 755~755 440~812 middle min0:749.5 max0:760.5|a_tope hole [0,1,0] from [1050.5,-1446,749.5] to [1061.5,-1430,760.5] 0t7z-lpm3-314-@v81f"
+ },
+ "partBox": [
+  [720,-1446,440],
+  [1085,-1430,812]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Tornillos",
+   "faces": [
+    "a_puntas hole [0,1,0] from [954.5,-1446,668.5] to [965.5,-1430,679.5] 0t7z-lbb2-314-h50x-yckt-@x5fk",
+    "a_puntas hole [0,1,0] from [994.5,-1446,668.5] to [1005.5,-1430,679.5] 0t7z-em1k-314-l0iv-ldcr-@tvtj",
+    "a_puntas hole [0,1,0] from [954.5,-1446,788.5] to [965.5,-1430,799.5] 0t7z-c520-314-ldcr-l0iv-@fv8e",
+    "a_puntas hole [0,1,0] from [994.5,-1446,788.5] to [1005.5,-1430,799.5] 0t7z-nsam-314-yckt-h50x-@hjrp",
+    "a_diagonal hole [0,1,0] from [955.5,-1446,595.6] to [964.5,-1430,604.6] 0t7z-m3x4-314-pnja-@1bnu",
+    "a_diagonal hole [0,1,0] from [995.5,-1446,605.4] to [1004.5,-1430,614.4] 0t7z-10xk-314-exgo-@tuox",
+    "a_ranuras hole [0,1,0] from [895.5,-1446,749.5] to [904.5,-1430,758.5] 0t7z-mzok-314-eb8e-je35-@ea00",
+    "a_ranuras hole [0,1,0] from [895.5,-1446,789.5] to [904.5,-1430,798.5] 0t7z-3kou-314-5qty-rwi1-@0m36"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Choque",
+   "faces": [
+    "placa flat [0,1,0] from [720,-1430,440] to [1085,-1430,812] 0t7z-lpm3-39-@2sle"
+   ],
+   "spot": ["1067 mm","-1430 mm","755 mm"],
+   "force": [0,"-5500 N",0]
+  }
+ ]
+}

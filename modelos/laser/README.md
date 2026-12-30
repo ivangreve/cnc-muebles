@@ -8,10 +8,11 @@ Acero S235 o equivalente (F-24, SAE 1010). Medidas en milímetros. Los archivos 
 | Archivo | Para | Cantidad | Espesor |
 | --- | --- | --- | --- |
 | [maquina-placa-de-pie.dxf](maquina-placa-de-pie.dxf) | Máquina | 6 | 8 mm |
-| [maquina-placa-de-esquina.dxf](maquina-placa-de-esquina.dxf) | Máquina | 2 | 6 mm |
-| [maquina-placa-de-esquina-2.dxf](maquina-placa-de-esquina-2.dxf) | Máquina | 2 | 6 mm |
+| [maquina-placa-de-esquina.dxf](maquina-placa-de-esquina.dxf) | Máquina | 2 | 16 mm |
+| [maquina-placa-de-esquina-2.dxf](maquina-placa-de-esquina-2.dxf) | Máquina | 2 | 16 mm |
 | [maquina-bandera-de-fin-de-carrera.dxf](maquina-bandera-de-fin-de-carrera.dxf) | Máquina | 2 | 3 mm |
 | [maquina-base-de-poste.dxf](maquina-base-de-poste.dxf) | Máquina | 2 | 10 mm |
+| [maquina-calce-de-diagonal.dxf](maquina-calce-de-diagonal.dxf) | Máquina | 2 | 16 mm |
 | [maquina-placa-lateral-del-puente.dxf](maquina-placa-lateral-del-puente.dxf) | Máquina | 1 | 12,7 mm |
 | [maquina-placa-lateral-del-puente-2.dxf](maquina-placa-lateral-del-puente-2.dxf) | Máquina | 1 | 12,7 mm |
 | [maquina-placa-de-union-de-la-viga.dxf](maquina-placa-de-union-de-la-viga.dxf) | Máquina | 4 | 6 mm |

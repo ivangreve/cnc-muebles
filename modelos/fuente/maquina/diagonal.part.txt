@@ -1,0 +1,22 @@
+partdown 3
+part "Diagonal de la mesa" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by saw then drill then coat
+  or bought
+  // why: angulo y no planchuela, para que trabaje a tiron y a empuje sin pandear
+  param entre = 1630.7 mm in 400..2300 mm "Entre centros de patas"
+  param paso = 41.81 mm in 40..50 mm "Entre los 2 agujeros de cada punta"
+  let largo = entre + paso + 36 mm
+  // Origen en la primera pata, apoyada en su cara
+  sketch s on yz { p = polygon([[-20 mm, 0], [20 mm, 0], [20 mm, 4 mm], [-16 mm, 4 mm], [-16 mm, 40 mm], [-20 mm, 40 mm]]) }
+  barra = extrude(s, largo, from: -paso / 2 - 18 mm)
+  a_ini = hole(barra.bottom, at: [[-paso / 2, 0], [paso / 2, 0]], d: 9 mm)
+  a_fin = hole(barra.bottom, at: [[entre - paso / 2, 0], [entre + paso / 2, 0]], d: 9 mm)
+  frame ini = place(origin: [0, 0, 4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame t8a = place(origin: [-paso / 2, 0, 4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame t8b = place(origin: [paso / 2, 0, 4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame t8c = place(origin: [entre - paso / 2, 0, 4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame t8d = place(origin: [entre + paso / 2, 0, 4 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

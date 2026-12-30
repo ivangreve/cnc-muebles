@@ -1,0 +1,60 @@
+{
+ "title": "Fresa trabada, placa",
+ "format": "5.163",
+ "target": 2,
+ "body": "eje_z.placa",
+ "inputs": [
+  "eje_z.abrazadera.mass"
+ ],
+ "partMaterial": "S235 steel",
+ "madeFor": {
+  "loads": "source=d1jd780q2166136261;axis=z;parts=0ucv7,1,0 16nm1,3,0 1brny,1,0 1s0xs,6,0 216l2,1,0 399nh,1,0 4q9lt,1,0 63w56,8,0 6a79w,4,0 6d197,2,0 6pjqz,10,0 6skzx,2,0 6xjpr,4,0 753ig,8,0 af0xz,1,0 an07s,6,0 bimk7,2,0 eiz6e,2,0 eqo5k,16,4 fciym,11,0 fcuev,2,0 gn05u,4,0 hsw9t,1,0 i9wc4,8,0 id3xz,1,0 ivhjk,1,0 lihxj,2,0 ma1eo,3,0 mxjbk,6,0 mxoux,6,0 ncy7y,4,0 of9mu,1,0 pr4ua,4,0 pwlc2,2,0 pzrhm,2,2 q7bk7,4,0 qf5gz,195,20 ryfzs,1,0 s2t0u,3,0 sctin,1,0 sj77u,2,0 t4wkr,1,1 th8of,1,0 tr3vz,2,0 uh8lf,3,0 v9ffg,44,0 vqcza,1,0 x1c4z,1,0 xnkpn,1,0 xwjar,1,0 yud2a,4,0 yuhp3,15,0 z6ixy,1,0 zf9hb,4,0 zzpt5,1,1;eqo5k:contact=-100,100,-97,-97,53,53,-53,-53,97,97 -85.4,-72.7,-72.7,-72.7,-72.7,-72.7,-72.7,-72.7,-72.7,-72.7 930,1190,936.3,936.3,1106.3,1106.3,1013.8,1013.8,1183.8,1183.8;pzrhm:contact=-100,100,-76,68,-68,76 -85.4,-72.7,-85.4,-85.4,-74.1,-74.1 930,1190,1056,1056,1064,1064;qf5gz:contact=-100,100,-94.7,-4.2,4.2,94.8 -85.4,-72.7,-85.4,-85.4,-72.8,-72.7 930,1190,953.3,1055.8,1064.2,1166.7;t4wkr:contact=-100,100,-26,26 -85.4,-72.7,-72.7,-72.7 930,1190,1040,1080;zzpt5:contact=-100,100,-100,100 -85.4,-72.7,-85.4,-85.4 930,1190,1005,1115;qf5gz:material=Steel;eje_z.abrazadera.mass @ eje_z.abrazadera.mass:g1:2218.91 @ eje_z.abrazadera.mass=2218.91;qf5gz:layout=86500,1310.2,214.1,-202.5,679.9,200,12.7,260;xnkpn:layout=14600,0,0,-154.1,1060,200,12.7,260;making=42tpww;weighed=g0sojo,qhhciq;#=10p6v5x",
+  "touches": "0=1;0:qf5gz=1;1=1;1:qf5gz=1",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=1780105837;yield=235",
+  "answer": "source=d1jd780q2166136261;axis=z;solid=45487078;strength=2506472245;up=[0,0,1];asked=607307853;seconds=6",
+  "edges": "1banujn=x 0~0 -88.4~88.4 middle min0:13.5 max1:-13.5,y -158.1~-158.1 -85.4~-72.7 near min:-85.4 min:-85.4,z 846~846 1016.6~1103.4 near min:1016.6 min:1016.6|a_tuerca concave [0,-1,0] from [13.5,-85.4,1042.5] to [24.5,-82.65,1053.5] 0t7z-em1k-83-h3vw-emm1-@91ph|a_tuerca concave [0,-1,0] from [-24.5,-85.4,1042.5] to [-13.5,-82.65,1053.5] 0t7z-lbb2-83-8uv5-gkyc-@joik"
+ },
+ "partBox": [
+  [-100,-85.4,930],
+  [100,-72.7,1190]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Patines",
+   "faces": [
+    "a_patines hole [0,1,0] from [-61.75,-85.4,954.25] to [-56.25,-72.7,959.75] 0t7z-geo3-314-7njc-20py-@yp7x",
+    "a_patines hole [0,1,0] from [-61.75,-85.4,990.25] to [-56.25,-72.7,995.75] 0t7z-yh2v-314-70b7-5sht-@wddi",
+    "a_patines hole [0,1,0] from [-61.75,-85.4,1124.25] to [-56.25,-72.7,1129.75] 0t7z-2i57-314-y0h6-bnw1-@75zj",
+    "a_patines hole [0,1,0] from [-61.75,-85.4,1160.25] to [-56.25,-72.7,1165.75] 0t7z-keyg-314-ccpk-ie4b-@sus8",
+    "a_patines hole [0,1,0] from [-93.75,-85.4,954.25] to [-88.25,-72.7,959.75] 0t7z-bziv-314-5sht-70b7-@bsf5",
+    "a_patines hole [0,1,0] from [-93.75,-85.4,990.25] to [-88.25,-72.7,995.75] 0t7z-3fj7-314-20py-7njc-@j9e2",
+    "a_patines hole [0,1,0] from [-93.75,-85.4,1124.25] to [-88.25,-72.7,1129.75] 0t7z-5xpr-314-ie4b-ccpk-@wp1v",
+    "a_patines hole [0,1,0] from [-93.75,-85.4,1160.25] to [-88.25,-72.7,1165.75] 0t7z-hgkk-314-bnw1-y0h6-@9sp8",
+    "a_patines hole [0,1,0] from [56.25,-85.4,954.25] to [61.75,-72.7,959.75] 0t7z-4ymn-314-6z7d-hwpb-@wnet",
+    "a_patines hole [0,1,0] from [56.25,-85.4,990.25] to [61.75,-72.7,995.75] 0t7z-i7rv-314-7mfi-1f4k-@nqdq",
+    "a_patines hole [0,1,0] from [56.25,-85.4,1124.25] to [61.75,-72.7,1129.75] 0t7z-e6pj-314-jrxf-o2tg-@26eo",
+    "a_patines hole [0,1,0] from [56.25,-85.4,1160.25] to [61.75,-72.7,1165.75] 0t7z-fufg-314-qm3d-jlsu-@pjif",
+    "a_patines hole [0,1,0] from [88.25,-85.4,954.25] to [93.75,-72.7,959.75] 0t7z-cvpg-314-1f4k-7mfi-@5ej2",
+    "a_patines hole [0,1,0] from [88.25,-85.4,990.25] to [93.75,-72.7,995.75] 0t7z-vmeo-314-hwpb-6z7d-@ebk5",
+    "a_patines hole [0,1,0] from [88.25,-85.4,1124.25] to [93.75,-72.7,1129.75] 0t7z-773g-314-jlsu-qm3d-@o1es",
+    "a_patines hole [0,1,0] from [88.25,-85.4,1160.25] to [93.75,-72.7,1165.75] 0t7z-moft-314-o2tg-jrxf-@yqa3"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Fresa",
+   "faces": [
+    "a_cambio hole [0,1,0] from [-88.4,-85.4,1016.6] to [-81.6,-72.7,1023.4] 0t7z-lbb2-314-0iqo-ngmf-@0eru",
+    "a_cambio hole [0,1,0] from [81.6,-85.4,1016.6] to [88.4,-72.7,1023.4] 0t7z-em1k-314-o449-79n6-@sxsx",
+    "a_cambio hole [0,1,0] from [-88.4,-85.4,1096.6] to [-81.6,-72.7,1103.4] 0t7z-c520-314-79n6-o449-@v024",
+    "a_cambio hole [0,1,0] from [81.6,-85.4,1096.6] to [88.4,-72.7,1103.4] 0t7z-nsam-314-ngmf-0iqo-@dufn"
+   ],
+   "through": [0,"-158.1 mm","846 mm"],
+   "force": [0,"500 N",0],
+   "supports": false
+  }
+ ]
+}
