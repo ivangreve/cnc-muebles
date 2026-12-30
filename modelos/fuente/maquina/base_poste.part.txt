@@ -1,0 +1,15 @@
+partdown 3
+part "Base de poste" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then drill then coat
+  or made by waterjet
+  param filas: count = 1 in 1..2 "Filas de tornillos: 1 para 40x80, 2 para 80x80"
+  sketch s on xy { p = rect(180 mm, 120 mm, corner: 8 mm) }
+  placa = extrude(s, 10 mm)
+  // Avellanados desde abajo, para que apoye plana
+  al_poste = hole(placa.bottom, at: grid(center: [0, 0], count: [2, filas], step: [40 mm, 40 mm]), d: 11 mm, countersink_d: 20 mm)
+  al_piso = hole(placa.top, at: grid(center: [0, 0], count: [2, 2], step: [144 mm, 84 mm]), d: 13 mm)
+  frame anclas = axis(al_piso, at: placa.top)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

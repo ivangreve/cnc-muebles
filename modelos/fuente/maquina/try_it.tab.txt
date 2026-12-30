@@ -5,7 +5,7 @@
  "physics": 8,
  "result": "simulated",
  "place": "factory",
- "about": "Movimiento simulado. El corte y la puerta son ilustrativos, y todo va mucho más rápido que lo real.",
+ "about": "Movimiento simulado; corte y mordazas, ilustrados y más rápidos que lo real. Se muestra sin su cerco: no se usa sin él.",
  "materials": {
   "melamine": {
    "like": "wood"
@@ -132,65 +132,12 @@
      ]
     }
    ],
-   "mordaza_del_1": [
-    {
-     "box": [
-      "96 mm",
-      "40 mm",
-      "12 mm"
-     ],
-     "at": [
-      "21 mm",
-      0,
-      "60.8 mm"
-     ]
-    }
-   ],
-   "mordaza_del_2": [
-    {
-     "box": [
-      "96 mm",
-      "40 mm",
-      "12 mm"
-     ],
-     "at": [
-      "21 mm",
-      0,
-      "60.8 mm"
-     ]
-    }
-   ],
-   "mordaza_del_3": [
-    {
-     "box": [
-      "96 mm",
-      "40 mm",
-      "12 mm"
-     ],
-     "at": [
-      "21 mm",
-      0,
-      "60.8 mm"
-     ]
-    }
-   ]
-  },
-  "finish": {
-   "cerco.claro_der_1": "glass",
-   "cerco.claro_der_2": "glass",
-   "cerco.claro_der_3": "glass",
-   "cerco.claro_der_4": "glass",
-   "cerco.claro_izq_1": "glass",
-   "cerco.claro_izq_2": "glass",
-   "cerco.claro_izq_3": "glass",
-   "cerco.claro_izq_4": "glass",
-   "cerco.claro_tras_1": "glass",
-   "cerco.claro_tras_2": "glass",
-   "cerco.claro_tras_3": "glass",
-   "cerco.claro_del_izq": "glass",
-   "cerco.claro_del_der": "glass",
-   "cerco.hoja_izq.claro": "glass",
-   "cerco.hoja_der.claro": "glass"
+   "mordaza_del_1": [],
+   "mordaza_del_2": [],
+   "mordaza_del_3": [],
+   "t_mordaza_del_1": [],
+   "t_mordaza_del_2": [],
+   "t_mordaza_del_3": []
   }
  },
  "joints": {
@@ -209,15 +156,15 @@
  },
  "camera": {
   "from": [
-   "32 deg",
-   "30 deg"
+   "34 deg",
+   "22 deg"
   ],
   "at": [
    0,
-   "-250 mm",
-   "700 mm"
+   "100 mm",
+   "750 mm"
   ],
-  "span": "6400 mm"
+  "span": "4400 mm"
  },
  "props": {
   "lat1": {
@@ -524,8 +471,8 @@
    "material": "melamine",
    "color": "#f4f3ef",
    "at": [
-    "-2750 mm",
-    "300 mm",
+    "-2300 mm",
+    "500 mm",
     0
    ],
    "fixed": true,
@@ -618,8 +565,7 @@
     "travel of lat2 over 300 mm",
     "lat1 on cama_2",
     "lat3 on cama_2",
-    "joint of eje_y over 1400 mm",
-    "joint of cerco.abrir_izq under -80 deg"
+    "joint of eje_y over 1400 mm"
    ],
    "inputs": [
     "cama_2.xsize >= 1820 mm",
@@ -806,22 +752,6 @@
      "hold": "999 s"
     },
     {
-     "t": "22.6 s",
-     "for": "1.2 s",
-     "drive": "cerco.abrir_izq",
-     "to": "-90 deg",
-     "most": "300 N·m",
-     "hold": "999 s"
-    },
-    {
-     "t": "22.6 s",
-     "for": "1.2 s",
-     "drive": "cerco.abrir_der",
-     "to": "90 deg",
-     "most": "300 N·m",
-     "hold": "999 s"
-    },
-    {
      "t": "23.6 s",
      "for": "2.4 s",
      "actor": "op",
@@ -871,6 +801,42 @@
       ],
       "span": "5600 mm"
      }
+    },
+    {
+     "t": "25.6 s",
+     "for": "0.4 s",
+     "change": "mordaza_del_1",
+     "opacity": 0
+    },
+    {
+     "t": "25.6 s",
+     "for": "0.4 s",
+     "change": "t_mordaza_del_1",
+     "opacity": 0
+    },
+    {
+     "t": "25.8 s",
+     "for": "0.4 s",
+     "change": "mordaza_del_2",
+     "opacity": 0
+    },
+    {
+     "t": "25.8 s",
+     "for": "0.4 s",
+     "change": "t_mordaza_del_2",
+     "opacity": 0
+    },
+    {
+     "t": "26.0 s",
+     "for": "0.4 s",
+     "change": "mordaza_del_3",
+     "opacity": 0
+    },
+    {
+     "t": "26.0 s",
+     "for": "0.4 s",
+     "change": "t_mordaza_del_3",
+     "opacity": 0
     }
    ]
   }

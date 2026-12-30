@@ -1,0 +1,1205 @@
+{
+ "title": "Build it",
+ "about": "Compras, cortes y armado del cerco",
+ "show": "build",
+ "format": "4.163",
+ "before": [
+  {
+   "title": "Medí el lugar",
+   "note": "Ocupa unos {all.xsize as length} x {all.ysize as length}, sin contar las puertas abiertas. Dejá 3 m adelante para entrar las placas.\nTodo lo que se mueve de la máquina tiene que quedar a 50 cm o más del cerco.",
+   "do": {
+    "tool": "tape_measure",
+    "on": "wall"
+   }
+  }
+ ],
+ "buy": [
+  {
+   "name": "Perfil de aluminio 80x80, ranura 8, barra de 6 m",
+   "note": "Ranura 8 tipo I, serie 40. Confirmá que los agujeros de las puntas sean de 8,5 mm, para M10.",
+   "size": [
+    "6000 mm",
+    "80 mm",
+    "80 mm"
+   ],
+   "color": "#c6cace",
+   "kerf": "5 mm",
+   "holdable": [
+    0,
+    0
+   ],
+   "pieces": [
+    "perfil_80x80.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Pedí los perfiles cortados a medida",
+    "note": "Llevá el plano de corte que se descarga acá. Tolerancia de 0,5 mm y puntas a 90°: los travesaños tienen que ser todos iguales.\nSi no hacen la rosca en las puntas, la hacés vos en el paso siguiente.",
+    "outsourced": true,
+    "do": {
+     "tool": "chop_saw",
+     "on": "crosscuts"
+    }
+   }
+  },
+  {
+   "name": "Perfil de aluminio 40x80, ranura 8, barra de 6 m",
+   "note": "Ranura 8 tipo I, serie 40. Confirmá que los agujeros de las puntas sean de 8,5 mm, para M10.",
+   "size": [
+    "6000 mm",
+    "80 mm",
+    "40 mm"
+   ],
+   "color": "#c6cace",
+   "kerf": "5 mm",
+   "holdable": [
+    0,
+    0
+   ],
+   "pieces": [
+    "perfil_40x80.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Pedí los perfiles cortados a medida",
+    "note": "Llevá el plano de corte que se descarga acá. Tolerancia de 0,5 mm y puntas a 90°: los travesaños tienen que ser todos iguales.\nSi no hacen la rosca en las puntas, la hacés vos en el paso siguiente.",
+    "outsourced": true,
+    "do": {
+     "tool": "chop_saw",
+     "on": "crosscuts"
+    }
+   }
+  },
+  {
+   "name": "Tuercas T para ranura 8, M8",
+   "note": "Paneles, puertas y accesorios.",
+   "count": 240
+  },
+  {
+   "name": "Tornillos Allen M8 x 16",
+   "note": "Bisagras, trabas, manijas, botonera y baliza.",
+   "count": 45
+  },
+  {
+   "name": "Tornillos fresados M10 x 30",
+   "count": 40,
+   "note": "Postes a sus bases."
+  },
+  {
+   "name": "Mecha de widia de 12 mm para rotomartillo",
+   "count": 1
+  },
+  {
+   "name": "Policarbonato compacto 4 mm, 3050 x 2050 mm",
+   "note": "Macizo, no alveolar. No lo cambies por acrílico: se astilla.",
+   "size": [
+    "3050 mm",
+    "2050 mm",
+    "4 mm"
+   ],
+   "color": "#cfe6ee",
+   "kerf": "4 mm",
+   "turn": true,
+   "holdable": [
+    0,
+    0
+   ],
+   "pieces": [
+    "panel_claro.part",
+    "panel_paso.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Pedí los paneles transparentes cortados",
+    "note": "En una casa de acrílicos, con el plano que se descarga acá y los cantos lijados.",
+    "outsourced": true,
+    "do": {
+     "tool": "cnc_router",
+     "on": "crosscuts"
+    }
+   }
+  },
+  {
+   "name": "Carteles de advertencia",
+   "note": "Uno por lado del cerco."
+  },
+  {
+   "name": "Arandelas anchas M8",
+   "note": "Una por tornillo de panel de policarbonato.",
+   "count": 90
+  }
+ ],
+ "tools": [
+  "Llaves Allen de 5 a 8 mm",
+  "Llaves fijas",
+  "Torquímetro",
+  "Taladro",
+  "Macho M10",
+  "Rotomartillo",
+  "Nivel",
+  "Cinta métrica",
+  "Escalera"
+ ],
+ "making": [
+  {
+   "parts": [
+    "perfil_80x80.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Roscá los 4 postes de esquina",
+     "note": "En una sola punta: 4 agujeros M10 de 30 mm.",
+     "do": {
+      "tool": "tap",
+      "at": [
+       [
+        "-20 mm",
+        "-20 mm",
+        0
+       ],
+       [
+        "-20 mm",
+        "20 mm",
+        0
+       ],
+       [
+        "20 mm",
+        "-20 mm",
+        0
+       ],
+       [
+        "20 mm",
+        "20 mm",
+        0
+       ]
+      ],
+      "d": "10 mm",
+      "size": "M10",
+      "up": "-z",
+      "from": "-z"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "base_poste.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí los agujeros",
+     "note": "Las roscas y medidas están en el plano de cada pieza. Los agujeros de los pernos, con calisuar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "drill_press",
+       "on": [
+        "al_poste + al_piso"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "perfil_40x80.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Roscá los 10 postes angostos",
+     "note": "Solo los largos de 1990 mm, en una punta: 2 agujeros M10 de 30 mm. Los demás no llevan rosca.",
+     "do": {
+      "tool": "tap",
+      "at": [
+       [
+        0,
+        "-20 mm",
+        0
+       ],
+       [
+        0,
+        "20 mm",
+        0
+       ]
+      ],
+      "d": "10 mm",
+      "size": "M10",
+      "up": "-z",
+      "from": "-z"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "panel_claro.part"
+   ],
+   "inputs": [
+    "method = CNC router"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Pedí los agujeros de los paneles",
+     "note": "De 9 mm, como marca el plano. Más chicos lo rajan con el calor.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "cnc_router",
+       "on": "outline"
+      },
+      {
+       "tool": "drill_press",
+       "on": "agujeros"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parts": [
+    "panel_paso.part"
+   ],
+   "inputs": [
+    "method = CNC router"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Pedí el panel con paso de cables",
+     "note": "Es uno solo, para atrás del tablero: lleva además una ventana de 70 x 50 mm.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "cnc_router",
+       "on": "outline"
+      },
+      {
+       "tool": "drill_press",
+       "on": "agujeros"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Armá los 14 postes del cerco",
+   "note": "El cerco está para que nadie entre con la máquina en marcha: no la prendas sin él.\nCada poste a su base con M10 x 30 fresados, desde abajo: 4 en las esquinas y 2 en los demás. La cabeza no puede asomar.",
+   "moves": [
+    {
+     "add": "base_edd",
+     "on": "esq_dd",
+     "from": "-z"
+    },
+    {
+     "add": "base_edi",
+     "on": "esq_di",
+     "from": "-z"
+    },
+    {
+     "add": "base_etd",
+     "on": "esq_td",
+     "from": "-z"
+    },
+    {
+     "add": "base_eti",
+     "on": "esq_ti",
+     "from": "-z"
+    },
+    {
+     "add": "base_der_1",
+     "on": "poste_der_1",
+     "from": "-z"
+    },
+    {
+     "add": "base_der_2",
+     "on": "poste_der_2",
+     "from": "-z"
+    },
+    {
+     "add": "base_der_3",
+     "on": "poste_der_3",
+     "from": "-z"
+    },
+    {
+     "add": "base_izq_1",
+     "on": "poste_izq_1",
+     "from": "-z"
+    },
+    {
+     "add": "base_izq_2",
+     "on": "poste_izq_2",
+     "from": "-z"
+    },
+    {
+     "add": "base_izq_3",
+     "on": "poste_izq_3",
+     "from": "-z"
+    },
+    {
+     "add": "base_tras_1",
+     "on": "poste_tras_1",
+     "from": "-z"
+    },
+    {
+     "add": "base_tras_2",
+     "on": "poste_tras_2",
+     "from": "-z"
+    },
+    {
+     "add": "base_puerta_izq",
+     "on": "poste_puerta_izq",
+     "from": "-z"
+    },
+    {
+     "add": "base_puerta_der",
+     "on": "poste_puerta_der",
+     "from": "-z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(base_edd, esq_dd)"
+   }
+  },
+  {
+   "title": "Parálos y uní los travesaños",
+   "note": "Un poste suelto puede caerse encima de alguien: trabajen de a dos y empiecen por una esquina.\nMarcá el rectángulo en el piso con hilo: centros de esquina a 3600 x 4800 mm, diagonales de 6000 mm. La mesa va centrada a lo ancho.\nTravesaños con su canto de abajo a 1060 mm del piso, y el dintel de la puerta arriba de todo.",
+   "moves": [
+    {
+     "on": "esq_dd",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "esq_di",
+      "esq_td",
+      "esq_ti",
+      "poste_der_1",
+      "poste_der_2",
+      "poste_der_3",
+      "poste_izq_1",
+      "poste_izq_2",
+      "poste_izq_3",
+      "poste_tras_1",
+      "poste_tras_2",
+      "poste_puerta_izq",
+      "poste_puerta_der"
+     ],
+     "on": "esq_dd",
+     "from": "+z"
+    },
+    {
+     "add": "riel_der_1",
+     "on": "esq_dd",
+     "from": "+z"
+    },
+    {
+     "add": "riel_der_2",
+     "on": "poste_der_1",
+     "from": "+z"
+    },
+    {
+     "add": "riel_der_3",
+     "on": "poste_der_2",
+     "from": "+z"
+    },
+    {
+     "add": "riel_der_4",
+     "on": "poste_der_3",
+     "from": "+z"
+    },
+    {
+     "add": "riel_izq_1",
+     "on": "esq_di",
+     "from": "+z"
+    },
+    {
+     "add": "riel_izq_2",
+     "on": "poste_izq_1",
+     "from": "+z"
+    },
+    {
+     "add": "riel_izq_3",
+     "on": "poste_izq_2",
+     "from": "+z"
+    },
+    {
+     "add": "riel_izq_4",
+     "on": "poste_izq_3",
+     "from": "+z"
+    },
+    {
+     "add": "riel_tras_1",
+     "on": "esq_ti",
+     "from": "+z"
+    },
+    {
+     "add": "riel_tras_2",
+     "on": "poste_tras_1",
+     "from": "+z"
+    },
+    {
+     "add": "riel_tras_3",
+     "on": "poste_tras_2",
+     "from": "+z"
+    },
+    {
+     "add": "riel_del_izq",
+     "on": "esq_di",
+     "from": "+z"
+    },
+    {
+     "add": "riel_del_der",
+     "on": "poste_puerta_der",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "esc_der_1_a",
+      "esc_der_1_b"
+     ],
+     "on": "riel_der_1",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "esc_der_2_a",
+      "esc_der_2_b"
+     ],
+     "on": "riel_der_2",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "esc_der_3_a",
+      "esc_der_3_b"
+     ],
+     "on": "riel_der_3",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "esc_der_4_a",
+      "esc_der_4_b"
+     ],
+     "on": "riel_der_4",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "esc_izq_1_a",
+      "esc_izq_1_b"
+     ],
+     "on": "riel_izq_1",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "esc_izq_2_a",
+      "esc_izq_2_b"
+     ],
+     "on": "riel_izq_2",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "esc_izq_3_a",
+      "esc_izq_3_b"
+     ],
+     "on": "riel_izq_3",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "esc_izq_4_a",
+      "esc_izq_4_b"
+     ],
+     "on": "riel_izq_4",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "esc_tras_1_a",
+      "esc_tras_1_b"
+     ],
+     "on": "riel_tras_1",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "esc_tras_2_a",
+      "esc_tras_2_b"
+     ],
+     "on": "riel_tras_2",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "esc_tras_3_a",
+      "esc_tras_3_b"
+     ],
+     "on": "riel_tras_3",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "esc_del_izq_a",
+      "esc_del_izq_b"
+     ],
+     "on": "riel_del_izq",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "esc_del_der_a",
+      "esc_del_der_b"
+     ],
+     "on": "riel_del_der",
+     "from": "+y"
+    },
+    {
+     "add": "dintel",
+     "on": "poste_puerta_izq",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "esc_dintel_a",
+      "esc_dintel_b"
+     ],
+     "on": "dintel",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(dintel, esc_dintel_a)"
+   }
+  },
+  {
+   "title": "Anclá las bases al piso",
+   "note": "Antes, averiguá si pasan caños, cables o losa radiante por ahí: un agujero puede ser grave.\nPostes a plomo. Mecha de widia de 12 mm, 85 mm de hondo; soplá el polvo con anteojos y barbijo.\n4 anclajes por base, a la fuerza que diga el fabricante. Hace falta hormigón sano de 12 cm o más.",
+   "moves": [
+    {
+     "add": "anc_edd",
+     "on": "base_edd",
+     "from": "+z"
+    },
+    {
+     "add": "anc_edi",
+     "on": "base_edi",
+     "from": "+z"
+    },
+    {
+     "add": "anc_etd",
+     "on": "base_etd",
+     "from": "+z"
+    },
+    {
+     "add": "anc_eti",
+     "on": "base_eti",
+     "from": "+z"
+    },
+    {
+     "add": "anc_der_1",
+     "on": "base_der_1",
+     "from": "+z"
+    },
+    {
+     "add": "anc_der_2",
+     "on": "base_der_2",
+     "from": "+z"
+    },
+    {
+     "add": "anc_der_3",
+     "on": "base_der_3",
+     "from": "+z"
+    },
+    {
+     "add": "anc_izq_1",
+     "on": "base_izq_1",
+     "from": "+z"
+    },
+    {
+     "add": "anc_izq_2",
+     "on": "base_izq_2",
+     "from": "+z"
+    },
+    {
+     "add": "anc_izq_3",
+     "on": "base_izq_3",
+     "from": "+z"
+    },
+    {
+     "add": "anc_tras_1",
+     "on": "base_tras_1",
+     "from": "+z"
+    },
+    {
+     "add": "anc_tras_2",
+     "on": "base_tras_2",
+     "from": "+z"
+    },
+    {
+     "add": "anc_puerta_izq",
+     "on": "base_puerta_izq",
+     "from": "+z"
+    },
+    {
+     "add": "anc_puerta_der",
+     "on": "base_puerta_der",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "wrench",
+    "on": "joints(anc_edd, base_edd)"
+   }
+  },
+  {
+   "title": "Atornillá los paneles por afuera",
+   "note": "Policarbonato abajo y malla arriba. 6 M8 x 14 con tuerca T por panel, con arandela en el policarbonato y sin aplastarlo.\nEntre panel y panel, ninguna abertura de más de 40 mm.\nAbajo quedan 16 cm libres y un chico puede pasar: no uses la máquina hasta cerrarlos con un zócalo rígido, también en las puertas.",
+   "moves": [
+    {
+     "add": "claro_der_1",
+     "on": "riel_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "t_claro_der_1",
+     "on": "claro_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "malla_der_1",
+     "on": "riel_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "t_malla_der_1",
+     "on": "malla_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "claro_der_2",
+     "on": "riel_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "t_claro_der_2",
+     "on": "claro_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "malla_der_2",
+     "on": "riel_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "t_malla_der_2",
+     "on": "malla_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "claro_der_3",
+     "on": "riel_der_3",
+     "from": "+x"
+    },
+    {
+     "add": "t_claro_der_3",
+     "on": "claro_der_3",
+     "from": "+x"
+    },
+    {
+     "add": "malla_der_3",
+     "on": "riel_der_3",
+     "from": "+x"
+    },
+    {
+     "add": "t_malla_der_3",
+     "on": "malla_der_3",
+     "from": "+x"
+    },
+    {
+     "add": "claro_der_4",
+     "on": "riel_der_4",
+     "from": "+x"
+    },
+    {
+     "add": "t_claro_der_4",
+     "on": "claro_der_4",
+     "from": "+x"
+    },
+    {
+     "add": "malla_der_4",
+     "on": "riel_der_4",
+     "from": "+x"
+    },
+    {
+     "add": "t_malla_der_4",
+     "on": "malla_der_4",
+     "from": "+x"
+    },
+    {
+     "add": "claro_izq_1",
+     "on": "riel_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "t_claro_izq_1",
+     "on": "claro_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "malla_izq_1",
+     "on": "riel_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "t_malla_izq_1",
+     "on": "malla_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "claro_izq_2",
+     "on": "riel_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "t_claro_izq_2",
+     "on": "claro_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "malla_izq_2",
+     "on": "riel_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "t_malla_izq_2",
+     "on": "malla_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "claro_izq_3",
+     "on": "riel_izq_3",
+     "from": "-x"
+    },
+    {
+     "add": "t_claro_izq_3",
+     "on": "claro_izq_3",
+     "from": "-x"
+    },
+    {
+     "add": "malla_izq_3",
+     "on": "riel_izq_3",
+     "from": "-x"
+    },
+    {
+     "add": "t_malla_izq_3",
+     "on": "malla_izq_3",
+     "from": "-x"
+    },
+    {
+     "add": "claro_izq_4",
+     "on": "riel_izq_4",
+     "from": "-x"
+    },
+    {
+     "add": "t_claro_izq_4",
+     "on": "claro_izq_4",
+     "from": "-x"
+    },
+    {
+     "add": "malla_izq_4",
+     "on": "riel_izq_4",
+     "from": "-x"
+    },
+    {
+     "add": "t_malla_izq_4",
+     "on": "malla_izq_4",
+     "from": "-x"
+    },
+    {
+     "add": "claro_tras_1",
+     "on": "riel_tras_1",
+     "from": "+y"
+    },
+    {
+     "add": "t_claro_tras_1",
+     "on": "claro_tras_1",
+     "from": "+y"
+    },
+    {
+     "add": "malla_tras_1",
+     "on": "riel_tras_1",
+     "from": "+y"
+    },
+    {
+     "add": "t_malla_tras_1",
+     "on": "malla_tras_1",
+     "from": "+y"
+    },
+    {
+     "add": "claro_tras_2",
+     "on": "riel_tras_2",
+     "from": "+y"
+    },
+    {
+     "add": "t_claro_tras_2",
+     "on": "claro_tras_2",
+     "from": "+y"
+    },
+    {
+     "add": "malla_tras_2",
+     "on": "riel_tras_2",
+     "from": "+y"
+    },
+    {
+     "add": "t_malla_tras_2",
+     "on": "malla_tras_2",
+     "from": "+y"
+    },
+    {
+     "add": "claro_tras_3",
+     "on": "riel_tras_3",
+     "from": "+y"
+    },
+    {
+     "add": "t_claro_tras_3",
+     "on": "claro_tras_3",
+     "from": "+y"
+    },
+    {
+     "add": "malla_tras_3",
+     "on": "riel_tras_3",
+     "from": "+y"
+    },
+    {
+     "add": "t_malla_tras_3",
+     "on": "malla_tras_3",
+     "from": "+y"
+    },
+    {
+     "add": "claro_del_izq",
+     "on": "riel_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "t_claro_del_izq",
+     "on": "claro_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "malla_del_izq",
+     "on": "riel_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "t_malla_del_izq",
+     "on": "malla_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "claro_del_der",
+     "on": "riel_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "t_claro_del_der",
+     "on": "claro_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "malla_del_der",
+     "on": "riel_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "t_malla_del_der",
+     "on": "malla_del_der",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(t_malla_der_1, malla_der_1)"
+   }
+  },
+  {
+   "title": "Armá las dos hojas de la puerta",
+   "note": "Sobre el piso, con las diagonales iguales. Son iguales en espejo.\nBisagras, manija y llave de la traba con M8 x 16 y tuerca T.",
+   "moves": [
+    {
+     "add": [
+      "hoja_izq.riel_ab",
+      "hoja_izq.riel_me",
+      "hoja_izq.riel_ar"
+     ],
+     "on": "hoja_izq.parante_a",
+     "from": "+x"
+    },
+    {
+     "add": "hoja_izq.parante_b",
+     "on": "hoja_izq.riel_me",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "hoja_izq.esc_a0",
+      "hoja_izq.esc_b0"
+     ],
+     "on": "hoja_izq.riel_ab",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "hoja_izq.esc_a1",
+      "hoja_izq.esc_b1"
+     ],
+     "on": "hoja_izq.riel_me",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "hoja_izq.esc_a2",
+      "hoja_izq.esc_b2"
+     ],
+     "on": "hoja_izq.riel_ar",
+     "from": "+y"
+    },
+    {
+     "add": "hoja_izq.claro",
+     "on": "hoja_izq.riel_me",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_izq.t_claro",
+     "on": "hoja_izq.claro",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_izq.malla",
+     "on": "hoja_izq.riel_me",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_izq.t_malla",
+     "on": "hoja_izq.malla",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "hoja_izq.bis_0",
+      "hoja_izq.bis_1",
+      "hoja_izq.bis_2"
+     ],
+     "on": "hoja_izq.parante_a",
+     "from": "+y"
+    },
+    {
+     "add": "hoja_izq.manija",
+     "on": "hoja_izq.malla",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_izq.llave",
+     "on": "hoja_izq.parante_b",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "hoja_der.riel_ab",
+      "hoja_der.riel_me",
+      "hoja_der.riel_ar"
+     ],
+     "on": "hoja_der.parante_a",
+     "from": "-x"
+    },
+    {
+     "add": "hoja_der.parante_b",
+     "on": "hoja_der.riel_me",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "hoja_der.esc_a0",
+      "hoja_der.esc_b0"
+     ],
+     "on": "hoja_der.riel_ab",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "hoja_der.esc_a1",
+      "hoja_der.esc_b1"
+     ],
+     "on": "hoja_der.riel_me",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "hoja_der.esc_a2",
+      "hoja_der.esc_b2"
+     ],
+     "on": "hoja_der.riel_ar",
+     "from": "+y"
+    },
+    {
+     "add": "hoja_der.claro",
+     "on": "hoja_der.riel_me",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_der.t_claro",
+     "on": "hoja_der.claro",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_der.malla",
+     "on": "hoja_der.riel_me",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_der.t_malla",
+     "on": "hoja_der.malla",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "hoja_der.bis_0",
+      "hoja_der.bis_1",
+      "hoja_der.bis_2"
+     ],
+     "on": "hoja_der.parante_a",
+     "from": "+y"
+    },
+    {
+     "add": "hoja_der.manija",
+     "on": "hoja_der.malla",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_der.llave",
+     "on": "hoja_der.parante_b",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(hoja_izq.riel_me, hoja_izq.parante_a)"
+   }
+  },
+  {
+   "title": "Colgá las puertas entre dos",
+   "note": "Abren hacia afuera. Cada hoja pesa unos {hoja_izq.mass as mass}: una persona la sostiene y otra atornilla.\nDejá la misma luz arriba y abajo.",
+   "moves": [
+    {
+     "add": [
+      "bis_der_1",
+      "bis_der_2",
+      "bis_der_3"
+     ],
+     "on": "poste_puerta_der",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_der.bis_0",
+     "on": "bis_der_1",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "bis_izq_1",
+      "bis_izq_2",
+      "bis_izq_3"
+     ],
+     "on": "poste_puerta_izq",
+     "from": "-y"
+    },
+    {
+     "add": "hoja_izq.bis_0",
+     "on": "bis_izq_1",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(bis_izq_1, poste_puerta_izq)"
+   }
+  },
+  {
+   "title": "Poné trabas, botonera y baliza",
+   "note": "Una traba por hoja, en el dintel: la llave tiene que entrar sin forzar. El botón verde de escape queda del lado de adentro.\nBotonera afuera, desde donde se ve toda la máquina. Desde adentro no se tiene que alcanzar el rearme.",
+   "moves": [
+    {
+     "add": [
+      "traba_izq",
+      "traba_der"
+     ],
+     "on": "dintel",
+     "from": "+y"
+    },
+    {
+     "add": "mando",
+     "on": "malla_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "baliza",
+     "on": "esq_dd",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(traba_izq, dintel)"
+   }
+  },
+  {
+   "title": "Conectalo al circuito de parada",
+   "note": "Sin esta conexión el cerco no protege: la puerta tiene que parar la máquina.\nLas dos trabas y la parada de la botonera van al relé de seguridad del tablero, cada una con sus dos canales. Está en los pasos de la CNC, y lo hace alguien con experiencia en seguridad de máquinas.\nProbá: con una hoja abierta nada arranca, y en marcha ninguna se abre. El botón verde abre desde adentro y para todo.\nEl marco y las puertas van conectados a tierra, y eso lo hace el electricista.",
+   "show": [
+    "traba_izq",
+    "traba_der",
+    "mando",
+    "baliza"
+   ],
+   "do": "none"
+  }
+ ]
+}

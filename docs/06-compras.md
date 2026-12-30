@@ -1,19 +1,20 @@
 # Lista de compras
 
 > [!WARNING]
-> **Todavía no compres con esta lista.** Falta la revisión de seguridad y las medidas pueden cambiar.
+> **Todavía no compres con esta lista.** El diseño sigue cambiando y le falta la revisión de una persona calificada.
 
 
-## Barras y placas para cortar
+## Máquina
+
+### Barras y placas para cortar
 
 | Cantidad | Qué | Cortes de cada barra o placa |
 | --- | --- | --- |
 | 2 | Perfil de aluminio 80x160, ranura 8, barra de 6 m | 2 con: Perfil 80x160: 2100 mm, Perfil 80x160: 3200 mm |
-| 5 | Perfil de aluminio 80x80, ranura 8, barra de 6 m | 2 con: Perfil 80x80 × 3: 586 mm, Perfil 80x80 × 2: 1990 mm; 3 con: Perfil 80x80 × 3: 1880 mm |
-| 11 | Perfil de aluminio 40x80, ranura 8, barra de 6 m | 1 con: Perfil 40x80: 1480 mm, Perfil 40x80: 1990 mm, Perfil 40x80: 2320 mm; 4 con: Perfil 40x80: 1840 mm, Perfil 40x80 × 2: 1990 mm; 1 con: Perfil 40x80 × 2: 1880 mm, Perfil 40x80: 1990 mm; 1 con: Perfil 40x80: 520 mm, Perfil 40x80 × 2: 1480 mm, Perfil 40x80: 1880 mm; 1 con: Perfil 40x80: 520 mm, Perfil 40x80 × 3: 1120 mm, Perfil 40x80: 1480 mm; 1 con: Perfil 40x80 × 5: 1120 mm; 1 con: Perfil 40x80 × 2: 1027 mm, Perfil 40x80 × 3: 1120 mm; 1 con: Perfil 40x80 × 4: 1027 mm |
-| 4 | Policarbonato compacto 4 mm, 3050 x 2050 mm | 1 con: Panel transparente × 4: 1196 × 938 mm, Panel transparente × 2: 938 × 584 mm; 1 con: Panel transparente × 4: 1196 × 938 mm; 1 con: Panel transparente × 2: 1196 × 938 mm, Panel transparente con paso de cables: 1196 × 938 mm; 1 con: Panel transparente × 2: 1183 × 938 mm |
+| 4 | Perfil de aluminio 80x80, ranura 8, barra de 6 m | 3 con: Perfil 80x80 × 3: 1880 mm; 1 con: Perfil 80x80 × 6: 586 mm |
+| 3 | Perfil de aluminio 40x80, ranura 8, barra de 6 m | 1 con: Perfil 40x80 × 3: 1880 mm; 1 con: Perfil 40x80: 500 mm, Perfil 40x80 × 3: 1480 mm; 1 con: Perfil 40x80 × 2: 1390 mm, Perfil 40x80: 1480 mm |
 
-## Componentes que figuran en el modelo
+### Componentes
 
 | Cantidad | Pieza | Especificación |
 | --- | --- | --- |
@@ -21,24 +22,15 @@
 | 40 | Tornillo Allen | DIN 912 8.8 M10 x 25 |
 | 48 | Tornillo Allen | DIN 912 8.8 M8 x 16 |
 | 4 | Tope de goma | Tope de goma 30x30 M8 |
-| 82 | Escuadra 80x80 | Escuadra 80x80x40 ranura 8, con 4 tornillos M8x16 y tuercas T |
+| 44 | Escuadra 80x80 | Escuadra 80x80x40 ranura 8, con 4 tornillos M8x16 y tuercas T |
 | 4 | Guia lineal 20 | HGR20 x 3160 |
 | 8 | Cremallera modulo 1,5 | Cremallera M1,5 recta 15x15 x 1000 mm, 8 agujeros M5 con caja |
 | 4 | Parada de emergencia | Parada de emergencia con caja, 2 contactos NC, enclavada |
 | 2 | Placa de MDF de la cama | MDF 18 mm 1830 x 2750 |
 | 1 | Tablero electrico | Gabinete 600x500x200 IP54, armado |
+| 8 | Anclaje de piso | Anclaje de expansion M12x100 |
 | 3 | Angulo de bandeja | Angulo 45x45x5 x 60 mm, 3 agujeros de 9 mm |
 | 11 | Tornillo Allen | DIN 912 8.8 M8 x 75 |
-| 56 | Anclaje de piso | Anclaje de expansion M12x100 |
-| 180 | Tornillo Allen | DIN 912 8.8 M8 x 14 |
-| 11 | Panel de malla | Malla electrosoldada 40x40x4, marco planchuela, 1196 x 898 |
-| 2 | Panel de malla | Malla electrosoldada 40x40x4, marco planchuela, 584 x 898 |
-| 6 | Bisagra, lado poste | Bisagra reforzada 120 mm para perfil ranura 8, 40 kg |
-| 2 | Traba de seguridad de puerta | Enclavamiento de seguridad con bloqueo, 24 V, 2 canales NC, liberacion de escape desde adentro |
-| 1 | Puesto de mando exterior | Botonera con parada de emergencia, rearme azul con llave y marcha verde |
-| 1 | Baliza con sirena | Baliza ambar con sirena, 24 V |
-| 2 | Panel de malla | Malla electrosoldada 40x40x4, marco planchuela, 1183 x 898 |
-| 2 | Manija de puerta | Manija puente 200 mm, M8 |
 | 16 | Tornillo Allen | DIN 912 8.8 M10 x 35 |
 | 48 | Tornillo Allen | DIN 912 8.8 M5 x 18 |
 | 16 | Patin para guia 20 | HGH20CA |
@@ -65,13 +57,13 @@
 | 1 | Cepillo de la zapata | Cepillo de nylon en tira 50 mm, 85 cm |
 | 3 | Pinon de 20 dientes | Pinon M1,5 Z20 ancho 15, eje 14 |
 
-## Lo demás: tornillería, electricidad, polvo e insumos
+### Tornillería, electricidad e insumos
 
 | Cantidad | Qué | Detalle |
 | --- | --- | --- |
 | 420 | Tuercas T para ranura 8, M5 | Guías, cremalleras, clips y paradas. |
 | 32 | Tuercas T para ranura 8, M6 | Cama. |
-| 320 | Tuercas T para ranura 8, M8 | Placas, paneles, puertas, mordazas y bandejas. |
+| 130 | Tuercas T para ranura 8, M8 | Placas, mordazas, bandejas y tablero. Las del cerco van en su lista. |
 | 330 | Tornillos Allen M5 x 20 | Guías y motores. La lista ya tiene 5 % de sobra. |
 | 115 | Tornillos Allen M5 x 16 | Cremalleras, motores y paradas. |
 | 5 | Tornillos fresados M5 x 16 | Soporte de la tuerca a bolas. |
@@ -79,7 +71,7 @@
 | 30 | Tornillos fresados M6 x 25 | Primera placa de la cama. |
 | 8 | Tornillos Allen M6 x 16 |  |
 | 4 | Espárragos M6 x 20 |  |
-| 55 | Tornillos Allen M8 x 16 | Bandejas, bisagras, trabas y manijas. Aparte de los que figuran con la máquina. |
+| 20 | Tornillos Allen M8 x 16 | Bandejas. Aparte de los que figuran con la máquina. |
 | 6 | Tornillos Allen M8 x 20 | Tablero. |
 | 6 | Tornillos Allen M8 x 25 con tuerca | Placa del motor del ancho. |
 | 6 | Tornillos M4 x 20 | Apoyo FK12, a la placa roscada. |
@@ -97,10 +89,10 @@
 | 4 | Cables de motor y encoder, 8 m | Los del kit traen 1 o 3 m: pedí la extensión mallada y flexible. |
 | 2 | Fuente 220 V a 36 V, 400 W | Una cada dos motores. |
 | 1 | Fuente 220 V a 24 V, 5 A | Control, sensores, freno y seguridad. |
-| 1 | Variador 2,2 kW, entrada 220 V monofásica, salida 220 V trifásica | Que llegue a 400 Hz y tenga entrada de paro. Los que piden 380 V no te sirven. |
+| 1 | Variador 2,2 kW, entrada 220 V monofásica, salida 220 V trifásica | Que llegue a 400 Hz y tenga entrada STO certificada de dos canales, que corta la fuerza al husillo. Los que piden 380 V no te sirven. |
 | 1 | Resistencia de frenado para el variador | La que indique su manual. Hace que el husillo pare en segundos. |
 | 1 | Filtro de línea monofásico 30 A | Va antes del variador. |
-| 1 | Relé de seguridad de 2 canales, 24 V | Con rearme manual, y evaluador para bordes de 8k2. Entradas para 5 paradas, 2 trabas y 6 bordes. Comprá relé y bordes al mismo proveedor. |
+| 1 | Relé de seguridad de 2 canales, 24 V | Con rearme manual, y evaluador para bordes de 8k2. Entradas para 5 paradas, 2 trabas y 6 bordes. Comprá relé y bordes al mismo proveedor. Las 2 trabas y la quinta parada vienen con el cerco. |
 | 2 | Contactor 40 A (AC-1), bobina 24 V CC, contactos guiados |  |
 | 1 | Relé 24 V para el freno |  |
 | 1 | Llave general trabable, 40 A | Con lugar para candado. Comprá también el candado. |
@@ -115,7 +107,7 @@
 | Ver detalle | Manguera antiestática de 100 mm | 8 m, con alambre para la tierra y 4 abrazaderas. |
 | 4 | Fresa de compresión de 6 mm, de repuesto | Aparte de la que figura en la máquina. |
 | 2 | Fresa recta de 6 mm, 2 filos | Ranuras del LED. |
-| 1 | Fresa para rectificar de 25 mm | Vástago de 12 mm o menos. |
+| 1 | Fresa para rectificar de 25 mm | Vástago de 12 mm o menos. Pedí la velocidad máxima por escrito. |
 | 3 | Mecha de 3 mm |  |
 | Ver detalle | Pinzas ER20 de 3, 6 y 12 mm | Una de cada una, con las dos llaves. |
 | 1 | Sonda de altura para husillo | 24 V, para tomar el cero de la fresa. |
@@ -124,13 +116,12 @@
 | Ver detalle | Anteojos, protección auditiva y barbijos P2 | Para cada persona del taller. |
 | 1 | Computadora con puerto de red | Una común alcanza para diseñar y mandar los cortes. |
 | Ver detalle | Programas | FreeCAD para diseñar y generar cortes, y gSender o ioSender para manejar la máquina. Los tres son gratis. FreeCAD se maneja con Python, útil para automatizar pedidos. |
-| 40 | Tornillos fresados M10 x 30 | Postes a sus bases. |
+| 5 | Tornillos fresados M10 x 30 | Postes del tablero a sus bases. |
 | 1 | Mecha de widia de 12 mm para rotomartillo |  |
-| 1 | Temporizador de seguridad o detector de velocidad cero | Para soltar las puertas recién cuando el husillo paró. El especialista en seguridad elige cuál. |
-| Ver detalle | Carteles de advertencia | Uno por lado del cerco. |
+| 1 | Detector de velocidad cero, de seguridad | Para soltar las puertas recién cuando el husillo paró de verdad. No lo cambies por un temporizador. |
 | Ver detalle | Filamento PETG | Unos 350 g. Con un rollo de 1 kg alcanza. |
 
-## Herramientas
+### Herramientas
 
 - Llaves Allen de 3 a 14 mm
 - Llaves fijas
@@ -152,6 +143,53 @@
 - Pinza para punteras
 - Impresora 3D
 
-En los cortes, `× 3: 586 mm` quiere decir 3 piezas de 586 mm. Cada corte se come unos 5 mm.
+## Jaula de seguridad
 
-Las placas de acero están aparte, en [modelos/laser](../modelos/laser/README.md).
+### Barras y placas para cortar
+
+| Cantidad | Qué | Cortes de cada barra o placa |
+| --- | --- | --- |
+| 2 | Perfil de aluminio 80x80, ranura 8, barra de 6 m | 2 con: Perfil 80x80 × 2: 1990 mm |
+| 9 | Perfil de aluminio 40x80, ranura 8, barra de 6 m | 1 con: Perfil 40x80: 1120 mm, Perfil 40x80: 1990 mm, Perfil 40x80: 2320 mm; 4 con: Perfil 40x80: 1840 mm, Perfil 40x80 × 2: 1990 mm; 1 con: Perfil 40x80 × 3: 1120 mm, Perfil 40x80: 1990 mm; 1 con: Perfil 40x80 × 5: 1120 mm; 1 con: Perfil 40x80 × 3: 1027 mm, Perfil 40x80 × 2: 1120 mm; 1 con: Perfil 40x80 × 2: 520 mm, Perfil 40x80 × 3: 1027 mm |
+| 4 | Policarbonato compacto 4 mm, 3050 x 2050 mm | 1 con: Panel transparente × 4: 1196 × 938 mm, Panel transparente × 2: 938 × 584 mm; 1 con: Panel transparente × 4: 1196 × 938 mm; 1 con: Panel transparente × 2: 1196 × 938 mm, Panel transparente con paso de cables: 1196 × 938 mm; 1 con: Panel transparente × 2: 1183 × 938 mm |
+
+### Componentes
+
+| Cantidad | Pieza | Especificación |
+| --- | --- | --- |
+| 56 | Anclaje de piso | Anclaje de expansion M12x100 |
+| 40 | Escuadra 80x80 | Escuadra 80x80x40 ranura 8, con 4 tornillos M8x16 y tuercas T |
+| 180 | Tornillo Allen | DIN 912 8.8 M8 x 14 |
+| 11 | Panel de malla | Malla electrosoldada 40x40x4, marco planchuela, 1196 x 898 |
+| 2 | Panel de malla | Malla electrosoldada 40x40x4, marco planchuela, 584 x 898 |
+| 6 | Bisagra, lado poste | Bisagra reforzada 120 mm para perfil ranura 8, 40 kg |
+| 2 | Traba de seguridad de puerta | Enclavamiento de seguridad con bloqueo, 24 V, 2 canales NC, liberacion de escape desde adentro |
+| 1 | Puesto de mando exterior | Botonera con parada de emergencia, rearme azul con llave y marcha verde |
+| 1 | Baliza con sirena | Baliza ambar con sirena, 24 V |
+| 2 | Panel de malla | Malla electrosoldada 40x40x4, marco planchuela, 1183 x 898 |
+| 2 | Manija de puerta | Manija puente 200 mm, M8 |
+
+### Tornillería, electricidad e insumos
+
+| Cantidad | Qué | Detalle |
+| --- | --- | --- |
+| 240 | Tuercas T para ranura 8, M8 | Paneles, puertas y accesorios. |
+| 45 | Tornillos Allen M8 x 16 | Bisagras, trabas, manijas, botonera y baliza. |
+| 40 | Tornillos fresados M10 x 30 | Postes a sus bases. |
+| 1 | Mecha de widia de 12 mm para rotomartillo |  |
+| Ver detalle | Carteles de advertencia | Uno por lado del cerco. |
+| 90 | Arandelas anchas M8 | Una por tornillo de panel de policarbonato. |
+
+### Herramientas
+
+- Llaves Allen de 5 a 8 mm
+- Llaves fijas
+- Torquímetro
+- Taladro
+- Macho M10
+- Rotomartillo
+- Nivel
+- Cinta métrica
+- Escalera
+
+En los cortes, `× 3: 586 mm` quiere decir 3 piezas de 586 mm. Cada corte se come unos 5 mm. Las placas de acero están aparte, en [modelos/laser](../modelos/laser/README.md).

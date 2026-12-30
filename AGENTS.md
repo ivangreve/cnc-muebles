@@ -43,6 +43,7 @@ Decí que corten la energía y frená el trabajo si hay:
 - No digas que la máquina es segura ni que cumple una norma. No fue ensayada.
 - No envíes un archivo de corte a la máquina ni la pongas en movimiento por tu cuenta. Una persona presente lo aprueba y lo ejecuta.
 - No agregues un láser a esta máquina.
+- No propongas probar las paradas de la mesa con el puente en movimiento, ni entrar a la jaula con la máquina energizada.
 
 ## Al terminar
 

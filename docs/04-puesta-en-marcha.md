@@ -1,6 +1,6 @@
 # Puesta en marcha y calibración
 
-Es un resumen. El detalle está en los pasos 42 a 48 del [armado](07-armado.md).
+Es un resumen. El detalle está en los últimos pasos de la máquina, en el [armado](07-armado.md).
 
 Háganlo entre dos: una persona maneja y la otra queda junto a una parada de emergencia, afuera del cerco.
 
@@ -8,9 +8,10 @@ Háganlo entre dos: una persona maneja y la otra queda junto a una parada de eme
 
 - [ ] El electricista terminó y midió la puesta a tierra.
 - [ ] Sin fresa colocada.
-- [ ] Cada parada de emergencia corta la energía de motores y husillo.
+- [ ] Las 4 paradas de la mesa hacen caer el relé de seguridad. Se prueban **con todo quieto y el movimiento bloqueado**, nunca desde adentro con el puente andando.
+- [ ] La parada de la botonera, afuera, corta la energía de motores y husillo.
 - [ ] Abrir la puerta del cerco detiene la máquina.
-- [ ] Cada borde sensible detiene el puente.
+- [ ] Cada borde sensible detiene el puente. Se prueba con un bloque de espuma, desde afuera.
 - [ ] Después de cada parada, la máquina no arranca hasta rearmarla.
 
 Si algo falla, se corta la energía y no se sigue.
@@ -32,7 +33,7 @@ Si algo falla, se corta la energía y no se sigue.
 
 ## 4. Escuadra del puente
 
-1. Con un lápiz o una punta en lugar de la fresa, marcar un rectángulo de 1800 x 2400 mm.
+1. Marcar un rectángulo de 1800 x 2400 mm.
 2. Medir las dos diagonales. Las dos tienen que dar 3000 mm.
 3. Si difieren más de 0,5 mm, corregir el desfase entre los dos motores del eje largo y repetir.
 

@@ -17,12 +17,14 @@ Léanlo completo antes de comprar, y otra vez antes de energizar. Ninguna de est
 
 ## Reglas fijas
 
-1. La parada de emergencia tiene que cortar la energía de los motores y de la fresa **por circuito, no por software**.
-2. Las protecciones no se puentean, ni siquiera para probar.
-3. Después de una parada, la máquina no arranca sola: alguien tiene que rearmarla.
-4. Nada de ropa suelta, pelo suelto, anillos ni guantes cerca de la fresa girando.
-5. Chicos y mascotas, fuera del taller.
-6. Prueben las paradas, la puerta y los bordes sensibles **antes de cada jornada**.
+1. La parada de emergencia tiene que cortar la fuerza de los motores y de la fresa **por circuito, no por software**. El variador lleva entrada STO de dos canales.
+2. La puerta se destraba cuando un detector confirma que la fresa paró. **Nunca por tiempo.**
+3. Las protecciones no se puentean, ni siquiera para probar.
+4. Después de una parada, la máquina no arranca sola: alguien tiene que rearmarla.
+5. Nada de ropa suelta, pelo suelto, anillos ni guantes cerca de la fresa girando.
+6. Para cambiar la fresa: llave general cortada con candado y un taco debajo del cabezal.
+7. Chicos y mascotas, fuera del taller.
+8. Prueben paradas, puertas y bordes todas las semanas, en el orden de la [puesta en marcha](04-puesta-en-marcha.md).
 
 ## La jaula es un modelo aparte, no un accesorio
 

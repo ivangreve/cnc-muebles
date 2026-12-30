@@ -11,7 +11,7 @@ Valores provisorios, hasta que termine la revisión del diseño.
 | Recorrido vertical (Z) | 170 mm |
 | Espacio que ocupa la máquina sola | 2,5 x 3,4 m |
 | Espacio con la jaula | 3,8 x 5,2 m, más 3 m adelante para entrar las placas y 1 m atrás para abrir el tablero |
-| Peso de la máquina | Unos 670 kg, sin tablero ni jaula |
+| Peso de la máquina | Unos 715 kg con el pie del tablero, sin la jaula |
 | Peso de la jaula | Unos 515 kg |
 | Motor de la fresa | 2,2 kW, con variador de entrada monofásica 220 V |
 | Estructura | Perfiles de aluminio atornillados, sin soldadura |
