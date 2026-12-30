@@ -1,0 +1,19 @@
+partdown 3
+part "Mando colgante de ajuste" {
+  material "ABS"
+  color "#e2a21f"
+  bought
+  designation "Mando colgante con habilitacion de 3 posiciones, parada de emergencia y teclas de avance mantenido, cable espiral 5 m"
+  // why: para ajustar despacio con la puerta abierta; al soltarlo o apretarlo de mas, todo para
+  sketch s on xz { p = rect(76 mm, 220 mm, corner: 12 mm) }
+  cuerpo = extrude(s, 42 mm)
+  sketch h on cuerpo.front { p = circle(d: 32 mm, center: [0, 82 mm]) }
+  hongo = extrude(h, 18 mm)
+  sketch k on cuerpo.front { p = repeat(circle(d: 14 mm), at: grid(center: [0, 36 mm], count: [2, 2], step: [30 mm, 26 mm])) }
+  teclas = extrude(k, 4 mm)
+  sketch e on cuerpo.right { p = rect(18 mm, 60 mm, center: [-21 mm, 30 mm], corner: 6 mm) }
+  habilitacion = extrude(e, 5 mm)
+  color hongo "#c62828"
+  color habilitacion "#5a6169"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

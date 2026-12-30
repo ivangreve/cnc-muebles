@@ -10,6 +10,8 @@ part "Placa del husillo" {
   a_patines = hole(placa.front, at: [[-59 mm, 957 mm], [-59 mm, 993 mm], [-59 mm, 1127 mm], [-59 mm, 1163 mm], [-91 mm, 957 mm], [-91 mm, 993 mm], [-91 mm, 1127 mm], [-91 mm, 1163 mm], [59 mm, 957 mm], [59 mm, 993 mm], [59 mm, 1127 mm], [59 mm, 1163 mm], [91 mm, 957 mm], [91 mm, 993 mm], [91 mm, 1127 mm], [91 mm, 1163 mm]], d: 5.5 mm)
   a_cambio = hole(placa.front, at: [[-85 mm, 1020 mm], [85 mm, 1020 mm], [-85 mm, 1100 mm], [85 mm, 1100 mm]], thread: "M8")
   a_guias = hole(placa.front, at: [[-72 mm, 1060 mm], [72 mm, 1060 mm]], d: 8 mm)
+  // Encastre de la traba del cabezal en alto
+  a_traba = hole(placa.front, at: [-45 mm, 1175 mm], d: 12.5 mm)
   // why: fresados, para que la cabeza quede al ras y la placa salga por laser
   a_tuerca = hole(placa.front, at: grid(center: [0, 1060 mm], count: [2, 2], step: [38 mm, 24 mm]), d: 5.5 mm, countersink_d: 11 mm)
   frame t5 = axis(a_patines, at: placa.front)

@@ -1,0 +1,57 @@
+{
+ "title": "Persona contra el travesaño",
+ "format": "5.163",
+ "target": 2,
+ "maxDeflection": "20 mm",
+ "body": "riel_der_2",
+ "inputs": [
+  "90 kg * gravity",
+  "riel_der_2.ysize"
+ ],
+ "partMaterial": "6063-T5",
+ "madeFor": {
+  "loads": "source=da4krzk2166136261;axis=z;parts=05riu,2,0 2qaid,2,0 6objq,1,0 6pjqz,49,0 6skzx,14,0 9m0tv,1,0 c5v36,26,2 i9wc4,56,0 jz1wg,6,0 km6gy,1,0 m8nzm,2,0 nuppa,1,0 qf5gz,244,2 qpuh0,1,0 sdgwm,1,0 szozx,1,0 v9ffg,92,2 vu3og,2,0 xn493,6,0 yuhp3,14,2 ztpoh,1,0;c5v36:contact=-20,20,20,20,20,20 -40,40,-40,2,-2,40 0,1120,0,0,1120,1120;qf5gz:contact=-20,20,10,10,20,20 -40,40,-26,14,-14,26 0,1120,554,554,566,566;v9ffg:contact=-20,20,-20,-20,20,20 -40,40,40,40,40,40 0,1120,0,1040,80,1120;yuhp3:contact=-20,20,-20,-20,20,20 -40,40,-40,-40,40,40 0,1120,0,1120,0,1120;yuhp3:material=6063-T5;c5v36:material=Polycarbonate;90 kg * gravity @  @ ((90000*9806.65)/1000000)=882.5985;riel_der_2.ysize @ riel_der_2.ysize:mm1:1120 @ riel_der_2.ysize=1120;c5v36:layout=28200000,2475.8,-1773.8,78.3,968.5,40,80,1120;#=x3p8n7",
+  "touches": "0=0;1=0;2=1;2:c5v36=1",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=459965472;yield=145",
+  "answer": "source=da4krzk2166136261;axis=z;solid=20755820;strength=2013719295;up=[0,-1,0];asked=562281136;seconds=73",
+  "edges": "1ilwg05=z 0~80 0~1120 near min:0 max:1120;ljss=z 1040~1120 0~1120 near max:1120 min:0;1qjibzy=x 20~20 20~20 near min:20 min:20,y 0~0 -15.9~15.9 middle min:-15.9 max:15.9,z 560~560 0~1120 middle min:0 max:1120"
+ },
+ "partBox": [
+  [-20,-40,0],
+  [20,40,1120]
+ ],
+ "partUp": [0,-1,0],
+ "down": [-1,0,0],
+ "clamps": [
+  {
+   "name": "Escuadra a",
+   "faces": [
+    "barra flat [0,-1,0] from [4.1,-40,0] to [18,-40,1120] 0t7z-fzmt-100-6ig0-j5yh-@tus9",
+    "barra flat [0,-1,0] from [-18,-40,0] to [-4.1,-40,1120] 0t7z-5sh3-100-11hb-j5yh-@tus9"
+   ],
+   "between": {
+    "z": [0,"80 mm"]
+   }
+  },
+  {
+   "name": "Escuadra b",
+   "faces": [
+    "barra flat [0,-1,0] from [4.1,-40,0] to [18,-40,1120] 0t7z-fzmt-100-6ig0-j5yh-@tus9",
+    "barra flat [0,-1,0] from [-18,-40,0] to [-4.1,-40,1120] 0t7z-5sh3-100-11hb-j5yh-@tus9"
+   ],
+   "between": {
+    "z": ["1040 mm","1120 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Persona",
+   "faces": [
+    "barra flat [1,0,0] from [20,-15.9,0] to [20,15.9,1120] 0t7z-njeh-100-7hyn-fq3m-@63us"
+   ],
+   "spot": ["20 mm",0,"560 mm"],
+   "force": ["-900 N",0,0]
+  }
+ ]
+}

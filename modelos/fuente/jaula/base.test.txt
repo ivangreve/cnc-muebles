@@ -1,0 +1,105 @@
+{
+ "title": "Base y anclajes",
+ "format": "5.163",
+ "target": 1.3,
+ "maxDeflection": "3 mm",
+ "body": "base_der_2",
+ "inputs": [
+  "2.2 kN * 1.3 m",
+  "base_der_2.xsize",
+  "base_der_2.zsize"
+ ],
+ "partMaterial": "S235 steel",
+ "madeFor": {
+  "loads": "source=da4krzk2166136261;axis=z;parts=05riu,2,0 2qaid,2,0 6objq,1,0 6pjqz,50,0 6skzx,13,0 9m0tv,1,0 c5v36,26,0 i9wc4,56,4 jz1wg,6,0 km6gy,1,0 m8nzm,2,0 nuppa,1,0 qf5gz,244,0 qpuh0,1,0 sdgwm,1,0 szozx,1,0 v9ffg,92,0 vu3og,2,0 xn493,6,0 yuhp3,14,1 ztpoh,1,0;i9wc4:contact=-120,120,-112,-112,88,88,-88,-88,112,112 -80,80,-72,-72,48,48,-48,-48,72,72 0,25,11,11,11,11,25,25,25,25;yuhp3:contact=-120,120,-40,40 -80,80,-40,40 0,25,25,25;i9wc4:material=Steel;2.2 kN * 1.3 m @  @ 2200*1300=2860000;base_der_2.xsize @ base_der_2.xsize:mm1:240 @ base_der_2.xsize=240;base_der_2.zsize @ base_der_2.zsize:mm1:25 @ base_der_2.zsize=25;yuhp3:layout=2210000,2469.1,-1800,0,1012.5,240,160,25;#=t4kyhy",
+  "touches": "0=0;1=0;2=0;3=0;4=0;5=0;6=0;7=0;8=0;9=1;9:yuhp3=1;10=1;10:yuhp3=1",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=1780105837;yield=235",
+  "answer": "source=da4krzk2166136261;axis=z;solid=2669126711;strength=2506472245;up=[0,0,1];asked=4191688233;seconds=9",
+  "edges": "103q8xo=x -36~-36 -120~120 near min0:-25.5 max1:-84,y -22~-22 -80~80 near min0:-25.5 max0:-14.5,z 25~25 25~25 near min:25 min:25|al_poste hole [0,0,-1] from [-25.5,-25.5,4.5] to [-14.5,-14.5,25] 0t7z-lbb2-314-b6y0-nle6-@jqvo|al_piso hole [0,0,1] from [-116,-76,11] to [-84,-44,25] 0t7z-f0ke-137-rzr2-mfpn-@umrj;hsrtbp=x -36~-36 -120~120 near min0:-25.5 max1:-84,y 22~22 -80~80 near max0:25.5 min0:14.5,z 25~25 25~25 near min:25 min:25|al_poste hole [0,0,-1] from [-25.5,14.5,4.5] to [-14.5,25.5,25] 0t7z-bkrc-314-ji2n-yp5z-@0frm|al_piso hole [0,0,1] from [-116,44,11] to [-84,76,25] 0t7z-uky2-137-mfpn-rzr2-@b66d"
+ },
+ "partBox": [
+  [-120,-80,0],
+  [120,80,25]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Anclaje 1",
+   "faces": [
+    "al_piso hole [0,0,1] from [-106.5,-66.5,0] to [-93.5,-53.5,11] 0t7z-jq2y-265-rzr2-mfpn-@yyl8"
+   ]
+  },
+  {
+   "name": "Anclaje 2",
+   "faces": [
+    "al_piso hole [0,0,1] from [-106.5,53.5,0] to [-93.5,66.5,11] 0t7z-pvfi-265-mfpn-rzr2-@p4wq"
+   ]
+  },
+  {
+   "name": "Anclaje 3",
+   "faces": [
+    "al_piso hole [0,0,1] from [93.5,-66.5,0] to [106.5,-53.5,11] 0t7z-6bge-265-z5q7-8lvs-@kt43"
+   ]
+  },
+  {
+   "name": "Anclaje 4",
+   "faces": [
+    "al_piso hole [0,0,1] from [93.5,53.5,0] to [106.5,66.5,11] 0t7z-lawa-265-8lvs-z5q7-@0rg1"
+   ]
+  },
+  {
+   "name": "Piso",
+   "faces": [
+    "placa flat [0,0,-1] from [-120,-80,0] to [120,80,0] 0t7z-lpm3-95-@2sle"
+   ],
+   "rests": true
+  }
+ ],
+ "forces": [
+  {
+   "name": "Tornillo 1",
+   "faces": [
+    "al_poste concave [0,0,-1] from [10,-30,0] to [30,-10,4.5] 0t7z-em1k-77-c2vq-jh9q-@texy"
+   ],
+   "force": [0,0,"21500 N"]
+  },
+  {
+   "name": "Tornillo 2",
+   "faces": [
+    "al_poste concave [0,0,-1] from [10,10,0] to [30,30,4.5] 0t7z-seke-77-by69-16h7-@6khc"
+   ],
+   "force": [0,0,"21500 N"]
+  },
+  {
+   "name": "Tornillo 3",
+   "faces": [
+    "al_poste concave [0,0,-1] from [-30,-30,0] to [-10,-10,4.5] 0t7z-lbb2-77-16h7-by69-@d9a7"
+   ],
+   "force": [0,0,"7200 N"]
+  },
+  {
+   "name": "Tornillo 4",
+   "faces": [
+    "al_poste concave [0,0,-1] from [-30,10,0] to [-10,30,4.5] 0t7z-bkrc-77-jh9q-c2vq-@s5w9"
+   ],
+   "force": [0,0,"7200 N"]
+  },
+  {
+   "name": "Canto del poste 1",
+   "faces": [
+    "placa flat [0,0,1] from [-120,-80,25] to [120,80,25] 0t7z-lpm3-91-@oqyv"
+   ],
+   "spot": ["-36 mm","-22 mm","25 mm"],
+   "force": [0,0,"-28700 N"]
+  },
+  {
+   "name": "Canto del poste 2",
+   "faces": [
+    "placa flat [0,0,1] from [-120,-80,25] to [120,80,25] 0t7z-lpm3-91-@oqyv"
+   ],
+   "spot": ["-36 mm","22 mm","25 mm"],
+   "force": [0,0,"-28700 N"]
+  }
+ ]
+}

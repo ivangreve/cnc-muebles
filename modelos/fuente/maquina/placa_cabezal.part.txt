@@ -15,6 +15,9 @@ part "Placa del cabezal" {
   a_guias = hole(placa.front, at: [[-75 mm, 965 mm], [-75 mm, 1025 mm], [-75 mm, 1085 mm], [-75 mm, 1145 mm], [-75 mm, 1205 mm], [-75 mm, 1265 mm], [-75 mm, 1325 mm], [75 mm, 965 mm], [75 mm, 1025 mm], [75 mm, 1085 mm], [75 mm, 1145 mm], [75 mm, 1205 mm], [75 mm, 1265 mm], [75 mm, 1325 mm]], thread: "M5")
   a_escuadras = hole(placa.back, at: [[-50 mm, 1223 mm], [50 mm, 1223 mm], [-50 mm, 1260 mm], [50 mm, 1260 mm]], thread: "M8", depth: 11 mm)
   a_superior = hole(placa.top, at: [[-85 mm, -36.35 mm], [-45 mm, -36.35 mm], [45 mm, -36.35 mm], [85 mm, -36.35 mm]], thread: "M6", depth: 20 mm)
+  // why: con el cabezal arriba (165 mm), el perno cruza las dos placas y lo sostiene durante el cambio de fresa
+  a_traba = hole(placa.front, at: [-45 mm, 1340 mm], d: 12.2 mm)
+  frame traba = place(origin: [-45 mm, -43 mm, 1340 mm], z: [0, -1, 0], x: [1, 0, 0])
   frame desliza = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
   frame eje_z = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

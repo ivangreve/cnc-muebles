@@ -1,0 +1,21 @@
+partdown 3
+part "Panel de puerta con agujeros de manija" {
+  material "Polycarbonate" (density: 1200 kg/m3, modulus: 2350 MPa, yield: 60 MPa, ultimate: 65 MPa)
+  color "#cfe6ee"
+  made by cnc_router then drill
+  or made by saw then drill
+  param ancho = 1196 mm in 400..1300 mm "Ancho"
+  param alto = 1060 mm in 400..1200 mm "Alto"
+  param borde = 18 mm in 10..30 mm "Del canto al agujero de los costados"
+  param abajo = 20 mm in 10..40 mm "Agujero de abajo desde el canto"
+  param arriba = 18 mm in 10..40 mm "Agujero de arriba desde el canto"
+  // why: transparente para ver si queda alguien adentro, y macizo para frenar un pedazo de fresa o de placa
+  sketch s on xz { p = rect(ancho, alto, center: [0, alto / 2], corner: 6 mm) }
+  placa = extrude(s, 4 mm)
+  // Tres por lado a los postes y uno al medio de cada travesano
+  agujeros = hole(placa.front, at: [[borde - ancho / 2, 60 mm], [ancho / 2 - borde, 60 mm], [borde - ancho / 2, alto / 2], [ancho / 2 - borde, alto / 2], [borde - ancho / 2, alto - 60 mm], [ancho / 2 - borde, alto - 60 mm], [0, abajo], [0, alto - arriba]], d: 9 mm)
+  // La manija toma la ranura del parante
+  a_manija = hole(placa.front, at: [[ancho / 2 - 58 mm, 38 mm], [ancho / 2 - 58 mm, 238 mm]], d: 9 mm)
+  frame t8 = axis(agujeros, at: placa.front)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

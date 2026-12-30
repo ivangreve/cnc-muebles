@@ -10,7 +10,7 @@
 
 ### Medí el lugar y la electricidad
 
-Con su cerco ocupa unos 3,8 x 5,3 m. Sumá 3 m adelante para entrar las placas, y 1 m atrás para abrir el tablero.
+Con su cerco ocupa unos 3,9 x 5,3 m. Sumá 3 m adelante para entrar las placas, y 1 m atrás para abrir el tablero.
 
 Piso firme y nivelado. Fijate que las vigas de 3,2 m pasen por la puerta.
 
@@ -274,6 +274,8 @@ Dos bordes por carenado, con 4 M4 x 12 y tuerca cada uno. Los dos largos, abajo 
 
 Dos escuadras atrás, con los M8 x 16 que traen. Arriba, la placa del motor con M8 x 25 y tuerca.
 
+Perno de traba desde atrás, en su agujero de 12 mm, con la chaveta R puesta y la cadena atornillada.
+
 ### 20. Atornillala a los 4 patines
 
 M5 x 12, 16 en total. No uses más largos: hacen tope en el patín y no aprietan.
@@ -320,7 +322,7 @@ Soporte a la placa naranja con 4 M8 x 120. Metelo sobre los pernos y apretá 4 M
 
 Husillo desde arriba. Apretá el soporte parejo y sin forzar: si se deforma, se traban los rulemanes.
 
-Para cambiar el cabezal o la fresa, siempre: llave general cortada con candado, y un taco de madera debajo del cabezal.
+Para cambiar el cabezal o la fresa, siempre: llave general cortada con candado, y el cabezal trabado. Subilo a 165 mm, sacá la chaveta y empujá el perno amarillo hasta que asome por la placa de adelante. Al terminar, sacalo, poné la chaveta y recién ahí el candado.
 
 ### 27. Colocá la zapata de aspiración
 
@@ -330,7 +332,7 @@ Zapata con 2 M6 x 16. Pegá el cepillo en todo el borde: tiene que rozar la plac
 
 Guía de manguera arriba, con 2 M5 x 20.
 
-La aspiradora va afuera del cerco. Todavía falta definir por dónde pasa la manguera: no agujerees un panel a ojo.
+La aspiradora va afuera del cerco. La manguera sale por la boca metálica del panel de atrás, arriba a la izquierda: dejale largo para todo el recorrido.
 
 ### 28. Poné sensores y banderas
 
@@ -350,9 +352,9 @@ Bandeja del largo: 3 ángulos a las patas izquierdas, con M8 x 16. Bandeja del p
 
 No prendas nunca la máquina sin su cerco: el puente y la fresa pueden herir de gravedad a cualquiera que esté cerca.
 
-El cerco es un diseño aparte, con sus compras y sus pasos: 3,8 x 4,9 m por fuera, 2 m de alto, con la mesa centrada a lo ancho. Va armado y anclado antes de conectar los motores.
+El cerco es un diseño aparte, con sus compras y sus pasos: 3,9 x 5,1 m por fuera, 2 m de alto, con la mesa centrada a lo ancho. Va armado y anclado antes de conectar los motores.
 
-Trae las dos trabas de la puerta, la botonera de afuera y la baliza, que se conectan en los pasos que siguen.
+Trae las dos trabas de la puerta, la botonera de afuera, la baliza, el mando de ajuste y la boca de la manguera, que se conectan en los pasos que siguen.
 
 ### 31. Pará el tablero en su pie, afuera del cerco
 
@@ -372,7 +374,7 @@ Cables flexibles y mallados para husillo y motores, separados de los de sensores
 
 Mové los tres ejes a mano: ningún cable tira ni se pellizca.
 
-Pasá también los de las dos trabas de la puerta, la botonera y la baliza del cerco.
+Pasá también los de las dos trabas de la puerta, la botonera, la baliza, el mando colgante y el interruptor de flujo del cerco.
 
 ### 33. Encargá el tablero a un electricista
 
@@ -384,7 +386,7 @@ Orden: llave general trabable, diferencial, térmica propia para el variador y o
 
 El diferencial tiene que ser del tipo que pida el manual del variador: uno común puede no actuar o saltar solo.
 
-Tierra en estrella a mesa, puente, cabezal, motor, tablero, manguera de aspiración, y marco y puertas del cerco.
+Tierra en estrella a mesa, puente, cabezal, motor, tablero, manguera de aspiración, y marco, puertas y boca de manguera del cerco.
 
 Mostrale también el paso siguiente.
 
@@ -402,6 +404,8 @@ El relé corta dos contactores en serie, que alimentan las fuentes de los motore
 
 El relé también corta la alimentación del freno vertical: sin corriente, el freno traba.
 
+Para ajustar con la puerta abierta: selector con llave en modo ajuste y mando colgante. Solo mueve con la habilitación apretada a medias y una tecla mantenida, a 2 m/min como máximo, con el husillo siempre cortado. Que la velocidad la limite y vigile el circuito de seguridad, no solo el programa.
+
 Avisá también a la controladora, pero nunca uses solo el software para parar.
 
 Rearme con botón: soltar una parada no puede hacer arrancar nada.
@@ -416,6 +420,8 @@ Sensores PNP NC a 24 V.
 
 Variador: 220 V, 400 Hz máximo, 120 Hz mínimo, y la corriente de la placa del husillo. Hacelo antes de prenderlo: con los valores de fábrica se quema.
 
+Interruptor de flujo a una entrada de la controladora: si falta aire 2 segundos, detiene el avance, sube el cabezal y para el husillo. Que tampoco deje arrancar un corte sin aspiración.
+
 Nunca desconectes el husillo con el variador encendido.
 
 ### 36. Probá las paradas sin fresa
@@ -429,6 +435,10 @@ Después, desde afuera, sin fresa y a baja velocidad: la parada de la botonera, 
 En marcha, las puertas no se tienen que poder abrir. Con una abierta, nada arranca.
 
 Cada vez: los motores quedan sin fuerza, el husillo frena, el cabezal no cae, y nada arranca solo al soltar. El especialista desconecta un cable de cada circuito: también tiene que parar.
+
+Modo ajuste: soltá la habilitación y después apretala a fondo. En los dos casos tiene que parar, y el husillo no puede girar en ese modo.
+
+Apagá la aspiradora con un corte en el aire, sin fresa: la máquina tiene que detenerse.
 
 Repetí esta prueba todas las semanas, en el mismo orden.
 
@@ -452,7 +462,7 @@ Si difieren, corregí el cero de un solo lado en 0,7 veces la diferencia y repet
 
 ### 39. Poné el husillo a plomo y aplaná la cama
 
-Llave general cortada con candado y taco debajo del cabezal. Desenchufá el husillo. Con el comparador en un brazo de 100 mm, girá a mano: menos de 0,1 mm de diferencia. Corregí con láminas de acero atrás de la placa naranja.
+Llave general cortada con candado y el perno de traba puesto. Desenchufá el husillo. Con el comparador en un brazo de 100 mm, girá a mano: menos de 0,1 mm de diferencia. Corregí con láminas de acero atrás de la placa naranja.
 
 Después rectificá toda la cama con la fresa de 25 mm, de a 0,5 mm, sin pasar las vueltas máximas que indique su fabricante. Antes, revisá que ningún tornillo quede a menos de 5 mm de la superficie.
 
@@ -491,7 +501,7 @@ Cortá la llave general y ponele candado antes de meter las manos.
 
 ### Medí el lugar
 
-Ocupa unos 3,8 m x 5,0 m, sin contar las puertas abiertas. Dejá 3 m adelante para entrar las placas.
+Ocupa unos 3,8 m x 5,1 m, sin contar las puertas abiertas. Dejá 3 m adelante para entrar las placas.
 
 Todo lo que se mueve de la máquina tiene que quedar a 50 cm o más del cerco.
 
@@ -511,9 +521,9 @@ _Lo hace un tercero._
 
 En una casa de acrílicos, con las medidas de la [lista de compras](06-compras.md) y los cantos lijados.
 
-### Roscá los 4 postes de esquina
+### Roscá los 14 postes
 
-En una sola punta: 4 agujeros M10 de 30 mm.
+En una sola punta: 4 agujeros M10 de 30 mm. Son 56.
 
 Piezas: Perfil 80x80.
 
@@ -521,7 +531,7 @@ Piezas: Perfil 80x80.
 
 _Lo hace un tercero._
 
-Acero S235, con los archivos de [modelos/laser](../modelos/laser/README.md). Pedí la chapa plana.
+Acero S235 de 25 mm, con el STEP de la pieza. En ese espesor, pedí que marquen los agujeros y los hagan con mecha.
 
 Piezas: Base de poste.
 
@@ -529,7 +539,7 @@ Piezas: Base de poste.
 
 _Lo hace un tercero._
 
-Las roscas y medidas están en el modelo STEP. Los agujeros de los pernos, con calisuar.
+Atrás, avellanado para M10. Arriba, caja de 32 mm y 14 mm de hondo para la tuerca del anclaje.
 
 Piezas: Base de poste.
 
@@ -537,15 +547,9 @@ Piezas: Base de poste.
 
 _Lo hace un tercero._
 
-Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.
+Pintura en polvo, sin pintar donde apoya el poste, para la puesta a tierra.
 
 Piezas: Base de poste.
-
-### Roscá los 10 postes angostos
-
-Solo los largos de 1990 mm, en una punta: 2 agujeros M10 de 30 mm. Los demás no llevan rosca.
-
-Piezas: Perfil 40x80.
 
 ### Pedí los agujeros de los paneles
 
@@ -563,63 +567,107 @@ Es uno solo, para atrás del tablero: lleva además una ventana de 70 x 50 mm.
 
 Piezas: Panel transparente con paso de cables.
 
+### Pedí los paneles de las puertas
+
+_Lo hace un tercero._
+
+Son dos, para la parte de arriba: llevan además 2 agujeros para la manija.
+
+Piezas: Panel de puerta con agujeros de manija.
+
+### Pedí el panel de la manguera
+
+_Lo hace un tercero._
+
+Es uno solo: lleva la boca de 104 mm y 4 agujeros de 5,5 mm.
+
+Piezas: Panel con paso de manguera.
+
 ## Armar
 
 ### 1. Armá los 14 postes del cerco
 
 El cerco está para que nadie entre con la máquina en marcha: no la prendas sin él.
 
-Cada poste a su base con M10 x 30 fresados, desde abajo: 4 en las esquinas y 2 en los demás. La cabeza no puede asomar.
+Cada poste a su base con 4 M10 x 50 fresados, desde abajo, a 45 N·m. La cabeza no puede asomar.
+
+En los postes de los costados, el lado largo de la base cruza el cerco: de adentro hacia afuera.
 
 ### 2. Parálos y uní los travesaños
 
 Un poste suelto puede caerse encima de alguien: trabajen de a dos y empiecen por una esquina.
 
-Marcá el rectángulo en el piso con hilo: centros de esquina a 3600 x 4800 mm, diagonales de 6000 mm. La mesa va centrada a lo ancho.
+Marcá el rectángulo en el piso con hilo: centros de los postes de esquina a 3600 x 4800 mm, diagonales de 6000 mm. La mesa va centrada a lo ancho.
 
-Travesaños con su canto de abajo a 1060 mm del piso, y el dintel de la puerta arriba de todo.
+Tres travesaños por tramo, al ras de la cara de afuera. Canto de abajo a 38, 1060 y 1920 mm del piso. El dintel de la puerta va arriba.
+
+El de abajo es el zócalo: probá que un taco de 40 mm no pase por debajo en ningún lado.
 
 ### 3. Anclá las bases al piso
 
 Antes, averiguá si pasan caños, cables o losa radiante por ahí: un agujero puede ser grave.
 
-Postes a plomo. Mecha de widia de 12 mm, 85 mm de hondo; soplá el polvo con anteojos y barbijo.
+Hace falta hormigón sano de 12 cm o más, y que cada agujero quede a 14 cm o más de un borde. Si no lo sabés, que lo mire un profesional.
 
-4 anclajes por base, a la fuerza que diga el fabricante. Hace falta hormigón sano de 12 cm o más.
+Postes a plomo. Mecha de 14 mm, 90 mm de hondo. Soplá y cepillá el agujero hasta que no salga polvo, con anteojos y barbijo: con polvo adentro, el anclaje no agarra.
+
+Resina y varilla M12 según su manual. No la cargues ni aprietes hasta que pase todo el tiempo de fraguado, que con frío es mucho más largo.
+
+Cortá la varilla a 4 mm de la tuerca: nada puede asomar más de 30 mm del piso.
 
 ### 4. Atornillá los paneles por afuera
 
-Policarbonato abajo y malla arriba. 6 M8 x 14 con tuerca T por panel, con arandela en el policarbonato y sin aplastarlo.
+Policarbonato macizo abajo y arriba. 8 M8 x 14 con tuerca T por panel, con arandela ancha y sin aplastarlo.
 
-Entre panel y panel, ninguna abertura de más de 40 mm.
+El panel con la ventana chica va abajo, en el tramo del medio de atrás. El de la boca de 104 mm, arriba, en el tramo de atrás del lado izquierdo.
 
-Abajo quedan 16 cm libres y un chico puede pasar: no uses la máquina hasta cerrarlos con un zócalo rígido, también en las puertas.
+Entre panel y panel, ninguna abertura de más de 10 mm. El cerco no tiene techo: por ahí ventila.
 
 ### 5. Armá las dos hojas de la puerta
 
 Sobre el piso, con las diagonales iguales. Son iguales en espejo.
 
-Bisagras, manija y llave de la traba con M8 x 16 y tuerca T.
+Bisagras, manija y llave de la traba con M8 x 16 y tuerca T. La bisagra de abajo va a 25 cm del piso y la de arriba a 15 cm de la punta.
 
 ### 6. Colgá las puertas entre dos
 
-Abren hacia afuera. Cada hoja pesa unos 45 kg: una persona la sostiene y otra atornilla.
+Abren hacia afuera. Cada hoja pesa unos 42 kg: una persona la sostiene y otra atornilla.
 
-Dejá la misma luz arriba y abajo.
+Abajo tienen que quedar entre 30 y 40 mm, y la hoja tiene que pasar libre sobre las bases en todo el recorrido.
 
-### 7. Poné trabas, botonera y baliza
+Nadie se cuelga de las puertas.
+
+### 7. Colgá el mando de ajuste
+
+Sirve para mover la máquina despacio con la puerta abierta, sin anular ninguna traba.
+
+Cuna impresa en PETG, a la derecha de la puerta, con 2 M8 x 16. El mando se guarda ahí.
+
+Quien entra lo lleva en la mano: así nadie más puede moverla.
+
+### 8. Poné trabas, botonera y baliza
 
 Una traba por hoja, en el dintel: la llave tiene que entrar sin forzar. El botón verde de escape queda del lado de adentro.
 
 Botonera afuera, desde donde se ve toda la máquina. Desde adentro no se tiene que alcanzar el rearme.
 
-### 8. Conectalo al circuito de parada
+### 9. Montá la boca de la manguera
+
+La aspiradora va afuera, para poder apagarla sin entrar.
+
+Boca metálica con 4 M5 x 16, tuerca y arandela. Que la brida tape toda la luz alrededor del caño.
+
+Del lado de afuera, el interruptor de flujo: agujereá el caño según su plantilla y sellalo.
+
+Manguera con abrazadera de los dos lados. Uní el alambre de las dos mangueras y la boca a tierra: el polvo junta estática.
+
+### 10. Conectalo al circuito de parada
 
 Sin esta conexión el cerco no protege: la puerta tiene que parar la máquina.
 
-Las dos trabas y la parada de la botonera van al relé de seguridad del tablero, cada una con sus dos canales. Está en los pasos de la CNC, y lo hace alguien con experiencia en seguridad de máquinas.
+Las dos trabas y la parada de la botonera van al relé de seguridad del tablero, cada una con sus dos canales. También la parada y la habilitación del mando colgante, y el interruptor de flujo a la controladora. Está en los pasos de la CNC, y lo hace alguien con experiencia en seguridad de máquinas.
+
+El marco, las dos puertas y la boca van conectados a tierra, y eso lo hace el electricista.
 
 Probá: con una hoja abierta nada arranca, y en marcha ninguna se abre. El botón verde abre desde adentro y para todo.
-
-El marco y las puertas van conectados a tierra, y eso lo hace el electricista.
 

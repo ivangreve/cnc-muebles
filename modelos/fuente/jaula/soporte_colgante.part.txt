@@ -1,0 +1,24 @@
+partdown 3
+part "Soporte del mando colgante" {
+  material "PETG"
+  color "#3aa0ad"
+  made by print(walls: 4, infill: 40)
+  or made by laser then bend, material "S235 steel" (density: 7850 kg/m3)
+  // Cuna abierta arriba y con ranura para el cable. Origen atras, abajo
+  sketch b on xy { p = rect(92 mm, 56 mm, center: [0, -28 mm], corner: 6 mm) }
+  cuerpo = extrude(b, 96 mm)
+  sketch h2 on cuerpo.top { p = rect(80 mm, 45 mm, center: [0, -29 mm], corner: 4 mm) }
+  hueco = cut(h2, depth: 90 mm)
+  sketch f on cuerpo.front { p = rect(56 mm, 60 mm, center: [0, 70 mm], corner: [0, 0, 8 mm, 8 mm]) }
+  frente = cut(f, depth: 12 mm)
+  sketch c on xy { p = slot(from: [0, -30 mm], to: [0, -70 mm], width: 18 mm) }
+  cable = cut(c)
+  sketch o2 on xz { p = rect(92 mm, 40 mm, center: [0, 116 mm], corner: 6 mm) + rect(92 mm, 30 mm, center: [0, 90 mm]) }
+  oreja = extrude(o2, 6 mm)
+  a_poste = hole(oreja.front, at: [20 mm, 120 mm], d: 9 mm)
+  a_traba = hole(oreja.front, at: [-20 mm, 120 mm], d: 9 mm)
+  frame print_bed = place(cuerpo.bottom, at: [0, 0])
+  frame t8 = axis(a_poste, at: oreja.front)
+  frame t8b = axis(a_traba, at: oreja.front)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

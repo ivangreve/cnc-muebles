@@ -3,13 +3,13 @@ part "Anclaje de piso" {
   material "Steel" (density: 7850 kg/m3)
   color "#a7adb3"
   bought
-  designation "Anclaje de expansion M12x100"
+  designation "Varilla roscada M12 x 130 clase 8.8 con anclaje quimico, 90 mm en el hormigon"
   // Lo que asoma: tuerca y punta. El resto queda en el hormigon
   sketch a on xy { p = circle(d: 24 mm) }
   arandela = extrude(a, 2.5 mm)
   sketch t on arandela.top { p = ngon(6, across: 19 mm) }
   tuerca = extrude(t, 10 mm)
   sketch r on tuerca.top { p = circle(d: 12 mm) }
-  punta = extrude(r, 8 mm)
+  punta = extrude(r, 4 mm)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

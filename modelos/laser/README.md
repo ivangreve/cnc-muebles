@@ -19,7 +19,5 @@ Acero S235 o equivalente (F-24, SAE 1010). Medidas en milímetros. Los archivos 
 | [maquina-placa-superior-del-eje-z.dxf](maquina-placa-superior-del-eje-z.dxf) | Máquina | 1 | 12,7 mm |
 | [maquina-placa-del-husillo.dxf](maquina-placa-del-husillo.dxf) | Máquina | 1 | 12,7 mm |
 | [maquina-placa-de-cambio-de-cabezal.dxf](maquina-placa-de-cambio-de-cabezal.dxf) | Máquina | 1 | 12,7 mm |
-| [jaula-base-de-poste.dxf](jaula-base-de-poste.dxf) | Jaula de seguridad | 4 | 10 mm |
-| [jaula-base-de-poste-2.dxf](jaula-base-de-poste-2.dxf) | Jaula de seguridad | 10 | 10 mm |
 
 La placa del cabezal no es plana del todo: se fabrica con el modelo STEP y no por láser.

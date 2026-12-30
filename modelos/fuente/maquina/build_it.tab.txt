@@ -6,7 +6,7 @@
  "before": [
   {
    "title": "Medí el lugar y la electricidad",
-   "note": "Con su cerco ocupa unos 3,8 x 5,3 m. Sumá 3 m adelante para entrar las placas, y 1 m atrás para abrir el tablero.\nPiso firme y nivelado. Fijate que las vigas de 3,2 m pasen por la puerta.\nPreguntale a un electricista matriculado si tu conexión de 220 V aguanta máquina y aspiradora juntas: pueden ser 6 kW.",
+   "note": "Con su cerco ocupa unos 3,9 x 5,3 m. Sumá 3 m adelante para entrar las placas, y 1 m atrás para abrir el tablero.\nPiso firme y nivelado. Fijate que las vigas de 3,2 m pasen por la puerta.\nPreguntale a un electricista matriculado si tu conexión de 220 V aguanta máquina y aspiradora juntas: pueden ser 6 kW.",
    "do": {
     "tool": "tape_measure",
     "on": "wall"
@@ -250,8 +250,18 @@
    "count": 1
   },
   {
-   "name": "Relé de seguridad de 2 canales, 24 V",
-   "note": "Con rearme manual, y evaluador para bordes de 8k2. Entradas para 5 paradas, 2 trabas y 6 bordes. Comprá relé y bordes al mismo proveedor. Las 2 trabas y la quinta parada vienen con el cerco.",
+   "name": "Relé de seguridad configurable, 24 V",
+   "note": "Con rearme manual, evaluador para bordes de 8k2 y función de habilitación de 3 posiciones. Entradas para 6 paradas, 2 trabas, 6 bordes y selector de modo. Comprá relé y bordes al mismo proveedor. Las trabas, la botonera y el mando colgante vienen con el cerco.",
+   "count": 1
+  },
+  {
+   "name": "Selector de modo con llave extraíble, 2 posiciones",
+   "note": "Trabajo o ajuste. La llave la tiene una sola persona.",
+   "count": 1
+  },
+  {
+   "name": "Vigilancia de velocidad segura para el modo ajuste",
+   "note": "Módulo del mismo sistema del relé. El especialista en seguridad define cuál; sin él, no habilites el modo ajuste.",
    "count": 1
   },
   {
@@ -298,12 +308,12 @@
   },
   {
    "name": "Aspiradora de viruta 220 V monofásica, 1,5 kW o más",
-   "note": "Boca de 100 mm y filtro fino. Suma mucho un ciclón separador antes.",
+   "note": "Boca de 100 mm y filtro fino. Suma mucho un ciclón separador antes. Va afuera del cerco.",
    "count": 1
   },
   {
    "name": "Manguera antiestática de 100 mm",
-   "note": "8 m, con alambre para la tierra y 4 abrazaderas."
+   "note": "8 m, con alambre para la tierra y 4 abrazaderas. Llega hasta la boca del cerco."
   },
   {
    "name": "Fresa de compresión de 6 mm, de repuesto",
@@ -1949,7 +1959,7 @@
   },
   {
    "title": "Prepará la placa del cabezal",
-   "note": "Dos escuadras atrás, con los M8 x 16 que traen. Arriba, la placa del motor con M8 x 25 y tuerca.",
+   "note": "Dos escuadras atrás, con los M8 x 16 que traen. Arriba, la placa del motor con M8 x 25 y tuerca.\nPerno de traba desde atrás, en su agujero de 12 mm, con la chaveta R puesta y la cadena atornillada.",
    "moves": [
     {
      "on": "cabezal.placa",
@@ -1966,6 +1976,11 @@
     {
      "add": "cabezal.placa_motor",
      "on": "cabezal.escuadra_der",
+     "from": "+y"
+    },
+    {
+     "add": "cabezal.perno_traba",
+     "on": "cabezal.placa",
      "from": "+y"
     }
    ],
@@ -2133,7 +2148,7 @@
   },
   {
    "title": "Montá el cabezal de fresado",
-   "note": "Todo el conjunto se cambia con 4 tornillos: los 2 pernos lo vuelven a su lugar.\nSoporte a la placa naranja con 4 M8 x 120. Metelo sobre los pernos y apretá 4 M8 x 25.\nHusillo desde arriba. Apretá el soporte parejo y sin forzar: si se deforma, se traban los rulemanes.\nPara cambiar el cabezal o la fresa, siempre: llave general cortada con candado, y un taco de madera debajo del cabezal.",
+   "note": "Todo el conjunto se cambia con 4 tornillos: los 2 pernos lo vuelven a su lugar.\nSoporte a la placa naranja con 4 M8 x 120. Metelo sobre los pernos y apretá 4 M8 x 25.\nHusillo desde arriba. Apretá el soporte parejo y sin forzar: si se deforma, se traban los rulemanes.\nPara cambiar el cabezal o la fresa, siempre: llave general cortada con candado, y el cabezal trabado. Subilo a 165 mm, sacá la chaveta y empujá el perno amarillo hasta que asome por la placa de adelante. Al terminar, sacalo, poné la chaveta y recién ahí el candado.",
    "moves": [
     {
      "add": "eje_z.abrazadera",
@@ -2173,7 +2188,7 @@
   },
   {
    "title": "Colocá la zapata de aspiración",
-   "note": "Un espárrago M6 x 20 en cada rosca de abajo del soporte, y ahí las varillas.\nZapata con 2 M6 x 16. Pegá el cepillo en todo el borde: tiene que rozar la placa.\nGuía de manguera arriba, con 2 M5 x 20.\nLa aspiradora va afuera del cerco. Todavía falta definir por dónde pasa la manguera: no agujerees un panel a ojo.",
+   "note": "Un espárrago M6 x 20 en cada rosca de abajo del soporte, y ahí las varillas.\nZapata con 2 M6 x 16. Pegá el cepillo en todo el borde: tiene que rozar la placa.\nGuía de manguera arriba, con 2 M5 x 20.\nLa aspiradora va afuera del cerco. La manguera sale por la boca metálica del panel de atrás, arriba a la izquierda: dejale largo para todo el recorrido.",
    "moves": [
     {
      "add": [
@@ -2313,7 +2328,7 @@
   },
   {
    "title": "Armá el cerco antes de dar tensión",
-   "note": "No prendas nunca la máquina sin su cerco: el puente y la fresa pueden herir de gravedad a cualquiera que esté cerca.\nEl cerco es un diseño aparte, con sus compras y sus pasos: 3,8 x 4,9 m por fuera, 2 m de alto, con la mesa centrada a lo ancho. Va armado y anclado antes de conectar los motores.\nTrae las dos trabas de la puerta, la botonera de afuera y la baliza, que se conectan en los pasos que siguen.",
+   "note": "No prendas nunca la máquina sin su cerco: el puente y la fresa pueden herir de gravedad a cualquiera que esté cerca.\nEl cerco es un diseño aparte, con sus compras y sus pasos: 3,9 x 5,1 m por fuera, 2 m de alto, con la mesa centrada a lo ancho. Va armado y anclado antes de conectar los motores.\nTrae las dos trabas de la puerta, la botonera de afuera, la baliza, el mando de ajuste y la boca de la manguera, que se conectan en los pasos que siguen.",
    "show": [
     "viga_der",
     "viga_izq"
@@ -2385,7 +2400,7 @@
   },
   {
    "title": "Pasá los cables, todo desenchufado",
-   "note": "Portacables: uno al largo, sobre la bandeja izquierda; otro al ancho, sobre el puente. La punta móvil va con un ángulo M6 a la parte que se mueve.\nCables flexibles y mallados para husillo y motores, separados de los de sensores. Dejá una curva libre en cada punta y rotulá los dos extremos.\nMové los tres ejes a mano: ningún cable tira ni se pellizca.\nPasá también los de las dos trabas de la puerta, la botonera y la baliza del cerco.",
+   "note": "Portacables: uno al largo, sobre la bandeja izquierda; otro al ancho, sobre el puente. La punta móvil va con un ángulo M6 a la parte que se mueve.\nCables flexibles y mallados para husillo y motores, separados de los de sensores. Dejá una curva libre en cada punta y rotulá los dos extremos.\nMové los tres ejes a mano: ningún cable tira ni se pellizca.\nPasá también los de las dos trabas de la puerta, la botonera, la baliza, el mando colgante y el interruptor de flujo del cerco.",
    "wires": [
     {
      "color": [
@@ -2451,7 +2466,7 @@
   },
   {
    "title": "Encargá el tablero a un electricista",
-   "note": "Los 220 V pueden matar: esta parte la hace un electricista matriculado, incluida la línea nueva hasta la pared.\nOrden: llave general trabable, diferencial, térmica propia para el variador y otra para las fuentes. La aspiradora va en una línea aparte.\nEl diferencial tiene que ser del tipo que pida el manual del variador: uno común puede no actuar o saltar solo.\nTierra en estrella a mesa, puente, cabezal, motor, tablero, manguera de aspiración, y marco y puertas del cerco.\nMostrale también el paso siguiente.",
+   "note": "Los 220 V pueden matar: esta parte la hace un electricista matriculado, incluida la línea nueva hasta la pared.\nOrden: llave general trabable, diferencial, térmica propia para el variador y otra para las fuentes. La aspiradora va en una línea aparte.\nEl diferencial tiene que ser del tipo que pida el manual del variador: uno común puede no actuar o saltar solo.\nTierra en estrella a mesa, puente, cabezal, motor, tablero, manguera de aspiración, y marco, puertas y boca de manguera del cerco.\nMostrale también el paso siguiente.",
    "do": {
     "tool": "screwdriver",
     "on": "tablero.puerta.back"
@@ -2460,7 +2475,7 @@
   },
   {
    "title": "Armá el circuito de parada",
-   "note": "De este circuito depende que la máquina pare: que lo haga y lo pruebe alguien con experiencia en seguridad de máquinas.\nDos canales. Las paradas en serie, con un contacto NC en cada canal, van al relé de seguridad. Los bordes sensibles van a su entrada propia, según el manual del relé.\nEl cerco es parte de este circuito, no un agregado: sumá las dos trabas de su puerta y la parada de la botonera, cada una con sus dos canales. Los bordes son de 8k2.\nLas trabas solo sueltan cuando un detector de velocidad cero confirma que el husillo paró. Nunca por tiempo.\nEl relé corta dos contactores en serie, que alimentan las fuentes de los motores. Al husillo le ordena frenar y después le corta la fuerza por la entrada STO del variador, con sus dos canales. La entrada de paro común no alcanza.\nEl relé también corta la alimentación del freno vertical: sin corriente, el freno traba.\nAvisá también a la controladora, pero nunca uses solo el software para parar.\nRearme con botón: soltar una parada no puede hacer arrancar nada.",
+   "note": "De este circuito depende que la máquina pare: que lo haga y lo pruebe alguien con experiencia en seguridad de máquinas.\nDos canales. Las paradas en serie, con un contacto NC en cada canal, van al relé de seguridad. Los bordes sensibles van a su entrada propia, según el manual del relé.\nEl cerco es parte de este circuito, no un agregado: sumá las dos trabas de su puerta y la parada de la botonera, cada una con sus dos canales. Los bordes son de 8k2.\nLas trabas solo sueltan cuando un detector de velocidad cero confirma que el husillo paró. Nunca por tiempo.\nEl relé corta dos contactores en serie, que alimentan las fuentes de los motores. Al husillo le ordena frenar y después le corta la fuerza por la entrada STO del variador, con sus dos canales. La entrada de paro común no alcanza.\nEl relé también corta la alimentación del freno vertical: sin corriente, el freno traba.\nPara ajustar con la puerta abierta: selector con llave en modo ajuste y mando colgante. Solo mueve con la habilitación apretada a medias y una tecla mantenida, a 2 m/min como máximo, con el husillo siempre cortado. Que la velocidad la limite y vigile el circuito de seguridad, no solo el programa.\nAvisá también a la controladora, pero nunca uses solo el software para parar.\nRearme con botón: soltar una parada no puede hacer arrancar nada.",
    "show": [
     "parada_del_der",
     "parada_del_izq",
@@ -2471,7 +2486,7 @@
   },
   {
    "title": "Conectá motores, sensores y husillo",
-   "note": "4 drivers a 36 V: corriente según la placa de cada motor, 1600 pulsos por vuelta en todos.\nLos dos motores del puente van a salidas separadas, cada uno con su sensor. Freno del eje vertical a 24 V, por un relé que lo suelta solo con los drivers listos y que recibe corriente a través del relé de seguridad.\nSensores PNP NC a 24 V.\nVariador: 220 V, 400 Hz máximo, 120 Hz mínimo, y la corriente de la placa del husillo. Hacelo antes de prenderlo: con los valores de fábrica se quema.\nNunca desconectes el husillo con el variador encendido.",
+   "note": "4 drivers a 36 V: corriente según la placa de cada motor, 1600 pulsos por vuelta en todos.\nLos dos motores del puente van a salidas separadas, cada uno con su sensor. Freno del eje vertical a 24 V, por un relé que lo suelta solo con los drivers listos y que recibe corriente a través del relé de seguridad.\nSensores PNP NC a 24 V.\nVariador: 220 V, 400 Hz máximo, 120 Hz mínimo, y la corriente de la placa del husillo. Hacelo antes de prenderlo: con los valores de fábrica se quema.\nInterruptor de flujo a una entrada de la controladora: si falta aire 2 segundos, detiene el avance, sube el cabezal y para el husillo. Que tampoco deje arrancar un corte sin aspiración.\nNunca desconectes el husillo con el variador encendido.",
    "show": [
     "puente.motor_der",
     "puente.motor_izq",
@@ -2483,7 +2498,7 @@
   },
   {
    "title": "Probá las paradas sin fresa",
-   "note": "Con el cerco armado y cerrado, y nadie adentro mientras algo se mueve. No sigas si algo falla.\nPrimero, todo quieto y con el movimiento bloqueado por el especialista: apretá las 4 paradas de la mesa, de a una, y mirá en el tablero que caiga el relé de seguridad. Nunca las pruebes desde adentro con el puente andando.\nDespués, desde afuera, sin fresa y a baja velocidad: la parada de la botonera, cada puerta y cada uno de los 6 bordes. Los bordes, con un bloque de espuma que dejaste antes en el recorrido.\nEn marcha, las puertas no se tienen que poder abrir. Con una abierta, nada arranca.\nCada vez: los motores quedan sin fuerza, el husillo frena, el cabezal no cae, y nada arranca solo al soltar. El especialista desconecta un cable de cada circuito: también tiene que parar.\nRepetí esta prueba todas las semanas, en el mismo orden.",
+   "note": "Con el cerco armado y cerrado, y nadie adentro mientras algo se mueve. No sigas si algo falla.\nPrimero, todo quieto y con el movimiento bloqueado por el especialista: apretá las 4 paradas de la mesa, de a una, y mirá en el tablero que caiga el relé de seguridad. Nunca las pruebes desde adentro con el puente andando.\nDespués, desde afuera, sin fresa y a baja velocidad: la parada de la botonera, cada puerta y cada uno de los 6 bordes. Los bordes, con un bloque de espuma que dejaste antes en el recorrido.\nEn marcha, las puertas no se tienen que poder abrir. Con una abierta, nada arranca.\nCada vez: los motores quedan sin fuerza, el husillo frena, el cabezal no cae, y nada arranca solo al soltar. El especialista desconecta un cable de cada circuito: también tiene que parar.\nModo ajuste: soltá la habilitación y después apretala a fondo. En los dos casos tiene que parar, y el husillo no puede girar en ese modo.\nApagá la aspiradora con un corte en el aire, sin fresa: la máquina tiene que detenerse.\nRepetí esta prueba todas las semanas, en el mismo orden.",
    "do": {
     "tool": "hand",
     "on": "parada_del_der.hongo.top"
@@ -2527,7 +2542,7 @@
   },
   {
    "title": "Poné el husillo a plomo y aplaná la cama",
-   "note": "Llave general cortada con candado y taco debajo del cabezal. Desenchufá el husillo. Con el comparador en un brazo de 100 mm, girá a mano: menos de 0,1 mm de diferencia. Corregí con láminas de acero atrás de la placa naranja.\nDespués rectificá toda la cama con la fresa de 25 mm, de a 0,5 mm, sin pasar las vueltas máximas que indique su fabricante. Antes, revisá que ningún tornillo quede a menos de 5 mm de la superficie.",
+   "note": "Llave general cortada con candado y el perno de traba puesto. Desenchufá el husillo. Con el comparador en un brazo de 100 mm, girá a mano: menos de 0,1 mm de diferencia. Corregí con láminas de acero atrás de la placa naranja.\nDespués rectificá toda la cama con la fresa de 25 mm, de a 0,5 mm, sin pasar las vueltas máximas que indique su fabricante. Antes, revisá que ningún tornillo quede a menos de 5 mm de la superficie.",
    "moves": [
     {
      "add": "eje_z.fresa",

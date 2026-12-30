@@ -1,0 +1,681 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "4.163",
+ "physics": 8,
+ "result": "simulated",
+ "place": "factory",
+ "about": "Las puertas y la persona son simuladas. La máquina de adentro está simplificada, y su freno, ilustrado.",
+ "design": {
+  "fixed": true,
+  "standIns": {
+   "colgante": [],
+   "cuna": []
+  }
+ },
+ "joints": {
+  "abrir_izq": {
+   "friction": "3 N·m"
+  },
+  "abrir_der": {
+   "friction": "3 N·m"
+  }
+ },
+ "grips": {
+  "hoja_izq.manija": {
+   "kind": "wrap",
+   "at": [
+    0,
+    "-45 mm",
+    0
+   ],
+   "from": [
+    0,
+    -1,
+    0
+   ],
+   "thumb": [
+    0,
+    0,
+    1
+   ]
+  },
+  "hoja_der.manija": {
+   "kind": "wrap",
+   "at": [
+    0,
+    "-45 mm",
+    0
+   ],
+   "from": [
+    0,
+    -1,
+    0
+   ],
+   "thumb": [
+    0,
+    0,
+    1
+   ]
+  }
+ },
+ "camera": {
+  "from": [
+   "-28 deg",
+   "30 deg"
+  ],
+  "at": [
+   "300 mm",
+   "-900 mm",
+   "650 mm"
+  ],
+  "span": "8000 mm"
+ },
+ "props": {
+  "maquina": {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "shapes": [
+    {
+     "box": [
+      "80 mm",
+      "80 mm",
+      "654 mm"
+     ],
+     "at": [
+      "-980 mm",
+      "-1390 mm",
+      "327 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "80 mm",
+      "80 mm",
+      "654 mm"
+     ],
+     "at": [
+      "-980 mm",
+      "170 mm",
+      "327 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "80 mm",
+      "80 mm",
+      "654 mm"
+     ],
+     "at": [
+      "-980 mm",
+      "1730 mm",
+      "327 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "80 mm",
+      "80 mm",
+      "654 mm"
+     ],
+     "at": [
+      "980 mm",
+      "-1390 mm",
+      "327 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "80 mm",
+      "80 mm",
+      "654 mm"
+     ],
+     "at": [
+      "980 mm",
+      "170 mm",
+      "327 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "80 mm",
+      "80 mm",
+      "654 mm"
+     ],
+     "at": [
+      "980 mm",
+      "1730 mm",
+      "327 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "80 mm",
+      "3200 mm",
+      "160 mm"
+     ],
+     "at": [
+      "-980 mm",
+      "170 mm",
+      "734 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "80 mm",
+      "3200 mm",
+      "160 mm"
+     ],
+     "at": [
+      "980 mm",
+      "170 mm",
+      "734 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "1880 mm",
+      "80 mm",
+      "80 mm"
+     ],
+     "at": [
+      0,
+      "-1390 mm",
+      "774 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "1880 mm",
+      "80 mm",
+      "80 mm"
+     ],
+     "at": [
+      0,
+      "-610 mm",
+      "774 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "1880 mm",
+      "80 mm",
+      "80 mm"
+     ],
+     "at": [
+      0,
+      "170 mm",
+      "774 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "1880 mm",
+      "80 mm",
+      "80 mm"
+     ],
+     "at": [
+      0,
+      "950 mm",
+      "774 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "1880 mm",
+      "80 mm",
+      "80 mm"
+     ],
+     "at": [
+      0,
+      "1730 mm",
+      "774 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "40 mm",
+      "3000 mm",
+      "80 mm"
+     ],
+     "at": [
+      "-980 mm",
+      "170 mm",
+      "200 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "40 mm",
+      "3000 mm",
+      "80 mm"
+     ],
+     "at": [
+      "980 mm",
+      "170 mm",
+      "200 mm"
+     ],
+     "color": "#c6cace"
+    },
+    {
+     "box": [
+      "1830 mm",
+      "2750 mm",
+      "36 mm"
+     ],
+     "at": [
+      0,
+      0,
+      "832 mm"
+     ],
+     "color": "#b8966e",
+     "material": "MDF"
+    },
+    {
+     "box": [
+      "1830 mm",
+      "2600 mm",
+      "18 mm"
+     ],
+     "at": [
+      0,
+      "-40 mm",
+      "859 mm"
+     ],
+     "color": "#f4f3ef"
+    }
+   ],
+   "fixed": true
+  },
+  "puente": {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "shapes": [
+    {
+     "box": [
+      "2100 mm",
+      "160 mm",
+      "160 mm"
+     ],
+     "at": [
+      0,
+      0,
+      "1080 mm"
+     ],
+     "color": "#c6cace",
+     "ghost": true
+    },
+    {
+     "box": [
+      "13 mm",
+      "300 mm",
+      "535 mm"
+     ],
+     "at": [
+      "-1057 mm",
+      0,
+      "908 mm"
+     ],
+     "color": "#1f5f6b",
+     "ghost": true
+    },
+    {
+     "box": [
+      "13 mm",
+      "300 mm",
+      "535 mm"
+     ],
+     "at": [
+      "1057 mm",
+      0,
+      "908 mm"
+     ],
+     "color": "#1f5f6b",
+     "ghost": true
+    },
+    {
+     "box": [
+      "180 mm",
+      "280 mm",
+      "360 mm"
+     ],
+     "at": [
+      "-1156 mm",
+      0,
+      "820 mm"
+     ],
+     "color": "#1f5f6b",
+     "ghost": true
+    },
+    {
+     "box": [
+      "180 mm",
+      "280 mm",
+      "360 mm"
+     ],
+     "at": [
+      "1156 mm",
+      0,
+      "820 mm"
+     ],
+     "color": "#1f5f6b",
+     "ghost": true
+    },
+    {
+     "box": [
+      "180 mm",
+      "20 mm",
+      "290 mm"
+     ],
+     "at": [
+      "-1156 mm",
+      "-150 mm",
+      "820 mm"
+     ],
+     "color": "#f0b81c",
+     "ghost": true
+    },
+    {
+     "box": [
+      "180 mm",
+      "20 mm",
+      "290 mm"
+     ],
+     "at": [
+      "-1156 mm",
+      "150 mm",
+      "820 mm"
+     ],
+     "color": "#f0b81c",
+     "ghost": true
+    },
+    {
+     "box": [
+      "180 mm",
+      "20 mm",
+      "290 mm"
+     ],
+     "at": [
+      "1156 mm",
+      "-150 mm",
+      "820 mm"
+     ],
+     "color": "#f0b81c",
+     "ghost": true
+    },
+    {
+     "box": [
+      "180 mm",
+      "20 mm",
+      "290 mm"
+     ],
+     "at": [
+      "1156 mm",
+      "150 mm",
+      "820 mm"
+     ],
+     "color": "#f0b81c",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2090 mm",
+      "36 mm",
+      "80 mm"
+     ],
+     "at": [
+      0,
+      "-60 mm",
+      "960 mm"
+     ],
+     "color": "#f0b81c",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2090 mm",
+      "36 mm",
+      "80 mm"
+     ],
+     "at": [
+      0,
+      "60 mm",
+      "960 mm"
+     ],
+     "color": "#f0b81c",
+     "ghost": true
+    }
+   ],
+   "fixed": true
+  },
+  "cabezal": {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "shapes": [
+    {
+     "box": [
+      "200 mm",
+      "13 mm",
+      "447 mm"
+     ],
+     "at": [
+      0,
+      "-117 mm",
+      "1148 mm"
+     ],
+     "color": "#1f5f6b",
+     "ghost": true
+    },
+    {
+     "box": [
+      "130 mm",
+      "112 mm",
+      "90 mm"
+     ],
+     "at": [
+      0,
+      "-234 mm",
+      "1090 mm"
+     ],
+     "color": "#c6cace",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "80 mm",
+      "230 mm"
+     ],
+     "at": [
+      0,
+      "-238 mm",
+      "1060 mm"
+     ],
+     "color": "#aab1b7",
+     "ghost": true
+    },
+    {
+     "box": [
+      "200 mm",
+      "235 mm",
+      "58 mm"
+     ],
+     "at": [
+      0,
+      "-285 mm",
+      "910 mm"
+     ],
+     "color": "#3aa0ad",
+     "ghost": true
+    },
+    {
+     "box": [
+      "57 mm",
+      "57 mm",
+      "170 mm"
+     ],
+     "at": [
+      0,
+      "-133 mm",
+      "1540 mm"
+     ],
+     "color": "#4a4f55",
+     "ghost": true
+    },
+    {
+     "box": [
+      "200 mm",
+      "75 mm",
+      "13 mm"
+     ],
+     "at": [
+      0,
+      "-137 mm",
+      "1380 mm"
+     ],
+     "color": "#1f5f6b",
+     "ghost": true
+    }
+   ],
+   "fixed": true
+  }
+ },
+ "scenes": [
+  {
+   "title": "Parar y entrar",
+   "duration": "24 s",
+   "expect": [
+    "joint of abrir_izq under -80 deg",
+    "joint of abrir_der over 80 deg"
+   ],
+   "inputs": [
+    "3700 mm <= all.xsize <= 4000 mm"
+   ],
+   "actors": {
+    "operario": {
+     "model": "worker",
+     "at": [
+      "900 mm",
+      "-4300 mm",
+      0
+     ],
+     "facing": "90 deg"
+    }
+   },
+   "electronics": {
+    "sensors": {
+     "hi": {
+      "joint": "abrir_izq"
+     },
+     "hd": {
+      "joint": "abrir_der"
+     }
+    },
+    "loop": {
+     "cerrada": "(abs(hi) < 2 deg) * (abs(hd) < 2 deg)",
+     "marcha": "smooth(cerrada * not(parar), 0.5 s)",
+     "avance": "avance + dt / 1 s * marcha",
+     "quieta": "marcha < 0.02"
+    },
+    "outputs": [
+     {
+      "change": "puente",
+      "shift": [
+       0,
+       "900 mm * sin(40 deg * avance)",
+       "0 mm"
+      ]
+     },
+     {
+      "change": "cabezal",
+      "shift": [
+       "700 mm * sin(95 deg * avance)",
+       "900 mm * sin(40 deg * avance)",
+       "0 mm"
+      ]
+     },
+     {
+      "change": "baliza",
+      "when": "not(quieta)",
+      "glow": 1,
+      "color": "#ffb020"
+     },
+     {
+      "noise": "whine",
+      "level": "0.25 * marcha",
+      "spinSpeed": "3000 rpm * marcha",
+      "count": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "t": "4 s",
+     "for": "0.1 s",
+     "set": "parar",
+     "to": 1,
+     "button": "Parar y entrar"
+    },
+    {
+     "t": "6 s",
+     "for": "2 s",
+     "drive": "abrir_der",
+     "to": "92 deg",
+     "grip": "hoja_der.manija",
+     "most": "60 N"
+    },
+    {
+     "t": "9 s",
+     "for": "2 s",
+     "drive": "abrir_izq",
+     "to": "-92 deg",
+     "grip": "hoja_izq.manija",
+     "most": "60 N"
+    },
+    {
+     "t": "12 s",
+     "for": "4 s",
+     "actor": "operario",
+     "to": [
+      0,
+      "-3300 mm",
+      0
+     ]
+    },
+    {
+     "t": "16.2 s",
+     "for": "2 s",
+     "actor": "operario",
+     "to": [
+      0,
+      "-1900 mm",
+      0
+     ],
+     "facing": "90 deg"
+    }
+   ]
+  }
+ ]
+}

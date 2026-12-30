@@ -1,0 +1,16 @@
+partdown 3
+part "Boca pasamuro de 100 mm" {
+  material "Galvanized steel" (density: 7850 kg/m3)
+  color "#aab1b7"
+  bought
+  designation "Boca pasamuro metalica 100 mm con brida de 160 mm"
+  // why: metalica y puesta a tierra, para descargar la estatica del polvo
+  sketch b on xy { p = circle(d: 160 mm) - circle(d: 97 mm) }
+  brida = extrude(b, 2 mm)
+  sketch c on xy(-84 mm) { p = circle(d: 100 mm) - circle(d: 97 mm) }
+  cano = extrude(c, 166 mm)
+  a_brida = hole(brida.top, at: ring(center: [0, 0], d: 136 mm, count: 4, start: 45 deg), d: 5.5 mm)
+  frame t5 = axis(a_brida, at: brida.top)
+  frame sensor = place(origin: [0, 50 mm, 46 mm], z: [0, 1, 0], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

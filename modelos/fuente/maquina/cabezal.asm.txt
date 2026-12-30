@@ -60,4 +60,7 @@ assembly "Cabezal" {
   use sensor_z = part("sensor.part")
   frame p_sensor_z = place(origin: [80 mm, -80 mm, 1363 mm], z: [0, 0, 1], x: [1, 0, 0])
   joint j_sensor_z = fixed(p_sensor_z, sensor_z.o, same_way: true)
+  // Traba mecanica para cambiar la fresa, guardada
+  use perno_traba = part("perno_traba.part")
+  joint j_perno_traba = fixed(placa.traba, perno_traba.o, same_way: true)
 }

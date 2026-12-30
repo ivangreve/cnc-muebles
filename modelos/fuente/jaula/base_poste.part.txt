@@ -4,12 +4,13 @@ part "Base de poste" {
   color "#1f5f6b"
   made by laser then drill then coat
   or made by waterjet
-  param filas: count = 1 in 1..2 "Filas de tornillos: 1 para 40x80, 2 para 80x80"
-  sketch s on xy { p = rect(180 mm, 120 mm, corner: 8 mm) }
-  placa = extrude(s, 10 mm)
-  // Avellanados desde abajo, para que apoye plana
-  al_poste = hole(placa.bottom, at: grid(center: [0, 0], count: [2, filas], step: [40 mm, 40 mm]), d: 11 mm, countersink_d: 20 mm)
-  al_piso = hole(placa.top, at: grid(center: [0, 0], count: [2, 2], step: [144 mm, 84 mm]), d: 13 mm)
-  frame anclas = axis(al_piso, at: placa.top)
+  // why: 25 mm y anclas a 100 mm del eje, para aguantar a una persona que cae contra el poste
+  sketch s on xy { p = rect(240 mm, 160 mm, corner: 8 mm) }
+  placa = extrude(s, 25 mm)
+  // Avellanados desde abajo, para que apoye plana. M10 x 50
+  al_poste = hole(placa.bottom, at: grid(center: [0, 0], count: [2, 2], step: [40 mm, 40 mm]), d: 11 mm, countersink_d: 20 mm)
+  // why: la tuerca queda hundida, para que la puerta y el zocalo pasen por encima
+  al_piso = hole(placa.top, at: grid(center: [0, 0], count: [2, 2], step: [200 mm, 120 mm]), d: 13 mm, counterbore_d: 32 mm, counterbore_depth: 14 mm)
+  frame anclas = axis(al_piso, at: al_piso.counterbore_floor)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

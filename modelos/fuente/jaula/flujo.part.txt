@@ -1,0 +1,14 @@
+partdown 3
+part "Interruptor de flujo de aire" {
+  material "ABS"
+  color "#dcdfe1"
+  bought
+  designation "Interruptor de flujo de aire a paleta para cano de 100 mm, contacto 24 V"
+  // why: si la aspiracion se corta o se tapa, la maquina deja de cortar
+  // La paleta va adentro del cano; el agujero se hace al montarlo
+  sketch b on xy { p = rect(46 mm, 40 mm, corner: 4 mm) }
+  caja = extrude(b, 45 mm)
+  sketch g on caja.right { p = circle(d: 16 mm, center: [0, 28 mm]) }
+  prensacable = extrude(g, 14 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

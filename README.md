@@ -31,13 +31,13 @@ La jaula es un modelo aparte, pero **la máquina no se prende sin ella**.
 | Armarla pieza por pieza | [Armado paso a paso](docs/07-armado.md) |
 | Ponerla en marcha y calibrarla | [Puesta en marcha](docs/04-puesta-en-marcha.md) |
 | Pasar de un mueble a un archivo de corte | [Del mueble al corte](docs/05-del-mueble-al-corte.md) |
+| Ver qué se ensayó y qué falló | [Ensayos](docs/08-ensayos.md) |
 | Que una IA los guíe durante el armado | [Guía con IA](ia/COMO-USARLA.md) |
 | Bajar modelos, planos láser y piezas para imprimir | [Modelos](modelos/README.md) |
 
 ## Falta
 
-- Terminar las mejoras que salieron de la primera revisión de seguridad: cerrar los 16 cm libres debajo de la jaula, paso para la manguera, paneles macizos arriba y modo lento de ajuste.
-- Ensayos de resistencia de la máquina y de la jaula.
+- Corregir lo que falló en los [ensayos](docs/08-ensayos.md): la mesa se bambolea, y la placa que frena el puente es débil.
 - Revisión de una persona calificada.
 - Planos acotados con las roscas de cada placa. Por ahora están solo en los modelos STEP.
 - Confirmar las medidas con las piezas reales de cada proveedor.

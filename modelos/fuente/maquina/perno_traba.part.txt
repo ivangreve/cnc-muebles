@@ -1,0 +1,18 @@
+partdown 3
+part "Perno de traba del cabezal" {
+  material "Steel" (density: 7850 kg/m3)
+  color "#f0b81c"
+  bought
+  designation "Perno de traba 12 x 90 mm con pomo, agujero de 4 mm y chaveta R con cadena"
+  // Origen en la punta. Dibujado guardado: al ras de la placa. Trabado, entra 45 mm mas
+  sketch s on xy { p = circle(d: 12 mm) }
+  perno = extrude(s, 90 mm, down: true)
+  sketch t on xy(-62 mm) { p = circle(d: 22 mm) }
+  tope = extrude(t, 5 mm, down: true)
+  sketch k on xy(-90 mm) { p = circle(d: 30 mm) }
+  pomo = extrude(k, 16 mm, down: true)
+  // why: la chaveta apoya contra la placa y no lo deja avanzar solo
+  frame lado = place(origin: [0, 0, -17 mm], z: [1, 0, 0], x: [0, 1, 0])
+  chaveta = hole(lado, at: [0, 0], d: 4 mm, depth: 12 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

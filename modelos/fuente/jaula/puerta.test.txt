@@ -1,0 +1,82 @@
+{
+ "title": "Colgado de la puerta",
+ "format": "5.163",
+ "target": 2,
+ "maxDeflection": "10 mm",
+ "body": "hoja_izq.parante_a",
+ "inputs": [
+  "80 kg * gravity * 1107 mm / 1882 mm",
+  "hoja_izq.mass * gravity",
+  "hoja_izq.zsize",
+  "hoja_izq.xsize"
+ ],
+ "partMaterial": "6063-T5",
+ "madeFor": {
+  "loads": "source=d1djjcaj2166136261;axis=z;parts=05riu,2,0 2qaid,2,0 6objq,1,0 6pjqz,49,4 6skzx,14,0 9m0tv,1,0 c5v36,26,1 i9wc4,56,0 jz1wg,6,3 km6gy,1,0 m8nzm,2,0 nuppa,1,0 qf5gz,244,6 qpuh0,1,0 sdgwm,1,0 szozx,1,0 v9ffg,92,4 vu3og,2,1 xn493,6,3 yuhp3,14,1 ztpoh,1,0;6pjqz:contact=-20,20,-20,-20,-20,20,20,20,20,20 -40,40,-40,-40,-40,-40,-40,-40,-40,10 0,1962,0,1022,1882,1882,80,1102,1962,1962;c5v36:contact=-20,20,-20,-20 -40,40,-40,38 0,1962,0,1060;jz1wg:contact=-20,20,12,12,12,20,20,20 -40,40,15,15,15,40,40,40 0,1962,152,1062,1752,272,1182,1872;qf5gz:contact=-20,20,-20,-20,-20,-20,-20,-20,-10,-10,-10,-10,-10,-10 -40,40,14,14,14,14,14,14,26,26,26,26,26,26 0,1962,54,524,994,1118,1507,1896,66,536,1006,1130,1519,1908;v9ffg:contact=-20,20,-20,-20,-20,20,20,20,20,20 -40,40,-40,-40,-40,-40,-40,-40,-40,10 0,1962,80,942,1802,1802,160,1022,1882,1882;vu3og:contact=-20,20,-20,-20 -40,40,-40,38 0,1962,1064,1962;xn493:contact=-20,20,20,20,20,20,20,20 -40,40,5,5,5,40,40,40 0,1962,152,1062,1752,272,1182,1872;yuhp3:contact=-20,20,20,20 -40,40,10,40 0,1962,0,1962;yuhp3:material=6063-T5;jz1wg:material=Steel;xn493:material=Steel;80 kg * gravity * 1107 mm / 1882 mm @  @ ((80000*9806.65*1107/1882)/1000000)=461.4649;hoja_izq.mass * gravity @ hoja_izq.mass:g1:41851.81 @ ((hoja_izq.mass*9806.65)/1000000)=410.4261;hoja_izq.zsize @ hoja_izq.zsize:mm1:1962 @ hoja_izq.zsize=1962;hoja_izq.xsize @ hoja_izq.xsize:mm1:1188 @ hoja_izq.xsize=1188;6pjqz:layout=0,2531.9,1839.2,-1015.1,964.9,40,80,1962;v9ffg:layout=589000,2565.8,2251.3,-1150,1000,40,80,1962;c5v36:layout=28200000,2475.8,2276.5,-1196.2,983.7,40,80,1962;qf5gz:layout=64000,2566.9,2341.6,-1130.3,1030.4,40,80,1962;vu3og:layout=2120000,596.5,-22,-1150,1513,40,80,1962;xn493:layout=25900,1338.5,21.5,-1150,1048.7,40,80,1962;m8nzm:layout=22900,63,-50.5,-1150,1202,40,80,1962;2qaid:layout=4080,41,24,-1150,1822,40,80,1962;making=1h7ux83;weighed=wyc1b9,dlgtbf e74sxc,1subxhd r6bka2,7a840z 1szbgz,3im11l 1tdk2ry,3xya6z 1sgke97,fswj53 1wrh09k,3xya6z 1l6dyx5,3xya6z;#=pjsh54",
+  "touches": "0=1;0:yuhp3=1;0:jz1wg=1;0:xn493=1;1=1;1:yuhp3=1;1:jz1wg=1;1:xn493=1;2=1;2:yuhp3=1;2:jz1wg=1;2:xn493=1;3=1;3:6pjqz=1;4=1;4:6pjqz=1;5=1;5:6pjqz=1",
+  "strength": "formed=;settings=1o5yncp;layers=;figures=459965472;yield=145",
+  "answer": "source=d1djjcaj2166136261;axis=z;solid=4024507335;strength=2013719295;up=[0,0,1];asked=3470646318;seconds=140",
+  "edges": "13fn6bp=z 152~272 0~1962 near min:0 max:1962;pzsrrl=z 1062~1182 0~1962 middle max:1962 min:0;1mut9en=z 1752~1872 0~1962 near max:1962 min:0;1adkxe2=x 12~12 4.1~18 near min0:11.8 max0:13.3,y -40~-40 -40~-40 near min:-40 min:-40,z 1920~1920 0~1962 near max:1962 min:0|barra concave [0,0,1] from [11.8,-37.8,0] to [13.3,-36.3,1962] 0t7z-wgba-156-13b8-cocs-@aq0l;165baxn=x 12~12 4.1~18 near min0:11.8 max0:13.3,y -40~-40 -40~-40 near min:-40 min:-40,z 1062~1062 0~1962 middle max:1962 min:0|barra concave [0,0,1] from [11.8,-37.8,0] to [13.3,-36.3,1962] 0t7z-wgba-156-13b8-cocs-@aq0l;1behds1=x 12~12 4.1~18 near min0:11.8 max0:13.3,y -40~-40 -40~-40 near min:-40 min:-40,z 45~45 0~1962 near min:0 max:1962|barra concave [0,0,1] from [11.8,-37.8,0] to [13.3,-36.3,1962] 0t7z-wgba-156-13b8-cocs-@aq0l"
+ },
+ "partBox": [
+  [-20,-40,0],
+  [20,40,1962]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Bisagra 1",
+   "faces": [
+    "barra flat [1,0,0] from [20,24.1,0] to [20,38,1962] 0t7z-o5ev-100-7ijn-f3aw-@63us"
+   ],
+   "between": {
+    "z": ["152 mm","272 mm"]
+   }
+  },
+  {
+   "name": "Bisagra 2",
+   "faces": [
+    "barra flat [1,0,0] from [20,24.1,0] to [20,38,1962] 0t7z-o5ev-100-7ijn-f3aw-@63us"
+   ],
+   "between": {
+    "z": ["1062 mm","1182 mm"]
+   }
+  },
+  {
+   "name": "Bisagra 3",
+   "faces": [
+    "barra flat [1,0,0] from [20,24.1,0] to [20,38,1962] 0t7z-o5ev-100-7ijn-f3aw-@63us"
+   ],
+   "between": {
+    "z": ["1752 mm","1872 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Tiro de arriba",
+   "faces": [
+    "barra flat [0,-1,0] from [4.1,-40,0] to [18,-40,1962] 0t7z-fzmt-100-qq0y-4yrj-@tus9"
+   ],
+   "spot": ["12 mm","-40 mm","1920 mm"],
+   "force": [0,"-600 N","-400 N"]
+  },
+  {
+   "name": "Medio",
+   "faces": [
+    "barra flat [0,-1,0] from [4.1,-40,0] to [18,-40,1962] 0t7z-fzmt-100-qq0y-4yrj-@tus9"
+   ],
+   "spot": ["12 mm","-40 mm","1062 mm"],
+   "force": [0,0,"-400 N"]
+  },
+  {
+   "name": "Empuje de abajo",
+   "faces": [
+    "barra flat [0,-1,0] from [4.1,-40,0] to [18,-40,1962] 0t7z-fzmt-100-qq0y-4yrj-@tus9"
+   ],
+   "spot": ["12 mm","-40 mm","45 mm"],
+   "force": [0,"600 N","-400 N"]
+  }
+ ]
+}
