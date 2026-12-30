@@ -30,6 +30,7 @@ La jaula es un modelo aparte, pero **la máquina no se prende sin ella**.
 | Saber qué hay que comprar | [Lista de compras](docs/06-compras.md) |
 | Armarla pieza por pieza | [Armado paso a paso](docs/07-armado.md) |
 | Ponerla en marcha y calibrarla | [Puesta en marcha](docs/04-puesta-en-marcha.md) |
+| Saber qué programas se usan | [Software](docs/09-software.md) |
 | Pasar de un mueble a un archivo de corte | [Del mueble al corte](docs/05-del-mueble-al-corte.md) |
 | Ver qué se ensayó y qué falló | [Ensayos](docs/08-ensayos.md) |
 | Que una IA los guíe durante el armado | [Guía con IA](ia/COMO-USARLA.md) |
