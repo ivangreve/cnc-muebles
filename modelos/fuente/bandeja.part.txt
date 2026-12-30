@@ -1,0 +1,17 @@
+partdown 3
+part "Bandeja portacable" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then bend then coat
+  or bought
+  param largo = 1900 mm in 500..3200 mm "Largo"
+  sketch s on xy { p = rect(50 mm, 2 mm, center: [0, 1 mm]) + rect(2 mm, 25 mm, center: [24 mm, 12.5 mm]) }
+  cuerpo = extrude(s, largo)
+  param a_x = 0 mm in -20..20 mm "Agujeros: corrimiento a lo ancho"
+  param a_ini = 40 mm in 10..200 mm "Agujeros: primero"
+  param a_fin = 1860 mm in 20..3190 mm "Agujeros: ultimo"
+  param a_cant: count = 3 in 2..8 "Agujeros: cantidad"
+  // Fijacion con M8
+  agujeros = hole(cuerpo.front, at: row(from: [a_x, a_ini], to: [a_x, a_fin], count: a_cant), d: 9 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

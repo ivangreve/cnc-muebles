@@ -1,0 +1,3614 @@
+{
+ "title": "Build it",
+ "about": "Compras, cortes, armado, cableado y puesta en marcha",
+ "show": "build",
+ "format": "4.163",
+ "before": [
+  {
+   "title": "Medí el lugar y la electricidad",
+   "note": "Con su cerco ocupa unos {all.xsize as length} x {all.ysize as length}. Sumá 3 m adelante para entrar las placas, y 1 m atrás para abrir el tablero.\nPiso firme y nivelado. Fijate que las vigas de 3,2 m pasen por la puerta.\nPreguntale a un electricista matriculado si tu conexión de 220 V aguanta máquina y aspiradora juntas: pueden ser 6 kW.",
+   "do": {
+    "tool": "tape_measure",
+    "on": "wall"
+   }
+  },
+  {
+   "title": "Confirmá medidas con cada proveedor",
+   "note": "El modelo usa medidas típicas. Antes de cortar chapas, pedí el plano de perfiles, patines HGH20, reductor, husillo y borde sensible, y comparalos con las piezas.\nHacé revisar el diseño por un técnico mecánico: nadie construyó todavía esta máquina.",
+   "do": "laptop"
+  }
+ ],
+ "buy": [
+  {
+   "name": "Perfil de aluminio 80x160, ranura 8, barra de 6 m",
+   "note": "Ranura 8 tipo I, serie 40. Confirmá que los agujeros de las puntas sean de 8,5 mm, para M10.",
+   "size": [
+    "6000 mm",
+    "160 mm",
+    "80 mm"
+   ],
+   "color": "#c6cace",
+   "kerf": "5 mm",
+   "holdable": [
+    0,
+    0
+   ],
+   "pieces": [
+    "perfil_80x160.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Pedí los perfiles cortados a medida",
+    "note": "Llevá el plano de corte que se descarga acá. Tolerancia de 0,5 mm y puntas a 90°: los travesaños tienen que ser todos iguales.\nSi no hacen la rosca en las puntas, la hacés vos en el paso siguiente.",
+    "outsourced": true,
+    "do": {
+     "tool": "chop_saw",
+     "on": "crosscuts"
+    }
+   }
+  },
+  {
+   "name": "Perfil de aluminio 80x80, ranura 8, barra de 6 m",
+   "note": "Ranura 8 tipo I, serie 40. Confirmá que los agujeros de las puntas sean de 8,5 mm, para M10.",
+   "size": [
+    "6000 mm",
+    "80 mm",
+    "80 mm"
+   ],
+   "color": "#c6cace",
+   "kerf": "5 mm",
+   "holdable": [
+    0,
+    0
+   ],
+   "pieces": [
+    "perfil_80x80.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Pedí los perfiles cortados a medida",
+    "note": "Llevá el plano de corte que se descarga acá. Tolerancia de 0,5 mm y puntas a 90°: los travesaños tienen que ser todos iguales.\nSi no hacen la rosca en las puntas, la hacés vos en el paso siguiente.",
+    "outsourced": true,
+    "do": {
+     "tool": "chop_saw",
+     "on": "crosscuts"
+    }
+   }
+  },
+  {
+   "name": "Perfil de aluminio 40x80, ranura 8, barra de 6 m",
+   "note": "Ranura 8 tipo I, serie 40. Confirmá que los agujeros de las puntas sean de 8,5 mm, para M10.",
+   "size": [
+    "6000 mm",
+    "80 mm",
+    "40 mm"
+   ],
+   "color": "#c6cace",
+   "kerf": "5 mm",
+   "holdable": [
+    0,
+    0
+   ],
+   "pieces": [
+    "perfil_40x80.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Pedí los perfiles cortados a medida",
+    "note": "Llevá el plano de corte que se descarga acá. Tolerancia de 0,5 mm y puntas a 90°: los travesaños tienen que ser todos iguales.\nSi no hacen la rosca en las puntas, la hacés vos en el paso siguiente.",
+    "outsourced": true,
+    "do": {
+     "tool": "chop_saw",
+     "on": "crosscuts"
+    }
+   }
+  },
+  {
+   "name": "Tuercas T para ranura 8, M5",
+   "note": "Guías, cremalleras, clips y paradas.",
+   "count": 420
+  },
+  {
+   "name": "Tuercas T para ranura 8, M6",
+   "note": "Cama.",
+   "count": 32
+  },
+  {
+   "name": "Tuercas T para ranura 8, M8",
+   "note": "Placas, paneles, puertas, mordazas y bandejas.",
+   "count": 320
+  },
+  {
+   "name": "Tornillos Allen M5 x 20",
+   "note": "Guías y motores. La lista ya tiene 5 % de sobra.",
+   "count": 330
+  },
+  {
+   "name": "Tornillos Allen M5 x 16",
+   "count": 115,
+   "note": "Cremalleras, motores y paradas."
+  },
+  {
+   "name": "Tornillos fresados M5 x 16",
+   "note": "Soporte de la tuerca a bolas.",
+   "count": 5
+  },
+  {
+   "name": "Tornillos Allen M5 x 12",
+   "note": "Patines del ancho, carenados y bordes largos.",
+   "count": 50
+  },
+  {
+   "name": "Tornillos fresados M6 x 25",
+   "note": "Primera placa de la cama.",
+   "count": 30
+  },
+  {
+   "name": "Tornillos Allen M6 x 16",
+   "count": 8
+  },
+  {
+   "name": "Espárragos M6 x 20",
+   "count": 4
+  },
+  {
+   "name": "Tornillos Allen M8 x 16",
+   "note": "Bandejas, bisagras, trabas y manijas. Aparte de los que figuran con la máquina.",
+   "count": 55
+  },
+  {
+   "name": "Tornillos Allen M8 x 20",
+   "note": "Tablero.",
+   "count": 6
+  },
+  {
+   "name": "Tornillos Allen M8 x 25 con tuerca",
+   "note": "Placa del motor del ancho.",
+   "count": 6
+  },
+  {
+   "name": "Tornillos M4 x 20",
+   "note": "Apoyo FK12, a la placa roscada.",
+   "count": 6
+  },
+  {
+   "name": "Tornillos M4 x 12 con tuerca autofrenante",
+   "note": "Bordes sensibles.",
+   "count": 30
+  },
+  {
+   "name": "Tornillos para madera 4 x 20",
+   "note": "Segunda placa de la cama.",
+   "count": 60
+  },
+  {
+   "name": "Tuercas M6 y M8, 10 de cada una"
+  },
+  {
+   "name": "Arandelas M5, M6, M8 y M10",
+   "note": "Una caja surtida."
+  },
+  {
+   "name": "Ángulos de acero 40x40x5, de 50 mm",
+   "note": "Portacables.",
+   "count": 4
+  },
+  {
+   "name": "Láminas de acero para calzar, 0,05 a 0,5 mm",
+   "note": "Un juego."
+  },
+  {
+   "name": "Fijador de roscas medio",
+   "note": "Para todo tornillo que va en acero."
+  },
+  {
+   "name": "Epoxi para metal",
+   "note": "Banderas de los sensores."
+  },
+  {
+   "name": "Portacables cerrado, interior 25 x 57 mm, radio 75 mm",
+   "note": "Uno de 2 m para el largo y otro de 1,5 m para el ancho, con sus terminales."
+  },
+  {
+   "name": "Controladora CNC con Ethernet",
+   "note": "Para grblHAL o LinuxCNC. Mínimo: 4 salidas de paso, dos de ellas para el mismo eje, 8 entradas de 24 V y salida de 0 a 10 V. Por red recibe los archivos sola, que es lo que después permite automatizar.",
+   "count": 1
+  },
+  {
+   "name": "Driver de lazo cerrado para NEMA 23, 24 a 48 V",
+   "note": "Tipo CL57T, compatible con los motores que compres. Mejor todo como kit.",
+   "count": 4
+  },
+  {
+   "name": "Cables de motor y encoder, 8 m",
+   "note": "Los del kit traen 1 o 3 m: pedí la extensión mallada y flexible.",
+   "count": 4
+  },
+  {
+   "name": "Fuente 220 V a 36 V, 400 W",
+   "note": "Una cada dos motores.",
+   "count": 2
+  },
+  {
+   "name": "Fuente 220 V a 24 V, 5 A",
+   "note": "Control, sensores, freno y seguridad.",
+   "count": 1
+  },
+  {
+   "name": "Variador 2,2 kW, entrada 220 V monofásica, salida 220 V trifásica",
+   "note": "Que llegue a 400 Hz y tenga entrada de paro. Los que piden 380 V no te sirven.",
+   "count": 1
+  },
+  {
+   "name": "Resistencia de frenado para el variador",
+   "note": "La que indique su manual. Hace que el husillo pare en segundos.",
+   "count": 1
+  },
+  {
+   "name": "Filtro de línea monofásico 30 A",
+   "note": "Va antes del variador.",
+   "count": 1
+  },
+  {
+   "name": "Relé de seguridad de 2 canales, 24 V",
+   "note": "Con rearme manual, y evaluador para bordes de 8k2. Entradas para 5 paradas, 2 trabas y 6 bordes. Comprá relé y bordes al mismo proveedor.",
+   "count": 1
+  },
+  {
+   "name": "Contactor 40 A (AC-1), bobina 24 V CC, contactos guiados",
+   "count": 2
+  },
+  {
+   "name": "Relé 24 V para el freno",
+   "count": 1
+  },
+  {
+   "name": "Llave general trabable, 40 A",
+   "note": "Con lugar para candado. Comprá también el candado.",
+   "count": 1
+  },
+  {
+   "name": "Interruptor diferencial 40 A, 30 mA",
+   "note": "Tipo B o F, según pida el manual del variador. Lo define el electricista.",
+   "count": 1
+  },
+  {
+   "name": "Térmicas bipolares",
+   "note": "Una de 32 A para el variador, dos de 10 A y una de 16 A para la aspiradora. Las confirma el electricista."
+  },
+  {
+   "name": "Riel DIN, cablecanal, borneras, punteras y prensacables",
+   "note": "Para armar el tablero."
+  },
+  {
+   "name": "Cable mallado flexible 4 x 1,5 mm²",
+   "note": "10 m, del variador al husillo."
+  },
+  {
+   "name": "Cable flexible 4 x 0,5 mm²",
+   "note": "50 m, para paradas y bordes."
+  },
+  {
+   "name": "Cable mallado 3 x 0,34 mm²",
+   "note": "40 m, para sensores."
+  },
+  {
+   "name": "Cable de tierra verde y amarillo, 4 mm²",
+   "note": "20 m, con terminales de ojal."
+  },
+  {
+   "name": "Aspiradora de viruta 220 V monofásica, 1,5 kW o más",
+   "note": "Boca de 100 mm y filtro fino. Suma mucho un ciclón separador antes.",
+   "count": 1
+  },
+  {
+   "name": "Manguera antiestática de 100 mm",
+   "note": "8 m, con alambre para la tierra y 4 abrazaderas."
+  },
+  {
+   "name": "Fresa de compresión de 6 mm, de repuesto",
+   "note": "Aparte de la que figura en la máquina.",
+   "count": 4
+  },
+  {
+   "name": "Fresa recta de 6 mm, 2 filos",
+   "note": "Ranuras del LED.",
+   "count": 2
+  },
+  {
+   "name": "Fresa para rectificar de 25 mm",
+   "note": "Vástago de 12 mm o menos.",
+   "count": 1
+  },
+  {
+   "name": "Mecha de 3 mm",
+   "count": 3
+  },
+  {
+   "name": "Pinzas ER20 de 3, 6 y 12 mm",
+   "note": "Una de cada una, con las dos llaves."
+  },
+  {
+   "name": "Sonda de altura para husillo",
+   "note": "24 V, para tomar el cero de la fresa.",
+   "count": 1
+  },
+  {
+   "name": "Grasa de litio NLGI 2 y bomba chica"
+  },
+  {
+   "name": "Matafuego ABC de 5 kg",
+   "count": 1
+  },
+  {
+   "name": "Anteojos, protección auditiva y barbijos P2",
+   "note": "Para cada persona del taller."
+  },
+  {
+   "name": "Computadora con puerto de red",
+   "note": "Una común alcanza para diseñar y mandar los cortes.",
+   "count": 1
+  },
+  {
+   "name": "Programas",
+   "note": "FreeCAD para diseñar y generar cortes, y gSender o ioSender para manejar la máquina. Los tres son gratis. FreeCAD se maneja con Python, útil para automatizar pedidos."
+  },
+  {
+   "name": "Tornillos fresados M10 x 30",
+   "count": 40,
+   "note": "Postes a sus bases."
+  },
+  {
+   "name": "Mecha de widia de 12 mm para rotomartillo",
+   "count": 1
+  },
+  {
+   "name": "Policarbonato compacto 4 mm, 3050 x 2050 mm",
+   "note": "Macizo, no alveolar. No lo cambies por acrílico: se astilla.",
+   "size": [
+    "3050 mm",
+    "2050 mm",
+    "4 mm"
+   ],
+   "color": "#cfe6ee",
+   "kerf": "4 mm",
+   "turn": true,
+   "holdable": [
+    0,
+    0
+   ],
+   "pieces": [
+    "panel_claro.part",
+    "panel_paso.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Pedí los paneles transparentes cortados",
+    "note": "En una casa de acrílicos, con el plano que se descarga acá y los cantos lijados.",
+    "outsourced": true,
+    "do": {
+     "tool": "cnc_router",
+     "on": "crosscuts"
+    }
+   }
+  },
+  {
+   "name": "Temporizador de seguridad o detector de velocidad cero",
+   "count": 1,
+   "note": "Para soltar las puertas recién cuando el husillo paró. El especialista en seguridad elige cuál."
+  },
+  {
+   "name": "Carteles de advertencia",
+   "note": "Uno por lado del cerco."
+  },
+  {
+   "name": "Filamento {material}",
+   "parts": [
+    "zapata.part",
+    "guia_manguera.part",
+    "clip_cable.part"
+   ],
+   "note": "Unos {parts.mass as mass}, para: {parts}. Con un rollo de 1 kg alcanza.",
+   "inputs": [
+    "material = PETG"
+   ]
+  }
+ ],
+ "tools": [
+  "Llaves Allen de 3 a 14 mm",
+  "Llaves fijas",
+  "Torquímetro de 5 a 50 N·m",
+  "Taladro y mechas",
+  "Rotomartillo",
+  "Escalera",
+  "Machos M6 y M10",
+  "Nivel de precisión",
+  "Regla recta de 2 m",
+  "Escuadra grande",
+  "Cinta métrica",
+  "Calibre",
+  "Reloj comparador con base magnética",
+  "Prensas",
+  "Caballetes",
+  "Aparejo o pluma para 150 kg",
+  "Multímetro",
+  "Pinza para punteras",
+  "Impresora 3D"
+ ],
+ "making": [
+  {
+   "parts": [
+    "abrazadera.part"
+   ],
+   "inputs": ["method = buy"],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Roscá el soporte del husillo",
+     "note": "Dos M6 de 14 mm de hondo en la cara de abajo, a 112 mm entre sí. No pases de ahí: arriba están los agujeros de los M8.",
+     "do": [
+      {
+       "tool": "drill",
+       "on": "a_varillas",
+       "in": "vise",
+       "up": "-z"
+      },
+      {
+       "tool": "tap",
+       "on": "a_varillas",
+       "in": "vise",
+       "up": "-z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parts": [
+    "perfil_80x160.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Roscá las puntas de los 4 perfiles",
+     "note": "M10 de 30 mm de hondo en los 4 agujeros de las esquinas de cada punta. Son 32.\nAceite de corte, y media vuelta atrás cada dos.",
+     "do": {
+      "tool": "tap",
+      "at": [
+       [
+        "-20 mm",
+        "-60 mm",
+        0
+       ],
+       [
+        "-20 mm",
+        "60 mm",
+        0
+       ],
+       [
+        "20 mm",
+        "-60 mm",
+        0
+       ],
+       [
+        "20 mm",
+        "60 mm",
+        0
+       ]
+      ],
+      "d": "10 mm",
+      "size": "M10",
+      "up": "-z",
+      "from": "-z"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "perfil_80x80.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Roscá patas y postes de esquina",
+     "note": "Los 6 largos de 586 mm y los 4 postes de 1990 mm, en una sola punta: 4 agujeros M10 de 30 mm. Los travesaños no llevan rosca.",
+     "do": {
+      "tool": "tap",
+      "at": [
+       [
+        "-20 mm",
+        "-20 mm",
+        0
+       ],
+       [
+        "-20 mm",
+        "20 mm",
+        0
+       ],
+       [
+        "20 mm",
+        "-20 mm",
+        0
+       ],
+       [
+        "20 mm",
+        "20 mm",
+        0
+       ]
+      ],
+      "d": "10 mm",
+      "size": "M10",
+      "up": "-z",
+      "from": "-z"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_lateral.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí agujeros y roscas",
+     "note": "Las roscas y medidas están en el plano de cada pieza. Los agujeros de los pernos, con calisuar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "drill_press",
+       "on": [
+        "a_viga + a_patines + a_sensor_y + a_sensor_x + a_tope + a_carenado"
+       ]
+      },
+      {
+       "tool": "tap",
+       "on": [
+        "a_carenado"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_cabezal.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí agujeros y roscas",
+     "note": "Las roscas y medidas están en el plano de cada pieza. Los agujeros de los pernos, con calisuar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "drill_press",
+       "on": [
+        "a_patines + a_guias + a_escuadras"
+       ]
+      },
+      {
+       "tool": "tap",
+       "on": [
+        "a_guias + a_escuadras"
+       ]
+      },
+      {
+       "tool": "drill",
+       "on": "a_superior",
+       "up": "+z",
+       "in": "vise"
+      },
+      {
+       "tool": "tap",
+       "on": "a_superior",
+       "up": "+z",
+       "in": "vise"
+      }
+     ]
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_husillo.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí agujeros y roscas",
+     "note": "Las roscas y medidas están en el plano de cada pieza. Los agujeros de los pernos, con calisuar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "drill_press",
+       "on": [
+        "a_patines + a_cambio + a_guias + a_tuerca"
+       ]
+      },
+      {
+       "tool": "tap",
+       "on": [
+        "a_cambio"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_cambio.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí agujeros y roscas",
+     "note": "Las roscas y medidas están en el plano de cada pieza. Los agujeros de los pernos, con calisuar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "drill_press",
+       "on": [
+        "a_soporte + a_cambio + a_guias"
+       ]
+      },
+      {
+       "tool": "tap",
+       "on": [
+        "a_soporte"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_superior.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí agujeros y roscas",
+     "note": "Las roscas y medidas están en el plano de cada pieza. Los agujeros de los pernos, con calisuar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "drill_press",
+       "on": [
+        "a_cabezal + a_separadores + a_fk12 + a_manguera + a_sensor"
+       ]
+      },
+      {
+       "tool": "tap",
+       "on": [
+        "a_separadores + a_fk12 + a_manguera"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_pie.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí agujeros y roscas",
+     "note": "Las roscas y medidas están en el plano de cada pieza. Los agujeros de los pernos, con calisuar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "drill_press",
+       "on": [
+        "a_puntas + centro"
+       ]
+      },
+      {
+       "tool": "tap",
+       "on": [
+        "centro"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "base_poste.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí los agujeros",
+     "note": "Las roscas y medidas están en el plano de cada pieza. Los agujeros de los pernos, con calisuar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "drill_press",
+       "on": [
+        "al_poste + al_piso"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_esquina.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_motor_x.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "placa_union.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "bandera.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Acero S235, con el archivo que se descarga acá. Pedí la chapa plana.\nEn 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "bandeja.part"
+   ],
+   "inputs": [
+    "method = Laser and bend"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Chapa de 2 mm. Si 3,2 m no entra en su máquina, en dos tramos.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí el plegado",
+     "note": "Con el mismo proveedor del láser.",
+     "outsourced": true,
+     "do": "press_brake"
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Pintura en polvo, del mismo color.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "carenado.part"
+   ],
+   "inputs": [
+    "method = Laser and bend"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Mandá a cortar por láser",
+     "note": "Chapa de 1,5 mm. Pedí uno derecho y uno izquierdo.",
+     "outsourced": true,
+     "do": {
+      "tool": "laser_cutter",
+      "on": "through"
+     }
+    },
+    {
+     "title": "Pedí el plegado",
+     "note": "Con el mismo proveedor del láser.",
+     "outsourced": true,
+     "do": "press_brake"
+    },
+    {
+     "title": "Pedí la pintura en polvo",
+     "note": "Pintura en polvo, del mismo color.",
+     "outsourced": true,
+     "do": {
+      "tool": "spray_booth",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "varilla.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "steps": [
+    {
+     "title": "Cortá las 2 varillas",
+     "note": "Aluminio redondo de 12 mm. Las dos iguales.",
+     "do": {
+      "tool": "hacksaw",
+      "on": "ends",
+      "in": "vise"
+     }
+    },
+    {
+     "title": "Roscá las puntas",
+     "note": "Mecha de 5 mm y rosca M6, 15 mm de hondo en cada punta.",
+     "do": [
+      {
+       "tool": "drill",
+       "at": [
+        [
+         0,
+         0,
+         "1015 mm"
+        ]
+       ],
+       "d": "5 mm",
+       "in": "vise",
+       "up": "+z"
+      },
+      {
+       "tool": "tap",
+       "at": [
+        [
+         0,
+         0,
+         "1015 mm"
+        ]
+       ],
+       "d": "6 mm",
+       "size": "M6",
+       "in": "vise",
+       "up": "+z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parts": [
+    "perfil_40x80.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Roscá los 10 postes angostos",
+     "note": "Solo los largos de 1990 mm, en una punta: 2 agujeros M10 de 30 mm. Los demás no llevan rosca.",
+     "do": {
+      "tool": "tap",
+      "at": [
+       [
+        0,
+        "-20 mm",
+        0
+       ],
+       [
+        0,
+        "20 mm",
+        0
+       ]
+      ],
+      "d": "10 mm",
+      "size": "M10",
+      "up": "-z",
+      "from": "-z"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "panel_claro.part"
+   ],
+   "inputs": [
+    "method = CNC router"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Pedí los agujeros de los paneles",
+     "note": "De 9 mm, como marca el plano. Más chicos lo rajan con el calor.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "cnc_router",
+       "on": "outline"
+      },
+      {
+       "tool": "drill_press",
+       "on": "agujeros"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parts": [
+    "mordaza.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Encargá las 11 mordazas",
+     "note": "Aluminio 6061, en un taller con sierra y fresadora, con el STEP. Tienen que ser de aluminio: si la fresa las toca, el acero la hace estallar.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "cutoff_band_saw",
+       "on": "outline"
+      },
+      {
+       "tool": "mill",
+       "does": "drill",
+       "on": "ranura"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parts": [
+    "panel_paso.part"
+   ],
+   "inputs": [
+    "method = CNC router"
+   ],
+   "mark": false,
+   "steps": [
+    {
+     "title": "Pedí el panel con paso de cables",
+     "note": "Es uno solo, para atrás del tablero: lleva además una ventana de 70 x 50 mm.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "cnc_router",
+       "on": "outline"
+      },
+      {
+       "tool": "drill_press",
+       "on": "agujeros"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Armá los pies de las 6 patas",
+   "note": "Atornillá cada placa a la punta roscada de la pata con 4 M10 x 25.\nEnroscá el pie M16 y dejá la contratuerca floja.",
+   "moves": [
+    {
+     "add": "base_der_1",
+     "on": "pata_der_1",
+     "from": "-z"
+    },
+    {
+     "add": "t_pie_der_1",
+     "on": "base_der_1",
+     "from": "-z"
+    },
+    {
+     "add": "pie_der_1",
+     "on": "base_der_1",
+     "from": "-z"
+    },
+    {
+     "add": "base_der_2",
+     "on": "pata_der_2",
+     "from": "-z"
+    },
+    {
+     "add": "t_pie_der_2",
+     "on": "base_der_2",
+     "from": "-z"
+    },
+    {
+     "add": "pie_der_2",
+     "on": "base_der_2",
+     "from": "-z"
+    },
+    {
+     "add": "base_der_3",
+     "on": "pata_der_3",
+     "from": "-z"
+    },
+    {
+     "add": "t_pie_der_3",
+     "on": "base_der_3",
+     "from": "-z"
+    },
+    {
+     "add": "pie_der_3",
+     "on": "base_der_3",
+     "from": "-z"
+    },
+    {
+     "add": "base_izq_1",
+     "on": "pata_izq_1",
+     "from": "-z"
+    },
+    {
+     "add": "t_pie_izq_1",
+     "on": "base_izq_1",
+     "from": "-z"
+    },
+    {
+     "add": "pie_izq_1",
+     "on": "base_izq_1",
+     "from": "-z"
+    },
+    {
+     "add": "base_izq_2",
+     "on": "pata_izq_2",
+     "from": "-z"
+    },
+    {
+     "add": "t_pie_izq_2",
+     "on": "base_izq_2",
+     "from": "-z"
+    },
+    {
+     "add": "pie_izq_2",
+     "on": "base_izq_2",
+     "from": "-z"
+    },
+    {
+     "add": "base_izq_3",
+     "on": "pata_izq_3",
+     "from": "-z"
+    },
+    {
+     "add": "t_pie_izq_3",
+     "on": "base_izq_3",
+     "from": "-z"
+    },
+    {
+     "add": "pie_izq_3",
+     "on": "base_izq_3",
+     "from": "-z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Armá el costado derecho en el piso",
+   "note": "Acostalo sobre cartón, entre dos.\nPatas de las puntas al ras de la viga; la del medio, con su centro a 1600 mm de la punta de adelante. Largueros con su canto de abajo a 92 mm de la punta de abajo de las patas.\nEscuadras con M8 y tuerca T, apenas ajustadas.",
+   "moves": [
+    {
+     "on": "viga_der",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "pata_der_1",
+      "pata_der_2",
+      "pata_der_3"
+     ],
+     "on": "viga_der",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "larguero_der_1",
+      "larguero_der_2"
+     ],
+     "on": "pata_der_2",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "esc_p1_der",
+      "esc_p2_der",
+      "esc_p3_der",
+      "esc_p4_der"
+     ],
+     "on": "viga_der",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "esc_l1_der",
+      "esc_l2_der",
+      "esc_l3_der",
+      "esc_l4_der"
+     ],
+     "on": "larguero_der_1",
+     "from": "-x"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Armá el costado izquierdo en el piso",
+   "note": "Igual al otro, en espejo.",
+   "moves": [
+    {
+     "add": [
+      "pata_izq_1",
+      "pata_izq_2",
+      "pata_izq_3"
+     ],
+     "on": "viga_izq",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "larguero_izq_1",
+      "larguero_izq_2"
+     ],
+     "on": "pata_izq_2",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "esc_p1_izq",
+      "esc_p2_izq",
+      "esc_p3_izq",
+      "esc_p4_izq"
+     ],
+     "on": "viga_izq",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "esc_l1_izq",
+      "esc_l2_izq",
+      "esc_l3_izq",
+      "esc_l4_izq"
+     ],
+     "on": "larguero_izq_1",
+     "from": "+x"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Unilos con los travesaños de las puntas",
+   "note": "Puede caerse de costado: una persona sostiene cada lado hasta que estén los 6 travesaños.\nCada costado pesa unos 75 kg. Levantalos entre dos o más, o con aparejo.\nPrimero los altos 1, 5 y 9 (80x80), al ras de arriba de la viga. Después los 3 bajos (40x80).",
+   "moves": [
+    {
+     "add": [
+      "travesano_1",
+      "travesano_5",
+      "travesano_9"
+     ],
+     "on": "viga_der",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "travesano_bajo_1",
+      "travesano_bajo_2",
+      "travesano_bajo_3"
+     ],
+     "on": "pata_der_1",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "esc_t1_der",
+      "esc_t5_der",
+      "esc_t9_der"
+     ],
+     "on": "viga_der",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "esc_b1_der",
+      "esc_b2_der",
+      "esc_b3_der"
+     ],
+     "on": "pata_der_1",
+     "from": "+y"
+    },
+    {
+     "add": "viga_izq",
+     "on": "travesano_1",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "esc_t1_izq",
+      "esc_t5_izq",
+      "esc_t9_izq"
+     ],
+     "on": "viga_izq",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "esc_b1_izq",
+      "esc_b2_izq",
+      "esc_b3_izq"
+     ],
+     "on": "pata_izq_1",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Agregá los otros 6 travesaños",
+   "note": "Centros a 390 mm uno del otro, medidos desde el primero; el 8 va a 385 mm del 7.\nApoyá una regla larga a través: todos tienen que quedar al ras de las vigas.",
+   "moves": [
+    {
+     "add": [
+      "travesano_2",
+      "travesano_3",
+      "travesano_4",
+      "travesano_6",
+      "travesano_7",
+      "travesano_8"
+     ],
+     "on": "viga_der",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "esc_t2_der",
+      "esc_t3_der",
+      "esc_t4_der",
+      "esc_t6_der",
+      "esc_t7_der",
+      "esc_t8_der"
+     ],
+     "on": "viga_der",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "esc_t2_izq",
+      "esc_t3_izq",
+      "esc_t4_izq",
+      "esc_t6_izq",
+      "esc_t7_izq",
+      "esc_t8_izq"
+     ],
+     "on": "viga_izq",
+     "from": "-z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   },
+   "mark": {
+    "parts": [
+     "travesano_2",
+     "travesano_3",
+     "travesano_4",
+     "travesano_6",
+     "travesano_7",
+     "travesano_8"
+    ],
+    "on": "viga_der",
+    "from": "+z"
+   }
+  },
+  {
+   "title": "Atornillá las placas de esquina de adelante",
+   "note": "Antes, poné el tope de goma con su tuerca M8.\n4 M10 x 25 a la punta de la viga y 8 M8 con tuerca T. Las de atrás van después: por ahí entran los patines.",
+   "moves": [
+    {
+     "add": "tope_del_der",
+     "on": "esquina_del_der",
+     "from": "+y"
+    },
+    {
+     "add": "esquina_del_der",
+     "on": "viga_der",
+     "from": "-y"
+    },
+    {
+     "add": "t8_del_der",
+     "on": "esquina_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "t10_del_der",
+     "on": "esquina_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "tope_del_izq",
+     "on": "esquina_del_izq",
+     "from": "+y"
+    },
+    {
+     "add": "esquina_del_izq",
+     "on": "viga_izq",
+     "from": "-y"
+    },
+    {
+     "add": "t8_del_izq",
+     "on": "esquina_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "t10_del_izq",
+     "on": "esquina_del_izq",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Nivelá y escuadrá la mesa",
+   "note": "De esto depende la precisión de toda la máquina.\n1. Nivelá con los pies: las dos vigas a la misma altura, sin torsión. Cruzá dos hilos entre esquinas: tienen que apenas tocarse en el centro.\n2. Medí las dos diagonales por arriba. Que difieran menos de 1 mm.\n3. Recién ahí apretá todo: M8 a 20 N·m, M10 a 35 N·m, y las contratuercas de los pies.",
+   "do": [
+    {
+     "tool": "level",
+     "on": "viga_der.barra.back + viga_izq.barra.back"
+    },
+    {
+     "tool": "tape_measure",
+     "on": "diagonals",
+     "does": "nothing"
+    }
+   ]
+  },
+  {
+   "title": "Atornillá las 4 guías del largo",
+   "note": "M5 x 20 con tuerca T en cada agujero. Limpiá la viga antes.\nEmpezá por la de abajo a la derecha: alineala con hilo tenso o regla y apretá del centro hacia las puntas, a 6 N·m.\nLa de arriba: paralela, con el comparador sobre un patín. Repetí del otro lado.",
+   "moves": [
+    {
+     "add": [
+      "guia_y_der_ab",
+      "guia_y_der_ar"
+     ],
+     "on": "viga_der",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "guia_y_izq_ab",
+      "guia_y_izq_ar"
+     ],
+     "on": "viga_izq",
+     "from": "-x"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Pasá los 8 patines desde atrás",
+   "note": "No los saques nunca de la guía sin su plástico: se caen las bolillas.\nApoyá el plástico contra la punta de la guía y empujá el patín. Tienen que correr suave con un dedo.",
+   "moves": [
+    {
+     "add": [
+      "puente.patin_der_1",
+      "puente.patin_der_2"
+     ],
+     "on": "guia_y_der_ab",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "puente.patin_izq_1",
+      "puente.patin_izq_2"
+     ],
+     "on": "guia_y_izq_ab",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "puente.patin_der_3",
+      "puente.patin_der_4"
+     ],
+     "on": "guia_y_der_ar",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "puente.patin_izq_3",
+      "puente.patin_izq_4"
+     ],
+     "on": "guia_y_izq_ar",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hand",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Colocá las cremalleras del largo",
+   "note": "Van en la ranura del medio de cada viga, con los dientes para arriba. M5 x 16 con tuerca T: la cabeza tiene que quedar dentro de su caja, para no rozar el piñón.\nPara la unión, prensá un pedazo de cremallera al revés sobre los dientes de las dos: así el paso no se corta.",
+   "moves": [
+    {
+     "add": [
+      "crem_y_der_1",
+      "crem_y_der_2",
+      "crem_y_der_3"
+     ],
+     "on": "viga_der",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "crem_y_izq_1",
+      "crem_y_izq_2",
+      "crem_y_izq_3"
+     ],
+     "on": "viga_izq",
+     "from": "-x"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Cerrá con las placas de atrás",
+   "note": "Igual que adelante, con sus topes. Volvé a medir las diagonales.",
+   "moves": [
+    {
+     "add": "tope_tras_der",
+     "on": "esquina_tras_der",
+     "from": "-y"
+    },
+    {
+     "add": "esquina_tras_der",
+     "on": "viga_der",
+     "from": "+y"
+    },
+    {
+     "add": "t8_tras_der",
+     "on": "esquina_tras_der",
+     "from": "+y"
+    },
+    {
+     "add": "t10_tras_der",
+     "on": "esquina_tras_der",
+     "from": "+y"
+    },
+    {
+     "add": "tope_tras_izq",
+     "on": "esquina_tras_izq",
+     "from": "-y"
+    },
+    {
+     "add": "esquina_tras_izq",
+     "on": "viga_izq",
+     "from": "+y"
+    },
+    {
+     "add": "t8_tras_izq",
+     "on": "esquina_tras_izq",
+     "from": "+y"
+    },
+    {
+     "add": "t10_tras_izq",
+     "on": "esquina_tras_izq",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Colocá la cama de MDF",
+   "note": "Dejá las placas dos días en el taller antes.\nPrimera placa: 27 M6 x 25 fresados con tuerca T, 3 por travesaño, con la cabeza 3 mm hundida.\nSegunda placa: tornillos 4 x 20 cada 40 cm, con la cabeza 8 mm hundida. Esta se gasta y se cambia.",
+   "moves": [
+    {
+     "add": "cama_1",
+     "on": "travesano_5",
+     "from": "+z"
+    },
+    {
+     "add": "cama_2",
+     "on": "cama_1",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "cordless",
+    "on": "cama_2.placa.top",
+    "where": "abs(abs(x) - 800 mm) < 30 mm"
+   }
+  },
+  {
+   "title": "Uní las dos vigas del puente",
+   "note": "Sobre caballetes, bien planas y con las puntas al ras.\n4 placas de unión por abajo, con M8 x 16 y tuerca T.",
+   "moves": [
+    {
+     "on": "puente.viga_del",
+     "up": "-z"
+    },
+    {
+     "add": "puente.viga_tras",
+     "on": "puente.viga_del",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "puente.union_1",
+      "puente.union_2",
+      "puente.union_3",
+      "puente.union_4"
+     ],
+     "on": "puente.viga_del",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "puente.t_union_1",
+      "puente.t_union_2",
+      "puente.t_union_3",
+      "puente.t_union_4"
+     ],
+     "on": "puente.union_1",
+     "from": "-z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Poné guías, patines y cremallera del ancho",
+   "note": "Guías adelante, centradas: sobran 10 mm por punta. Alinealas como las otras.\nPasá los 4 patines ahora: después las placas tapan las puntas.\nCremallera arriba, con M5 x 16 y tuerca T.",
+   "moves": [
+    {
+     "on": "puente.viga_del",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "puente.guia_x_ab",
+      "puente.guia_x_ar"
+     ],
+     "on": "puente.viga_del",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "cabezal.patin_der_ab",
+      "cabezal.patin_izq_ab"
+     ],
+     "on": "puente.guia_x_ab",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "cabezal.patin_der_ar",
+      "cabezal.patin_izq_ar"
+     ],
+     "on": "puente.guia_x_ar",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "puente.crem_x_1",
+      "puente.crem_x_2"
+     ],
+     "on": "puente.viga_del",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Atornillá las placas laterales",
+   "note": "8 M10 x 35 por lado, a las puntas roscadas. Antes, poné el tope chico adentro con su tuerca M6.\nControlá con la escuadra: 90° entre placa y viga.",
+   "moves": [
+    {
+     "add": "puente.tope_x_der",
+     "on": "puente.placa_der",
+     "from": "-x"
+    },
+    {
+     "add": "puente.placa_der",
+     "on": "puente.viga_del",
+     "from": "+x"
+    },
+    {
+     "add": "puente.t_viga_der",
+     "on": "puente.placa_der",
+     "from": "+x"
+    },
+    {
+     "add": "puente.tope_x_izq",
+     "on": "puente.placa_izq",
+     "from": "+x"
+    },
+    {
+     "add": "puente.placa_izq",
+     "on": "puente.viga_del",
+     "from": "-x"
+    },
+    {
+     "add": "puente.t_viga_izq",
+     "on": "puente.placa_izq",
+     "from": "-x"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Bajá el puente sobre los patines",
+   "note": "Pesa unos {(puente.viga_del.mass + puente.viga_tras.mass + 2 * puente.placa_der.mass + 25 kg) as mass} y puede aplastarte una mano: usá aparejo, o cuatro personas.\nPrimero juntá los patines a su lugar. Bajalo derecho y apoyá las vigas sobre 4 tacos de 150 mm puestos en la cama.\n4 M5 x 18 por patín, sin apretar. Sacá los tacos, corré el puente de punta a punta y apretá de a poco: si se frena, aflojá y repetí.",
+   "moves": [
+    {
+     "add": "puente.viga_del",
+     "on": "puente.patin_der_3",
+     "from": "+z"
+    },
+    {
+     "add": "puente.t_pat_der",
+     "on": "puente.placa_der",
+     "from": "+x"
+    },
+    {
+     "add": "puente.t_pat_izq",
+     "on": "puente.placa_izq",
+     "from": "-x"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Montá los dos motores del puente",
+   "note": "Piñón en el eje, con chaveta y fijador de roscas.\nM5 x 20 desde adentro. Bajá el motor hasta que el piñón apoye y dejá una hoja de papel de juego.\nCorré el puente a mano: sin puntos duros.",
+   "moves": [
+    {
+     "add": "pinon_der",
+     "on": "puente.motor_der",
+     "from": "-x"
+    },
+    {
+     "add": "puente.motor_der",
+     "on": "puente.placa_der",
+     "from": "+x"
+    },
+    {
+     "add": "pinon_izq",
+     "on": "puente.motor_izq",
+     "from": "+x"
+    },
+    {
+     "add": "puente.motor_izq",
+     "on": "puente.placa_izq",
+     "from": "-x"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Colocá carenados y bordes sensibles",
+   "note": "Los bordes tienen que frenar la máquina si toca a alguien: no los dejes para después.\n3 M5 x 12 por carenado: la llave entra por los agujeros de enfrente.\nDos bordes por carenado, con 4 M4 x 12 y tuerca cada uno. Los dos largos, abajo del puente de punta a punta, con M5 x 12 y tuerca T.",
+   "moves": [
+    {
+     "add": "puente.carenado_der",
+     "on": "puente.placa_der",
+     "from": "+x"
+    },
+    {
+     "add": "puente.borde_der_del",
+     "on": "puente.carenado_der",
+     "from": "-y"
+    },
+    {
+     "add": "puente.borde_der_tras",
+     "on": "puente.carenado_der",
+     "from": "+y"
+    },
+    {
+     "add": "puente.carenado_izq",
+     "on": "puente.placa_izq",
+     "from": "-x"
+    },
+    {
+     "add": "puente.borde_izq_del",
+     "on": "puente.carenado_izq",
+     "from": "-y"
+    },
+    {
+     "add": "puente.borde_izq_tras",
+     "on": "puente.carenado_izq",
+     "from": "+y"
+    },
+    {
+     "add": "puente.borde_del",
+     "on": "puente.viga_del",
+     "from": "-y"
+    },
+    {
+     "add": "puente.borde_tras",
+     "on": "puente.viga_tras",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Prepará la placa del cabezal",
+   "note": "Dos escuadras atrás, con los M8 x 16 que traen. Arriba, la placa del motor con M8 x 25 y tuerca.",
+   "moves": [
+    {
+     "on": "cabezal.placa",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "cabezal.escuadra_der",
+      "cabezal.escuadra_izq"
+     ],
+     "on": "cabezal.placa",
+     "from": "+y"
+    },
+    {
+     "add": "cabezal.placa_motor",
+     "on": "cabezal.escuadra_der",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Atornillala a los 4 patines",
+   "note": "M5 x 12, 16 en total. No uses más largos: hacen tope en el patín y no aprietan.\nCorrela de lado a lado mientras apretás.",
+   "moves": [
+    {
+     "add": "cabezal.placa",
+     "on": "cabezal.patin_der_ab",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Montá el motor del ancho",
+   "note": "Igual que los otros: piñón, 4 M5 x 16 y una hoja de papel de juego.",
+   "moves": [
+    {
+     "on": "cabezal.placa_motor",
+     "up": "+z"
+    },
+    {
+     "add": "pinon_x",
+     "on": "cabezal.motor",
+     "from": "-z"
+    },
+    {
+     "add": "cabezal.motor",
+     "on": "cabezal.placa_motor",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints",
+    "up": "+z",
+    "from": "+z"
+   }
+  },
+  {
+   "title": "Poné las guías verticales y sus patines",
+   "note": "M5 x 20, 7 por guía, a la placa roscada. Una primero, con escuadra; la otra, paralela con el comparador.\nPasá dos patines en cada una y poneles cinta abajo para que no se salgan.",
+   "moves": [
+    {
+     "add": [
+      "cabezal.guia_der",
+      "cabezal.guia_izq"
+     ],
+     "on": "cabezal.placa",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "eje_z.patin_der_ab",
+      "eje_z.patin_der_ar"
+     ],
+     "on": "cabezal.guia_der",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "eje_z.patin_izq_ab",
+      "eje_z.patin_izq_ar"
+     ],
+     "on": "cabezal.guia_izq",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Montá la placa del husillo con la tuerca",
+   "note": "En el banco: la tuerca a bolas en su soporte y el soporte a la placa, con M5 x 16 fresados. Enroscá el tornillo desde abajo; el collar queda abajo y es el freno de caída.\nSi la tuerca vino puesta en el tornillo, no la saques: se caen las bolillas.\nDespués la placa a los patines: 16 M5 x 18. Es pesada: sostenela con un taco abajo.",
+   "moves": [
+    {
+     "add": "eje_z.tuerca",
+     "on": "eje_z.placa",
+     "from": "+y"
+    },
+    {
+     "add": "cabezal.husillo_z",
+     "on": "eje_z.tuerca",
+     "from": "-z"
+    },
+    {
+     "add": "eje_z.placa",
+     "on": "eje_z.patin_der_ab",
+     "from": "-y"
+    },
+    {
+     "add": "eje_z.t_patines",
+     "on": "eje_z.placa",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Fijá el tornillo a bolas arriba",
+   "note": "Placa superior con 4 M6 x 30.\nFK12 a las 4 roscas de la placa, con M4 x 20.\nSubí y bajá el eje a mano: si se pone duro, aflojá el FK12, dejalo acomodarse y apretá.",
+   "moves": [
+    {
+     "add": "cabezal.superior",
+     "on": "cabezal.placa",
+     "from": "+z"
+    },
+    {
+     "add": "cabezal.t_superior",
+     "on": "cabezal.superior",
+     "from": "+z"
+    },
+    {
+     "add": "cabezal.apoyo",
+     "on": "cabezal.superior",
+     "from": "+z"
+    }
+   ],
+   "do": [
+    {
+     "tool": "hex_key",
+     "on": "joints"
+    }
+   ]
+  },
+  {
+   "title": "Montá el motor vertical con freno",
+   "note": "Sin el freno, el husillo se cae al cortar la luz: comprobá que el eje esté trabado con el motor desconectado.\n4 separadores, acople de 12 a 8 mm y 4 M5 x 16. Que el acople no quede forzado.",
+   "moves": [
+    {
+     "add": "cabezal.separadores",
+     "on": "cabezal.superior",
+     "from": "+z"
+    },
+    {
+     "add": "cabezal.acople",
+     "on": "cabezal.husillo_z",
+     "from": "+z"
+    },
+    {
+     "add": "cabezal.motor_z",
+     "on": "cabezal.separadores",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "wrench",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Montá el cabezal de fresado",
+   "note": "Todo el conjunto se cambia con 4 tornillos: los 2 pernos lo vuelven a su lugar.\nSoporte a la placa naranja con 4 M8 x 120. Metelo sobre los pernos y apretá 4 M8 x 25.\nHusillo desde arriba. Apretá el soporte parejo y sin forzar: si se deforma, se traban los rulemanes.",
+   "moves": [
+    {
+     "add": "eje_z.abrazadera",
+     "on": "eje_z.cambio",
+     "from": "-y"
+    },
+    {
+     "add": "eje_z.t_abrazadera",
+     "on": "eje_z.abrazadera",
+     "from": "-y"
+    },
+    {
+     "add": "eje_z.pernos",
+     "on": "eje_z.cambio",
+     "from": "-y"
+    },
+    {
+     "add": "eje_z.cambio",
+     "on": "eje_z.placa",
+     "from": "-y"
+    },
+    {
+     "add": "eje_z.t_cambio",
+     "on": "eje_z.cambio",
+     "from": "-y"
+    },
+    {
+     "add": "eje_z.husillo",
+     "on": "eje_z.abrazadera",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Colocá la zapata de aspiración",
+   "note": "Un espárrago M6 x 20 en cada rosca de abajo del soporte, y ahí las varillas.\nZapata con 2 M6 x 16. Pegá el cepillo en todo el borde: tiene que rozar la placa.\nGuía de manguera arriba, con 2 M5 x 20.",
+   "moves": [
+    {
+     "add": [
+      "eje_z.varilla_der",
+      "eje_z.varilla_izq"
+     ],
+     "on": "eje_z.abrazadera",
+     "from": "-z"
+    },
+    {
+     "add": "eje_z.zapata",
+     "on": "eje_z.varilla_der",
+     "from": "-y",
+     "slide": [
+      0,
+      0,
+      "-35 mm"
+     ]
+    },
+    {
+     "add": "eje_z.cepillo",
+     "on": "eje_z.zapata",
+     "from": "-y",
+     "slide": [
+      0,
+      0,
+      "-25 mm"
+     ]
+    },
+    {
+     "add": "cabezal.guia_manguera",
+     "on": "cabezal.superior",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Poné sensores y banderas",
+   "note": "Una bandera de acero en cada viga, a 75 mm de la punta de adelante. Lijá y pegá con epoxi de metal.\nSensores M12: cara a 2 o 3 mm de lo que detectan. Hay uno por cada motor del puente, uno para el ancho y uno para la altura.",
+   "moves": [
+    {
+     "add": "bandera_der",
+     "on": "viga_der",
+     "from": "+x"
+    },
+    {
+     "add": "bandera_izq",
+     "on": "viga_izq",
+     "from": "-x"
+    },
+    {
+     "add": "puente.sensor_y_der",
+     "on": "puente.placa_der",
+     "from": "-x"
+    },
+    {
+     "add": "puente.sensor_y_izq",
+     "on": "puente.placa_izq",
+     "from": "+x"
+    },
+    {
+     "add": "puente.sensor_x",
+     "on": "puente.placa_izq",
+     "from": "-x"
+    },
+    {
+     "add": "cabezal.sensor_z",
+     "on": "cabezal.superior",
+     "from": "-z"
+    }
+   ],
+   "do": {
+    "tool": "wrench",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Colgá paradas, bandejas y clips",
+   "note": "4 paradas de emergencia en la mesa, dos adelante y dos atrás: M5 x 16 con tuerca T.\nBandeja del largo: 3 ángulos a las patas izquierdas, con M8 x 16. Bandeja del puente: 4 M8 arriba de la viga de atrás.\n6 clips impresos en el larguero izquierdo, para los cables fijos.",
+   "moves": [
+    {
+     "add": [
+      "parada_del_der",
+      "parada_del_izq"
+     ],
+     "on": "travesano_1",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "parada_tras_der",
+      "parada_tras_izq"
+     ],
+     "on": "travesano_9",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "angulo_1",
+      "angulo_2",
+      "angulo_3"
+     ],
+     "on": "pata_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "bandeja_y",
+     "on": "angulo_1",
+     "from": "-x"
+    },
+    {
+     "add": "puente.bandeja",
+     "on": "puente.viga_tras",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "clip_1",
+      "clip_2",
+      "clip_3",
+      "clip_4",
+      "clip_5",
+      "clip_6"
+     ],
+     "on": "larguero_izq_1",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "wrench",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Armá los 14 postes del cerco",
+   "note": "El cerco está para que nadie entre con la máquina en marcha: no la prendas sin él.\nCada poste a su base con M10 x 30 fresados, desde abajo: 4 en las esquinas y 2 en los demás. La cabeza no puede asomar.",
+   "moves": [
+    {
+     "add": "cerco.base_edd",
+     "on": "cerco.esq_dd",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_edi",
+     "on": "cerco.esq_di",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_etd",
+     "on": "cerco.esq_td",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_eti",
+     "on": "cerco.esq_ti",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_der_1",
+     "on": "cerco.poste_der_1",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_der_2",
+     "on": "cerco.poste_der_2",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_der_3",
+     "on": "cerco.poste_der_3",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_izq_1",
+     "on": "cerco.poste_izq_1",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_izq_2",
+     "on": "cerco.poste_izq_2",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_izq_3",
+     "on": "cerco.poste_izq_3",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_tras_1",
+     "on": "cerco.poste_tras_1",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_tras_2",
+     "on": "cerco.poste_tras_2",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_puerta_izq",
+     "on": "cerco.poste_puerta_izq",
+     "from": "-z"
+    },
+    {
+     "add": "cerco.base_puerta_der",
+     "on": "cerco.poste_puerta_der",
+     "from": "-z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(cerco.base_edd, cerco.esq_dd)"
+   }
+  },
+  {
+   "title": "Parálos y uní los travesaños",
+   "note": "Un poste suelto puede caerse encima de alguien: trabajen de a dos y empiecen por una esquina.\nMarcá el rectángulo en el piso con hilo: centros de esquina a 3600 x 4800 mm, diagonales de 6000 mm. La mesa va centrada a lo ancho.\nTravesaños con su canto de abajo a 1060 mm del piso, y el dintel de la puerta arriba de todo.",
+   "moves": [
+    {
+     "add": "cerco.esq_dd",
+     "on": "viga_der",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "cerco.esq_di",
+      "cerco.esq_td",
+      "cerco.esq_ti",
+      "cerco.poste_der_1",
+      "cerco.poste_der_2",
+      "cerco.poste_der_3",
+      "cerco.poste_izq_1",
+      "cerco.poste_izq_2",
+      "cerco.poste_izq_3",
+      "cerco.poste_tras_1",
+      "cerco.poste_tras_2",
+      "cerco.poste_puerta_izq",
+      "cerco.poste_puerta_der"
+     ],
+     "on": "cerco.esq_dd",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_der_1",
+     "on": "cerco.esq_dd",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_der_2",
+     "on": "cerco.poste_der_1",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_der_3",
+     "on": "cerco.poste_der_2",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_der_4",
+     "on": "cerco.poste_der_3",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_izq_1",
+     "on": "cerco.esq_di",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_izq_2",
+     "on": "cerco.poste_izq_1",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_izq_3",
+     "on": "cerco.poste_izq_2",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_izq_4",
+     "on": "cerco.poste_izq_3",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_tras_1",
+     "on": "cerco.esq_ti",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_tras_2",
+     "on": "cerco.poste_tras_1",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_tras_3",
+     "on": "cerco.poste_tras_2",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_del_izq",
+     "on": "cerco.esq_di",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.riel_del_der",
+     "on": "cerco.poste_puerta_der",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "cerco.esc_der_1_a",
+      "cerco.esc_der_1_b"
+     ],
+     "on": "cerco.riel_der_1",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "cerco.esc_der_2_a",
+      "cerco.esc_der_2_b"
+     ],
+     "on": "cerco.riel_der_2",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "cerco.esc_der_3_a",
+      "cerco.esc_der_3_b"
+     ],
+     "on": "cerco.riel_der_3",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "cerco.esc_der_4_a",
+      "cerco.esc_der_4_b"
+     ],
+     "on": "cerco.riel_der_4",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "cerco.esc_izq_1_a",
+      "cerco.esc_izq_1_b"
+     ],
+     "on": "cerco.riel_izq_1",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "cerco.esc_izq_2_a",
+      "cerco.esc_izq_2_b"
+     ],
+     "on": "cerco.riel_izq_2",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "cerco.esc_izq_3_a",
+      "cerco.esc_izq_3_b"
+     ],
+     "on": "cerco.riel_izq_3",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "cerco.esc_izq_4_a",
+      "cerco.esc_izq_4_b"
+     ],
+     "on": "cerco.riel_izq_4",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "cerco.esc_tras_1_a",
+      "cerco.esc_tras_1_b"
+     ],
+     "on": "cerco.riel_tras_1",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "cerco.esc_tras_2_a",
+      "cerco.esc_tras_2_b"
+     ],
+     "on": "cerco.riel_tras_2",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "cerco.esc_tras_3_a",
+      "cerco.esc_tras_3_b"
+     ],
+     "on": "cerco.riel_tras_3",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "cerco.esc_del_izq_a",
+      "cerco.esc_del_izq_b"
+     ],
+     "on": "cerco.riel_del_izq",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "cerco.esc_del_der_a",
+      "cerco.esc_del_der_b"
+     ],
+     "on": "cerco.riel_del_der",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.dintel",
+     "on": "cerco.poste_puerta_izq",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "cerco.esc_dintel_a",
+      "cerco.esc_dintel_b"
+     ],
+     "on": "cerco.dintel",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(cerco.dintel, cerco.esc_dintel_a)"
+   }
+  },
+  {
+   "title": "Anclá las bases al piso",
+   "note": "Antes, averiguá si pasan caños, cables o losa radiante por ahí: un agujero puede ser grave.\nPostes a plomo. Mecha de widia de 12 mm, 85 mm de hondo; soplá el polvo con anteojos y barbijo.\n4 anclajes por base, a la fuerza que diga el fabricante. Hace falta hormigón sano de 12 cm o más.",
+   "moves": [
+    {
+     "add": "cerco.anc_edd",
+     "on": "cerco.base_edd",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_edi",
+     "on": "cerco.base_edi",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_etd",
+     "on": "cerco.base_etd",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_eti",
+     "on": "cerco.base_eti",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_der_1",
+     "on": "cerco.base_der_1",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_der_2",
+     "on": "cerco.base_der_2",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_der_3",
+     "on": "cerco.base_der_3",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_izq_1",
+     "on": "cerco.base_izq_1",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_izq_2",
+     "on": "cerco.base_izq_2",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_izq_3",
+     "on": "cerco.base_izq_3",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_tras_1",
+     "on": "cerco.base_tras_1",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_tras_2",
+     "on": "cerco.base_tras_2",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_puerta_izq",
+     "on": "cerco.base_puerta_izq",
+     "from": "+z"
+    },
+    {
+     "add": "cerco.anc_puerta_der",
+     "on": "cerco.base_puerta_der",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "wrench",
+    "on": "joints(cerco.anc_edd, cerco.base_edd)"
+   }
+  },
+  {
+   "title": "Atornillá los paneles por afuera",
+   "note": "Policarbonato abajo y malla arriba. 6 M8 x 14 con tuerca T por panel, con arandela en el policarbonato y sin aplastarlo.\nQue no quede ninguna abertura de más de 40 mm.",
+   "moves": [
+    {
+     "add": "cerco.claro_der_1",
+     "on": "cerco.riel_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.t_claro_der_1",
+     "on": "cerco.claro_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.malla_der_1",
+     "on": "cerco.riel_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.t_malla_der_1",
+     "on": "cerco.malla_der_1",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.claro_der_2",
+     "on": "cerco.riel_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.t_claro_der_2",
+     "on": "cerco.claro_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.malla_der_2",
+     "on": "cerco.riel_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.t_malla_der_2",
+     "on": "cerco.malla_der_2",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.claro_der_3",
+     "on": "cerco.riel_der_3",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.t_claro_der_3",
+     "on": "cerco.claro_der_3",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.malla_der_3",
+     "on": "cerco.riel_der_3",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.t_malla_der_3",
+     "on": "cerco.malla_der_3",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.claro_der_4",
+     "on": "cerco.riel_der_4",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.t_claro_der_4",
+     "on": "cerco.claro_der_4",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.malla_der_4",
+     "on": "cerco.riel_der_4",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.t_malla_der_4",
+     "on": "cerco.malla_der_4",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.claro_izq_1",
+     "on": "cerco.riel_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.t_claro_izq_1",
+     "on": "cerco.claro_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.malla_izq_1",
+     "on": "cerco.riel_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.t_malla_izq_1",
+     "on": "cerco.malla_izq_1",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.claro_izq_2",
+     "on": "cerco.riel_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.t_claro_izq_2",
+     "on": "cerco.claro_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.malla_izq_2",
+     "on": "cerco.riel_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.t_malla_izq_2",
+     "on": "cerco.malla_izq_2",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.claro_izq_3",
+     "on": "cerco.riel_izq_3",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.t_claro_izq_3",
+     "on": "cerco.claro_izq_3",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.malla_izq_3",
+     "on": "cerco.riel_izq_3",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.t_malla_izq_3",
+     "on": "cerco.malla_izq_3",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.claro_izq_4",
+     "on": "cerco.riel_izq_4",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.t_claro_izq_4",
+     "on": "cerco.claro_izq_4",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.malla_izq_4",
+     "on": "cerco.riel_izq_4",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.t_malla_izq_4",
+     "on": "cerco.malla_izq_4",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.claro_tras_1",
+     "on": "cerco.riel_tras_1",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.t_claro_tras_1",
+     "on": "cerco.claro_tras_1",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.malla_tras_1",
+     "on": "cerco.riel_tras_1",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.t_malla_tras_1",
+     "on": "cerco.malla_tras_1",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.claro_tras_2",
+     "on": "cerco.riel_tras_2",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.t_claro_tras_2",
+     "on": "cerco.claro_tras_2",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.malla_tras_2",
+     "on": "cerco.riel_tras_2",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.t_malla_tras_2",
+     "on": "cerco.malla_tras_2",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.claro_tras_3",
+     "on": "cerco.riel_tras_3",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.t_claro_tras_3",
+     "on": "cerco.claro_tras_3",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.malla_tras_3",
+     "on": "cerco.riel_tras_3",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.t_malla_tras_3",
+     "on": "cerco.malla_tras_3",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.claro_del_izq",
+     "on": "cerco.riel_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.t_claro_del_izq",
+     "on": "cerco.claro_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.malla_del_izq",
+     "on": "cerco.riel_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.t_malla_del_izq",
+     "on": "cerco.malla_del_izq",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.claro_del_der",
+     "on": "cerco.riel_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.t_claro_del_der",
+     "on": "cerco.claro_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.malla_del_der",
+     "on": "cerco.riel_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.t_malla_del_der",
+     "on": "cerco.malla_del_der",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(cerco.t_malla_der_1, cerco.malla_der_1)"
+   }
+  },
+  {
+   "title": "Armá las dos hojas de la puerta",
+   "note": "Sobre el piso, con las diagonales iguales. Son iguales en espejo.\nBisagras, manija y llave de la traba con M8 x 16 y tuerca T.",
+   "moves": [
+    {
+     "add": [
+      "cerco.hoja_izq.riel_ab",
+      "cerco.hoja_izq.riel_me",
+      "cerco.hoja_izq.riel_ar"
+     ],
+     "on": "cerco.hoja_izq.parante_a",
+     "from": "+x"
+    },
+    {
+     "add": "cerco.hoja_izq.parante_b",
+     "on": "cerco.hoja_izq.riel_me",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "cerco.hoja_izq.esc_a0",
+      "cerco.hoja_izq.esc_b0"
+     ],
+     "on": "cerco.hoja_izq.riel_ab",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "cerco.hoja_izq.esc_a1",
+      "cerco.hoja_izq.esc_b1"
+     ],
+     "on": "cerco.hoja_izq.riel_me",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "cerco.hoja_izq.esc_a2",
+      "cerco.hoja_izq.esc_b2"
+     ],
+     "on": "cerco.hoja_izq.riel_ar",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.hoja_izq.claro",
+     "on": "cerco.hoja_izq.riel_me",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_izq.t_claro",
+     "on": "cerco.hoja_izq.claro",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_izq.malla",
+     "on": "cerco.hoja_izq.riel_me",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_izq.t_malla",
+     "on": "cerco.hoja_izq.malla",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "cerco.hoja_izq.bis_0",
+      "cerco.hoja_izq.bis_1",
+      "cerco.hoja_izq.bis_2"
+     ],
+     "on": "cerco.hoja_izq.parante_a",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.hoja_izq.manija",
+     "on": "cerco.hoja_izq.malla",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_izq.llave",
+     "on": "cerco.hoja_izq.parante_b",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "cerco.hoja_der.riel_ab",
+      "cerco.hoja_der.riel_me",
+      "cerco.hoja_der.riel_ar"
+     ],
+     "on": "cerco.hoja_der.parante_a",
+     "from": "-x"
+    },
+    {
+     "add": "cerco.hoja_der.parante_b",
+     "on": "cerco.hoja_der.riel_me",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "cerco.hoja_der.esc_a0",
+      "cerco.hoja_der.esc_b0"
+     ],
+     "on": "cerco.hoja_der.riel_ab",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "cerco.hoja_der.esc_a1",
+      "cerco.hoja_der.esc_b1"
+     ],
+     "on": "cerco.hoja_der.riel_me",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "cerco.hoja_der.esc_a2",
+      "cerco.hoja_der.esc_b2"
+     ],
+     "on": "cerco.hoja_der.riel_ar",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.hoja_der.claro",
+     "on": "cerco.hoja_der.riel_me",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_der.t_claro",
+     "on": "cerco.hoja_der.claro",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_der.malla",
+     "on": "cerco.hoja_der.riel_me",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_der.t_malla",
+     "on": "cerco.hoja_der.malla",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "cerco.hoja_der.bis_0",
+      "cerco.hoja_der.bis_1",
+      "cerco.hoja_der.bis_2"
+     ],
+     "on": "cerco.hoja_der.parante_a",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.hoja_der.manija",
+     "on": "cerco.hoja_der.malla",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_der.llave",
+     "on": "cerco.hoja_der.parante_b",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(cerco.hoja_izq.riel_me, cerco.hoja_izq.parante_a)"
+   }
+  },
+  {
+   "title": "Colgá las puertas entre dos",
+   "note": "Abren hacia afuera. Cada hoja pesa unos {cerco.hoja_izq.mass as mass}: una persona la sostiene y otra atornilla.\nDejá la misma luz arriba y abajo.",
+   "moves": [
+    {
+     "add": [
+      "cerco.bis_der_1",
+      "cerco.bis_der_2",
+      "cerco.bis_der_3"
+     ],
+     "on": "cerco.poste_puerta_der",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_der.bis_0",
+     "on": "cerco.bis_der_1",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "cerco.bis_izq_1",
+      "cerco.bis_izq_2",
+      "cerco.bis_izq_3"
+     ],
+     "on": "cerco.poste_puerta_izq",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.hoja_izq.bis_0",
+     "on": "cerco.bis_izq_1",
+     "from": "-y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(cerco.bis_izq_1, cerco.poste_puerta_izq)"
+   }
+  },
+  {
+   "title": "Poné trabas, botonera y baliza",
+   "note": "Una traba por hoja, en el dintel: la llave tiene que entrar sin forzar. El botón verde de escape queda del lado de adentro.\nBotonera afuera, desde donde se ve toda la máquina. Desde adentro no se tiene que alcanzar el rearme.",
+   "moves": [
+    {
+     "add": [
+      "cerco.traba_izq",
+      "cerco.traba_der"
+     ],
+     "on": "cerco.dintel",
+     "from": "+y"
+    },
+    {
+     "add": "cerco.mando",
+     "on": "cerco.malla_del_der",
+     "from": "-y"
+    },
+    {
+     "add": "cerco.baliza",
+     "on": "cerco.esq_dd",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints(cerco.traba_izq, cerco.dintel)"
+   }
+  },
+  {
+   "title": "Colgá el tablero afuera del cerco",
+   "note": "Pesa 25 kg o más: entre dos.\nVa atrás, al travesaño del medio, con 4 M8 x 20 y tuerca T. Agujerealo vacío.\nLa bandeja corta va de la mesa al cerco. Los cables pasan por la ventana del panel, que queda tapada por el tablero: poné prensacables.",
+   "moves": [
+    {
+     "add": "bandeja_tablero",
+     "on": "travesano_9",
+     "from": "-y"
+    },
+    {
+     "add": "tablero",
+     "on": "cerco.riel_tras_2",
+     "from": "+y"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Pasá los cables, todo desenchufado",
+   "note": "Portacables: uno al largo, sobre la bandeja izquierda; otro al ancho, sobre el puente. La punta móvil va con un ángulo M6 a la parte que se mueve.\nCables flexibles y mallados para husillo y motores, separados de los de sensores. Dejá una curva libre en cada punta y rotulá los dos extremos.\nMové los tres ejes a mano: ningún cable tira ni se pellizca.",
+   "wires": [
+    {
+     "color": [
+      "#e07a1f"
+     ],
+     "d": "9 mm",
+     "from": "eje_z.husillo",
+     "to": "tablero",
+     "ends": [
+      "plug",
+      "screw"
+     ]
+    },
+    {
+     "color": [
+      "#2b6cb0"
+     ],
+     "d": "7 mm",
+     "from": "puente.motor_izq",
+     "to": "tablero",
+     "ends": [
+      "plug",
+      "screw"
+     ]
+    },
+    {
+     "color": [
+      "#2b6cb0"
+     ],
+     "d": "7 mm",
+     "from": "puente.motor_der",
+     "to": "tablero",
+     "ends": [
+      "plug",
+      "screw"
+     ]
+    },
+    {
+     "color": [
+      "#c62828"
+     ],
+     "d": "6 mm",
+     "from": "parada_del_der",
+     "to": "tablero",
+     "ends": [
+      "screw",
+      "screw"
+     ]
+    },
+    {
+     "color": [
+      "#c62828"
+     ],
+     "d": "6 mm",
+     "from": "parada_del_izq",
+     "to": "tablero",
+     "ends": [
+      "screw",
+      "screw"
+     ]
+    },
+    {
+     "color": [
+      "#c62828"
+     ],
+     "d": "6 mm",
+     "from": "cerco.traba_der",
+     "to": "tablero",
+     "ends": [
+      "screw",
+      "screw"
+     ]
+    },
+    {
+     "color": [
+      "#c62828"
+     ],
+     "d": "6 mm",
+     "from": "cerco.mando",
+     "to": "tablero",
+     "ends": [
+      "screw",
+      "screw"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Encargá el tablero a un electricista",
+   "note": "Los 220 V pueden matar: esta parte la hace un electricista matriculado, incluida la línea nueva hasta la pared.\nOrden: llave general trabable, diferencial, térmica propia para el variador y otra para las fuentes. La aspiradora va en una línea aparte.\nEl diferencial tiene que ser del tipo que pida el manual del variador: uno común puede no actuar o saltar solo.\nTierra en estrella a mesa, puente, cabezal, motor, tablero y manguera de aspiración.\nMostrale también el paso siguiente.",
+   "do": {
+    "tool": "screwdriver",
+    "on": "tablero.puerta.back"
+   },
+   "outsourced": true
+  },
+  {
+   "title": "Armá el circuito de parada",
+   "note": "De este circuito depende que la máquina pare: que lo haga y lo pruebe alguien con experiencia en seguridad de máquinas.\nDos canales. Las paradas en serie, con un contacto NC en cada canal, van al relé de seguridad. Los bordes sensibles van a su entrada propia, según el manual del relé.\nSumá en el mismo circuito las dos trabas de las puertas y la parada de la botonera, cada una con sus dos canales. Los bordes son de 8k2.\nLas trabas solo sueltan cuando el husillo ya paró, por el variador o un temporizador de seguridad.\nEl relé corta dos contactores en serie, que alimentan las fuentes de los motores. Al husillo le ordena frenar por la entrada de paro del variador.\nAvisá también a la controladora, pero nunca uses solo el software para parar.\nRearme con botón: soltar una parada no puede hacer arrancar nada.",
+   "show": [
+    "parada_del_der",
+    "parada_del_izq",
+    "parada_tras_der",
+    "parada_tras_izq",
+    "tablero"
+   ]
+  },
+  {
+   "title": "Conectá motores, sensores y husillo",
+   "note": "4 drivers a 36 V: corriente según la placa de cada motor, 1600 pulsos por vuelta en todos.\nLos dos motores del puente van a salidas separadas, cada uno con su sensor. Freno del eje vertical a 24 V, por un relé que lo suelta solo con los drivers listos.\nSensores PNP NC a 24 V.\nVariador: 220 V, 400 Hz máximo, 120 Hz mínimo, y la corriente de la placa del husillo. Hacelo antes de prenderlo: con los valores de fábrica se quema.\nNunca desconectes el husillo con el variador encendido.",
+   "show": [
+    "puente.motor_der",
+    "puente.motor_izq",
+    "cabezal.motor",
+    "cabezal.motor_z",
+    "eje_z.husillo",
+    "tablero"
+   ]
+  },
+  {
+   "title": "Probá las paradas sin fresa",
+   "note": "No sigas si algo de esta lista falla.\nSin fresa y a baja velocidad, con el puente andando, probá de a una: cada una de las 5 paradas, cada uno de los 6 bordes y cada puerta. Los bordes, con un bloque de espuma en el recorrido, nunca con la mano.\nEn marcha, las puertas no se tienen que poder abrir. Con una abierta, nada arranca. El botón de escape abre desde adentro y para todo.\nCada vez: los motores quedan sin fuerza, el husillo frena, el cabezal no cae, y nada arranca solo al soltar. Desconectá un cable de cada circuito: también tiene que parar.\nMedí cuánto tarda en frenar el husillo: la puerta no puede soltar antes.\nRepetí esta prueba todas las semanas.",
+   "do": {
+    "tool": "hand",
+    "on": "parada_del_der.hongo.top"
+   },
+   "show": [
+    "parada_del_der"
+   ]
+  },
+  {
+   "title": "Verificá sentido y medida de los ejes",
+   "note": "Con el puente en el medio, movelo de a 1 mm. Si los dos motores no van para el mismo lado, pará ya: invertí uno.\nPulsos por mm con 1600 por vuelta: largo y ancho 84,88; vertical 320.\nMové 2000 mm, abrí la puerta para cortar los motores, medí con cinta y corregí: valor nuevo = valor x pedido / medido.\nLímites por software: 2780 de largo, 1850 de ancho y 170 de alto.",
+   "do": {
+    "tool": "tape_measure",
+    "on": "cama_2.placa.top",
+    "does": "nothing"
+   },
+   "show": [
+    "puente.motor_der"
+   ]
+  },
+  {
+   "title": "Escuadrá el puente con dos diagonales",
+   "note": "Activá la búsqueda de cero con dos motores en el largo.\nCon una mecha de 3 mm, a 3 mm de hondo, marcá 4 puntos en la cama: rectángulo de 1800 x 2400 mm. Cada diagonal tiene que dar 3000 mm.\nSi difieren, corregí el cero de un solo lado en 0,7 veces la diferencia y repetí. Buscá menos de 0,5 mm.",
+   "do": {
+    "tool": "tape_measure",
+    "does": "nothing",
+    "body": "cama_2",
+    "along": [
+     [
+      "-900 mm",
+      "-1200 mm",
+      "850 mm"
+     ],
+     [
+      "900 mm",
+      "1200 mm",
+      "850 mm"
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Poné el husillo a plomo y aplaná la cama",
+   "note": "Desenchufá el husillo del variador apagado. Con el comparador en un brazo de 100 mm, girá a mano: menos de 0,1 mm de diferencia. Corregí con láminas de acero atrás de la placa naranja.\nDespués rectificá toda la cama con la fresa de 25 mm, de a 0,5 mm. Antes, revisá que ningún tornillo quede a menos de 5 mm de la superficie.",
+   "moves": [
+    {
+     "add": "eje_z.fresa",
+     "on": "eje_z.husillo",
+     "from": "-z"
+    }
+   ],
+   "do": {
+    "tool": "wrench",
+    "on": "joints",
+    "up": "+z",
+    "from": "-y"
+   }
+  },
+  {
+   "title": "Hacé el primer corte en MDF",
+   "note": "Una fresa rota o una pieza suelta sale despedida: todos fuera del cerco, con anteojos y protección auditiva. Antes de rearmar, mirá que no quede nadie adentro.\n11 mordazas bien apretadas, que pisan 25 mm de placa. En el programa, dejá 40 mm de borde sin cortar y marcalas como zona prohibida. Las piezas, con puentes de 6 x 3 mm para que no se suelten.\nCompresión de 6 mm: 18000 rpm, 3000 mm/min, dos pasadas; la primera de 10 mm. Aspiración siempre prendida.\nCortá un cuadrado de 500 mm y medilo: buscá menos de 0,3 mm de error.",
+   "moves": [
+    {
+     "add": "mordaza_der_1",
+     "on": "viga_der",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_der_1",
+     "on": "mordaza_der_1",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_der_2",
+     "on": "viga_der",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_der_2",
+     "on": "mordaza_der_2",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_der_3",
+     "on": "viga_der",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_der_3",
+     "on": "mordaza_der_3",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_der_4",
+     "on": "viga_der",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_der_4",
+     "on": "mordaza_der_4",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_izq_1",
+     "on": "viga_izq",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_izq_1",
+     "on": "mordaza_izq_1",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_izq_2",
+     "on": "viga_izq",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_izq_2",
+     "on": "mordaza_izq_2",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_izq_3",
+     "on": "viga_izq",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_izq_3",
+     "on": "mordaza_izq_3",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_izq_4",
+     "on": "viga_izq",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_izq_4",
+     "on": "mordaza_izq_4",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_del_1",
+     "on": "travesano_1",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_del_1",
+     "on": "mordaza_del_1",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_del_2",
+     "on": "travesano_1",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_del_2",
+     "on": "mordaza_del_2",
+     "from": "+z"
+    },
+    {
+     "add": "mordaza_del_3",
+     "on": "travesano_1",
+     "from": "+z"
+    },
+    {
+     "add": "t_mordaza_del_3",
+     "on": "mordaza_del_3",
+     "from": "+z"
+    }
+   ],
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  },
+  {
+   "title": "Pasá a melamina y subí de a poco",
+   "note": "El polvo de MDP hace mal y se prende: aspiración, barbijo P2 y matafuego a mano. Nunca la dejes cortando sola.\nSubí de a 500 mm/min, hasta 5000, mirando el canto. Si quema, avanzá más rápido; si vibra, bajá.\nPara el armario: probá primero la ranura del LED, de 18 x 7 mm, en un recorte con el perfil.",
+   "show": [
+    "cama_2"
+   ]
+  },
+  {
+   "title": "Mantenela con esta rutina",
+   "note": "Cada día: vaciar la aspiradora, limpiar guías y cremalleras, revisar la fresa.\nCada semana: probar paradas, bordes y puertas, revisar cables y mangueras.\nCada mes: grasa en patines y tornillo, aceite fino en cremalleras, ajuste de tornillos y diagonales.\nCortá la llave general y ponele candado antes de meter las manos.",
+   "show": [
+    "tablero"
+   ]
+  }
+ ]
+}

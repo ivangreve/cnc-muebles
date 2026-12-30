@@ -1,0 +1,9 @@
+partdown 3
+part "Manija de puerta" {
+  material "Steel" (density: 7850 kg/m3)
+  color "#e2602f"
+  bought
+  designation "Manija puente 200 mm, M8"
+  arco = tube(along: [[0, 0, -100 mm], [0, -45 mm, -100 mm], [0, -45 mm, 100 mm], [0, 0, 100 mm]], d: 16 mm, bend: 18 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

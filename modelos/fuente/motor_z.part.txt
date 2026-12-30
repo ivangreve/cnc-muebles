@@ -1,0 +1,16 @@
+partdown 3
+part "Motor Z con freno" {
+  material "Aluminium and steel" (density: 5000 kg/m3)
+  color "#4a4f55"
+  bought
+  designation "NEMA 23 lazo cerrado 2-3 Nm con freno 24 V"
+  sketch mot on xy { p = rect(57 mm, 57 mm, corner: 4 mm) }
+  motor = extrude(mot, 100 mm)
+  sketch fr on motor.top { p = circle(d: 54 mm) }
+  freno = extrude(fr, 40 mm)
+  sketch ej on xy { p = circle(d: 8 mm) }
+  eje = extrude(ej, 21 mm, down: true)
+  roscas = hole(motor.bottom, at: grid(center: [0, 0], count: [2, 2], step: [47.14 mm, 47.14 mm]), d: 5 mm, depth: 10 mm)
+  mass 1900 g
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

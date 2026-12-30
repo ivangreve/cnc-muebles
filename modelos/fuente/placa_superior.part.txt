@@ -1,0 +1,20 @@
+partdown 3
+part "Placa superior del eje Z" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then drill then thread then coat
+  or made by waterjet
+  or made by plasma
+  sketch s on xy(1372 mm) { p = rect(200 mm, 75 mm, center: [0, -57.5 mm], corner: 6 mm) }
+  placa = extrude(s, 12.7 mm)
+  a_tornillo = hole(placa.top, at: [0, -52.7 mm], d: 18 mm)
+  a_cabezal = hole(placa.top, at: [[-85 mm, -36.35 mm], [-45 mm, -36.35 mm], [45 mm, -36.35 mm], [85 mm, -36.35 mm]], d: 6.6 mm)
+  a_separadores = hole(placa.top, at: grid(center: [0, -52.7 mm], count: [2, 2], step: [47.14 mm, 47.14 mm]), thread: "M5")
+  // Roscas del apoyo FK12
+  a_fk12 = hole(placa.top, at: grid(center: [0, -52.7 mm], count: [2, 2], step: [29 mm, 29 mm]), thread: "M4")
+  a_manguera = hole(placa.top, at: [[-45 mm, -89 mm], [45 mm, -89 mm]], thread: "M5")
+  a_sensor = hole(placa.top, at: [80 mm, -80 mm], d: 12.3 mm)
+  frame t6 = axis(a_cabezal, at: placa.top)
+  frame sep = axis(a_separadores, at: placa.top)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

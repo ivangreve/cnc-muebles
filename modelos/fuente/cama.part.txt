@@ -1,0 +1,11 @@
+partdown 3
+part "Placa de MDF de la cama" {
+  material "MDF" (density: 720 kg/m3)
+  color "#c9a77c"
+  bought
+  designation "MDF 18 mm 1830 x 2750"
+  param espesor = 18 mm in 15..25 mm "Espesor"
+  sketch s on xy { p = rect(1830 mm, 2750 mm) }
+  placa = extrude(s, espesor)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

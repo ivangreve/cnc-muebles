@@ -1,0 +1,10 @@
+partdown 3
+part "Acople flexible 12-8" {
+  material "Aluminium" (density: 2700 kg/m3)
+  color "#d8dbde"
+  bought
+  designation "Acople flexible D25 L30, 12 a 8 mm"
+  sketch s on xy { p = circle(d: 25 mm) - circle(d: 12.1 mm) }
+  cuerpo = extrude(s, 30 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

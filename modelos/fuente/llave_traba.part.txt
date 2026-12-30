@@ -1,0 +1,10 @@
+partdown 3
+part "Llave de la traba" {
+  material "304 stainless"
+  color "#b8bec4"
+  bought
+  designation ""
+  sketch s on xz { p = rect(34 mm, 60 mm, corner: 3 mm) }
+  llave = extrude(s, 8 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

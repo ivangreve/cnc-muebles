@@ -1,0 +1,21 @@
+partdown 3
+part "Cremallera modulo 1,5" {
+  material "C45 steel" (density: 7850 kg/m3)
+  color "#9aa1a8"
+  bought
+  designation "Cremallera M1,5 recta 15x15 x 1000 mm, 8 agujeros M5 con caja"
+  param dientes: count = 212 in 20..212 "Dientes"
+  let paso = pi * 1.5 mm
+  let largo = paso * dientes
+  let pie = 13.5 mm - 1.875 mm
+  // Dientes a 20 grados
+  sketch lado on yz {
+    barra = rect(largo, pie, center: [largo / 2, pie / 2])
+    diente = polygon([[-1.86 mm, pie - 0.5 mm], [1.86 mm, pie - 0.5 mm], [0.62 mm, 15 mm], [-0.62 mm, 15 mm]])
+    todo = barra + repeat(diente, at: row(from: [paso / 2, 0], to: [largo - paso / 2, 0], count: dientes))
+  }
+  cuerpo = extrude(lado, 15 mm)
+  // why: con caja, para que la cabeza no roce el pinon. M5 x 16 a la ranura
+  fijaciones = hole(cuerpo.right, at: row(from: [60 mm, 6.5 mm], to: [largo - 60 mm, 6.5 mm], count: 8), d: 5.5 mm, counterbore_d: 9.5 mm, counterbore_depth: 6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

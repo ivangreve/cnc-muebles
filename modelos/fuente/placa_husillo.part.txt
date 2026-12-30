@@ -1,0 +1,18 @@
+partdown 3
+part "Placa del husillo" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then drill then thread then coat
+  or made by waterjet
+  or made by plasma
+  sketch cara on xz(72.7 mm) { p = rect(200 mm, 260 mm, center: [0, 1060 mm], corner: 8 mm) }
+  placa = extrude(cara, 12.7 mm)
+  a_patines = hole(placa.front, at: [[-59 mm, 957 mm], [-59 mm, 993 mm], [-59 mm, 1127 mm], [-59 mm, 1163 mm], [-91 mm, 957 mm], [-91 mm, 993 mm], [-91 mm, 1127 mm], [-91 mm, 1163 mm], [59 mm, 957 mm], [59 mm, 993 mm], [59 mm, 1127 mm], [59 mm, 1163 mm], [91 mm, 957 mm], [91 mm, 993 mm], [91 mm, 1127 mm], [91 mm, 1163 mm]], d: 5.5 mm)
+  a_cambio = hole(placa.front, at: [[-85 mm, 1020 mm], [85 mm, 1020 mm], [-85 mm, 1100 mm], [85 mm, 1100 mm]], thread: "M8")
+  a_guias = hole(placa.front, at: [[-72 mm, 1060 mm], [72 mm, 1060 mm]], d: 8 mm)
+  // why: fresados, para que la cabeza quede al ras y la placa salga por laser
+  a_tuerca = hole(placa.front, at: grid(center: [0, 1060 mm], count: [2, 2], step: [38 mm, 24 mm]), d: 5.5 mm, countersink_d: 11 mm)
+  frame t5 = axis(a_patines, at: placa.front)
+  frame desliza = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

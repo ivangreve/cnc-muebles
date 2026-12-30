@@ -1,0 +1,16 @@
+partdown 3
+part "Guia lineal 20" {
+  material "Bearing steel" (density: 7850 kg/m3)
+  color "#d3d7db"
+  bought
+  designation "HGR20 x {largo:mm}"
+  param largo = 430 mm in 200..4000 mm "Largo"
+  param margen = 35 mm in 5..60 mm "Primer agujero"
+  // Seccion con cintura donde agarran las bolas
+  sketch sec on xy { p = polygon([[-10 mm, 0], [10 mm, 0], [10 mm, 7 mm], [7.5 mm, 9.5 mm], [7.5 mm, 11 mm], [10 mm, 14 mm], [10 mm, 16.7 mm], [9.2 mm, 17.5 mm], [-9.2 mm, 17.5 mm], [-10 mm, 16.7 mm], [-10 mm, 14 mm], [-7.5 mm, 11 mm], [-7.5 mm, 9.5 mm], [-10 mm, 7 mm]]) }
+  riel = extrude(sec, largo)
+  // Agujeros cada 60 mm
+  let n = floor((largo - margen - 8 mm) / 60 mm) + 1
+  fijaciones = hole(riel.back, at: row(from: [0, margen], to: [0, margen + (n - 1) * 60 mm], count: n), d: 6 mm, counterbore_d: 9.5 mm, counterbore_depth: 8.5 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

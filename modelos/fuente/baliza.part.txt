@@ -1,0 +1,14 @@
+partdown 3
+part "Baliza con sirena" {
+  material "Polycarbonate" (density: 1200 kg/m3)
+  color "#e2a21f"
+  bought
+  designation "Baliza ambar con sirena, 24 V"
+  // Avisa unos segundos antes de que se mueva
+  sketch b on xy { p = circle(d: 64 mm) }
+  base = extrude(b, 20 mm)
+  sketch l on base.top { p = circle(d: 56 mm) }
+  luz = extrude(l, 70 mm)
+  color base "#8d939a"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

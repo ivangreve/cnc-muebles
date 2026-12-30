@@ -24,6 +24,10 @@ Léanlo completo antes de comprar, y otra vez antes de energizar. Ninguna de est
 5. Chicos y mascotas, fuera del taller.
 6. Prueben las paradas, la puerta y los bordes sensibles **antes de cada jornada**.
 
+## La jaula es un modelo aparte, no un accesorio
+
+Está en [modelos/jaula](../modelos/jaula) para poder ver la máquina limpia y fabricarla por separado. **La máquina no se energiza sin ella:** sus puertas forman parte del circuito de parada.
+
 ## El variador guarda energía
 
 Después de cortar la corriente, los capacitores del variador siguen cargados varios minutos. Esperen el tiempo que diga su manual antes de abrir el tablero.

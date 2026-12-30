@@ -1,0 +1,18 @@
+partdown 3
+part "Escuadra 80x80" {
+  material "Cast aluminium" (density: 2700 kg/m3)
+  color "#dfe2e5"
+  bought
+  designation "Escuadra 80x80x40 ranura 8, con 4 tornillos M8x16 y tuercas T"
+  // Fundida, con dos nervios. Origen en el rincon
+  sketch lado on yz { p = polygon([[0, 0], [80 mm, 0], [80 mm, 7 mm], [7 mm, 80 mm], [0, 80 mm]]) }
+  cuerpo = extrude(lado, 40 mm, both: true)
+  sketch hueco on yz { p = polygon([[8 mm, 8 mm], [90 mm, 8 mm], [90 mm, 90 mm], [8 mm, 90 mm]]) }
+  vaciado = cut(hueco, depth: 28 mm, both: true)
+  // Tornillos M8 con tuerca T, incluidos
+  sketch t1 on xy(8 mm) { p = repeat(circle(d: 13 mm), at: [[0, 25 mm], [0, 62 mm]]) }
+  cabezas_1 = extrude(t1, 7 mm)
+  sketch t2 on xz(-8 mm) { p = repeat(circle(d: 13 mm), at: [[0, 25 mm], [0, 62 mm]]) }
+  cabezas_2 = extrude(t2, 7 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

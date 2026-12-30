@@ -1,0 +1,10 @@
+partdown 3
+part "Bisagra, lado puerta" {
+  material "Steel" (density: 7850 kg/m3)
+  color "#8d939a"
+  bought
+  designation ""
+  sketch al on xy(-60 mm) { p = rect(36 mm, 3 mm, center: [27 mm, 1.5 mm]) }
+  ala = extrude(al, 120 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

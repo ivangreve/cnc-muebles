@@ -1,0 +1,18 @@
+partdown 3
+part "Guia de la manguera" {
+  material "PETG"
+  color "#3aa0ad"
+  made by print(walls: 4, infill: 40)
+  or made by laser, material "Polycarbonate" (density: 1200 kg/m3)
+  // Lleva la manguera de 100 mm por encima del husillo
+  sketch s on xy(1384.7 mm) {
+    aro = circle(d: 118 mm, center: [0, -245 mm])
+    pie = polygon([[-60 mm, -83 mm], [-60 mm, -100 mm], [-30 mm, -200 mm], [30 mm, -200 mm], [60 mm, -100 mm], [60 mm, -83 mm]])
+    calado = polygon([[-36 mm, -106 mm], [36 mm, -106 mm], [16 mm, -174 mm], [-16 mm, -174 mm]], corner: 5 mm)
+    p = aro + pie - calado - circle(d: 106 mm, center: [0, -245 mm])
+  }
+  cuerpo = extrude(s, 12 mm)
+  a_placa = hole(cuerpo.top, at: [[-45 mm, -89 mm], [45 mm, -89 mm]], d: 5.5 mm)
+  frame print_bed = place(cuerpo.bottom, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

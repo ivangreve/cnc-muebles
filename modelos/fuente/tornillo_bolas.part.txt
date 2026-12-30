@@ -1,0 +1,16 @@
+partdown 3
+part "Tornillo a bolas 1605" {
+  material "Bearing steel" (density: 7850 kg/m3)
+  color "#d3d7db"
+  bought
+  designation "SFU1605 x 413 mm, punta para FK12"
+  // Cuerpo, y punta torneada para el apoyo
+  sketch s on xy(1012 mm) { p = circle(d: 16 mm) }
+  cuerpo = extrude(s, 372 mm)
+  sketch p on cuerpo.top { p = circle(d: 12 mm) }
+  punta = extrude(p, 41 mm)
+  // Collar que frena la caida por debajo de la carrera
+  sketch c on xy(1016 mm) { p = circle(d: 30 mm) }
+  collar = extrude(c, 14 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

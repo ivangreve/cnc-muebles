@@ -1,0 +1,16 @@
+partdown 3
+part "Borde sensible del puente" {
+  material "Foam rubber" (density: 300 kg/m3)
+  color "#f0b81c"
+  bought
+  designation "Borde sensible 36x80 mm, {largo:mm}, 8k2, con riel de aluminio"
+  param largo = 2090 mm in 500..2200 mm "Largo"
+  // why: cierra el hueco entre viga y cama; al apretarlo para los ejes
+  sketch s on yz { p = rect(36 mm, 80 mm, center: [0, -54 mm], corner: [14 mm, 14 mm, 2 mm, 2 mm]) }
+  goma = extrude(s, largo, both: true)
+  // Separadores: saltean las placas que unen las dos vigas
+  sketch sep on xy(-16 mm) { p = repeat(rect(60 mm, 30 mm), at: [[-980 mm, 0], [-500 mm, 0], [0, 0], [500 mm, 0], [980 mm, 0]]) }
+  separadores = extrude(sep, 16 mm)
+  color separadores "#c6cace"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

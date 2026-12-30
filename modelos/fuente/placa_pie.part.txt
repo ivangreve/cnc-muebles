@@ -1,0 +1,14 @@
+partdown 3
+part "Placa de pie" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then drill then thread then coat
+  or made by waterjet
+  or made by plasma
+  sketch s on xy { p = rect(80 mm, 80 mm, corner: 4 mm) }
+  placa = extrude(s, 8 mm)
+  a_puntas = hole(placa.bottom, at: grid(center: [0, 0], count: [2, 2], step: [40 mm, 40 mm]), d: 11 mm)
+  centro = hole(placa.top, at: [0, 0], thread: "M16")
+  frame t10 = axis(a_puntas, at: placa.bottom)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

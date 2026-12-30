@@ -1,0 +1,16 @@
+partdown 3
+part "Mordaza baja" {
+  material "6061-T6"
+  color "#e2602f"
+  made by saw then drill
+  or made by cnc_router
+  or bought
+  // why: de aluminio y baja, para que la zapata pase por encima y un toque de la fresa sea menos violento
+  // Origen en la ranura, sobre la viga. La punta mira a +X y pisa 25 mm de placa
+  sketch s on xz { p = polygon([[-28 mm, 0], [-12 mm, 0], [-12 mm, 52 mm], [45 mm, 54 mm], [70 mm, 54 mm], [70 mm, 60 mm], [58 mm, 67 mm], [-28 mm, 67 mm]]) }
+  cuerpo = extrude(s, 40 mm, both: true)
+  sketch r on cuerpo.top { p = slot(from: [-3 mm, 0], to: [3 mm, 0], width: 9 mm) }
+  ranura = cut(r)
+  frame t8 = place(cuerpo.top, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

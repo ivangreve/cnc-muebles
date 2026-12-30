@@ -1,0 +1,10 @@
+partdown 3
+part "Fresa de compresion 6 mm" {
+  material "Tungsten carbide" (density: 14500 kg/m3)
+  color "#e2602f"
+  bought
+  designation "Compresion 6 mm x 22 mm de corte, vastago 6"
+  sketch s on xy(846 mm) { p = circle(d: 6 mm) }
+  cuerpo = extrude(s, 44 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

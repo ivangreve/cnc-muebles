@@ -1,0 +1,25 @@
+partdown 3
+part "Tablero electrico" {
+  material "Sheet steel" (density: 7850 kg/m3)
+  color "#dcdfe1"
+  bought
+  designation "Gabinete 600x500x200 IP54, armado"
+  // Gabinete IP54 con llave general trabable
+  sketch s on xz { p = rect(500 mm, 600 mm, center: [0, 500 mm], corner: 4 mm) }
+  caja = extrude(s, 200 mm, down: true)
+  // Entrada de cables, frente al paso del panel
+  sketch en on caja.front { p = rect(70 mm, 50 mm, center: [0, 280 mm], corner: 10 mm) }
+  entrada = cut(en, depth: 20 mm)
+  sketch pu on caja.back { p = rect(470 mm, 570 mm, center: [0, 500 mm], corner: 6 mm) }
+  puerta = extrude(pu, 8 mm)
+  sketch rj on puerta.back { p = repeat(slot(from: [-50 mm, 0], to: [50 mm, 0], width: 6 mm), at: row(from: [0, 260 mm], to: [0, 320 mm], count: 5)) }
+  rejilla = cut(rj, depth: 4 mm)
+  sketch ll on puerta.back { p = circle(d: 60 mm, center: [150 mm, 700 mm]) }
+  llave = extrude(ll, 12 mm)
+  sketch man on llave.back { p = rect(16 mm, 50 mm, center: [150 mm, 700 mm], corner: 4 mm) }
+  manija = extrude(man, 16 mm)
+  color llave "#f0c419"
+  color manija "#c62828"
+  mass 25 kg
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

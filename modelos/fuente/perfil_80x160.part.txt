@@ -1,0 +1,47 @@
+partdown 3
+part "Perfil 80x160" {
+  material "6063-T5" (density: 2700 kg/m3, modulus: 69000 MPa, yield: 145 MPa, ultimate: 185 MPa)
+  color "#c6cace"
+  made by saw then thread
+  or bought
+  designation "Perfil 80x160 ranura 8 x {largo:mm}"
+  param largo = 1000 mm in 200..6000 mm "Largo de corte"
+  // Contorno, ranuras de 8 mm, huecos y agujeros de punta
+  sketch seccion on xy {
+    fuera = rect(80 mm, 160 mm, corner: 2 mm)
+    r0 = polygon([[-15.9 mm, -81 mm], [-24.1 mm, -81 mm], [-24.1 mm, -75.5 mm], [-30 mm, -75.5 mm], [-30 mm, -73.5 mm], [-24.5 mm, -68 mm], [-15.5 mm, -68 mm], [-10 mm, -73.5 mm], [-10 mm, -75.5 mm], [-15.9 mm, -75.5 mm]])
+    r1 = polygon([[-24.1 mm, 81 mm], [-15.9 mm, 81 mm], [-15.9 mm, 75.5 mm], [-10 mm, 75.5 mm], [-10 mm, 73.5 mm], [-15.5 mm, 68 mm], [-24.5 mm, 68 mm], [-30 mm, 73.5 mm], [-30 mm, 75.5 mm], [-24.1 mm, 75.5 mm]])
+    r2 = polygon([[24.1 mm, -81 mm], [15.9 mm, -81 mm], [15.9 mm, -75.5 mm], [10 mm, -75.5 mm], [10 mm, -73.5 mm], [15.5 mm, -68 mm], [24.5 mm, -68 mm], [30 mm, -73.5 mm], [30 mm, -75.5 mm], [24.1 mm, -75.5 mm]])
+    r3 = polygon([[15.9 mm, 81 mm], [24.1 mm, 81 mm], [24.1 mm, 75.5 mm], [30 mm, 75.5 mm], [30 mm, 73.5 mm], [24.5 mm, 68 mm], [15.5 mm, 68 mm], [10 mm, 73.5 mm], [10 mm, 75.5 mm], [15.9 mm, 75.5 mm]])
+    r4 = polygon([[-41 mm, -64.1 mm], [-41 mm, -55.9 mm], [-35.5 mm, -55.9 mm], [-35.5 mm, -50 mm], [-33.5 mm, -50 mm], [-28 mm, -55.5 mm], [-28 mm, -64.5 mm], [-33.5 mm, -70 mm], [-35.5 mm, -70 mm], [-35.5 mm, -64.1 mm]])
+    r5 = polygon([[41 mm, -55.9 mm], [41 mm, -64.1 mm], [35.5 mm, -64.1 mm], [35.5 mm, -70 mm], [33.5 mm, -70 mm], [28 mm, -64.5 mm], [28 mm, -55.5 mm], [33.5 mm, -50 mm], [35.5 mm, -50 mm], [35.5 mm, -55.9 mm]])
+    r6 = polygon([[-41 mm, -24.1 mm], [-41 mm, -15.9 mm], [-35.5 mm, -15.9 mm], [-35.5 mm, -10 mm], [-33.5 mm, -10 mm], [-28 mm, -15.5 mm], [-28 mm, -24.5 mm], [-33.5 mm, -30 mm], [-35.5 mm, -30 mm], [-35.5 mm, -24.1 mm]])
+    r7 = polygon([[41 mm, -15.9 mm], [41 mm, -24.1 mm], [35.5 mm, -24.1 mm], [35.5 mm, -30 mm], [33.5 mm, -30 mm], [28 mm, -24.5 mm], [28 mm, -15.5 mm], [33.5 mm, -10 mm], [35.5 mm, -10 mm], [35.5 mm, -15.9 mm]])
+    r8 = polygon([[-41 mm, 15.9 mm], [-41 mm, 24.1 mm], [-35.5 mm, 24.1 mm], [-35.5 mm, 30 mm], [-33.5 mm, 30 mm], [-28 mm, 24.5 mm], [-28 mm, 15.5 mm], [-33.5 mm, 10 mm], [-35.5 mm, 10 mm], [-35.5 mm, 15.9 mm]])
+    r9 = polygon([[41 mm, 24.1 mm], [41 mm, 15.9 mm], [35.5 mm, 15.9 mm], [35.5 mm, 10 mm], [33.5 mm, 10 mm], [28 mm, 15.5 mm], [28 mm, 24.5 mm], [33.5 mm, 30 mm], [35.5 mm, 30 mm], [35.5 mm, 24.1 mm]])
+    r10 = polygon([[-41 mm, 55.9 mm], [-41 mm, 64.1 mm], [-35.5 mm, 64.1 mm], [-35.5 mm, 70 mm], [-33.5 mm, 70 mm], [-28 mm, 64.5 mm], [-28 mm, 55.5 mm], [-33.5 mm, 50 mm], [-35.5 mm, 50 mm], [-35.5 mm, 55.9 mm]])
+    r11 = polygon([[41 mm, 64.1 mm], [41 mm, 55.9 mm], [35.5 mm, 55.9 mm], [35.5 mm, 50 mm], [33.5 mm, 50 mm], [28 mm, 55.5 mm], [28 mm, 64.5 mm], [33.5 mm, 70 mm], [35.5 mm, 70 mm], [35.5 mm, 64.1 mm]])
+    c0 = rect(6 mm, 6 mm, center: [-34.8 mm, -74.8 mm], corner: 1.5 mm)
+    c1 = rect(6 mm, 6 mm, center: [-34.8 mm, 74.8 mm], corner: 1.5 mm)
+    c2 = rect(6 mm, 6 mm, center: [34.8 mm, -74.8 mm], corner: 1.5 mm)
+    c3 = rect(6 mm, 6 mm, center: [34.8 mm, 74.8 mm], corner: 1.5 mm)
+    c4 = rect(24 mm, 24 mm, center: [0 mm, -40 mm], corner: 1.5 mm)
+    c5 = rect(24 mm, 24 mm, center: [0 mm, 0 mm], corner: 1.5 mm)
+    c6 = rect(24 mm, 24 mm, center: [0 mm, 40 mm], corner: 1.5 mm)
+    c7 = rect(15 mm, 23 mm, center: [0 mm, -66 mm], corner: 1.5 mm)
+    c8 = rect(15 mm, 23 mm, center: [0 mm, 66 mm], corner: 1.5 mm)
+    c9 = rect(18 mm, 11 mm, center: [0 mm, -20 mm], corner: 1.5 mm)
+    c10 = rect(18 mm, 11 mm, center: [0 mm, 20 mm], corner: 1.5 mm)
+    c11 = rect(23 mm, 15 mm, center: [-26 mm, -40 mm], corner: 1.5 mm)
+    c12 = rect(23 mm, 15 mm, center: [26 mm, -40 mm], corner: 1.5 mm)
+    c13 = rect(23 mm, 15 mm, center: [-26 mm, 0 mm], corner: 1.5 mm)
+    c14 = rect(23 mm, 15 mm, center: [26 mm, 0 mm], corner: 1.5 mm)
+    c15 = rect(23 mm, 15 mm, center: [-26 mm, 40 mm], corner: 1.5 mm)
+    c16 = rect(23 mm, 15 mm, center: [26 mm, 40 mm], corner: 1.5 mm)
+    nucleos = repeat(circle(d: 8.5 mm), at: [[-20 mm, -60 mm], [-20 mm, -20 mm], [-20 mm, 20 mm], [-20 mm, 60 mm], [20 mm, -60 mm], [20 mm, -20 mm], [20 mm, 20 mm], [20 mm, 60 mm]])
+    perfil = fuera - nucleos - r0 - r1 - r2 - r3 - r4 - r5 - r6 - r7 - r8 - r9 - r10 - r11 - c0 - c1 - c2 - c3 - c4 - c5 - c6 - c7 - c8 - c9 - c10 - c11 - c12 - c13 - c14 - c15 - c16
+  }
+  // rough: forma tipica de perfil liviano ranura 8; el catalogo del proveedor manda
+  barra = extrude(seccion, largo)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

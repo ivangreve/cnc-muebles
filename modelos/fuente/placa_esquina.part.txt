@@ -1,0 +1,19 @@
+partdown 3
+part "Placa de esquina" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then coat
+  or made by waterjet
+  or made by plasma
+  // Une una pata, la viga lateral y el travesano, y sostiene el tope
+  sketch cara on xz(1430 mm) {
+    p = polygon([[720 mm, 736 mm], [860 mm, 736 mm], [942 mm, 654 mm], [942 mm, 440 mm], [1018 mm, 440 mm], [1018 mm, 690 mm], [1085 mm, 725 mm], [1085 mm, 785 mm], [1018 mm, 812 mm], [720 mm, 812 mm]], corner: 6 mm)
+  }
+  placa = extrude(cara, 6 mm)
+  a_ranuras = hole(placa.front, at: [[960 mm, 480 mm], [1000 mm, 480 mm], [960 mm, 610 mm], [1000 mm, 610 mm], [760 mm, 754 mm], [900 mm, 754 mm], [760 mm, 794 mm], [900 mm, 794 mm]], d: 9 mm)
+  a_puntas = hole(placa.front, at: [[960 mm, 674 mm], [1000 mm, 674 mm], [960 mm, 794 mm], [1000 mm, 794 mm]], d: 11 mm)
+  a_tope = hole(placa.front, at: [1056 mm, 755 mm], d: 9 mm)
+  frame t8 = axis(a_ranuras, at: placa.front)
+  frame t10 = axis(a_puntas, at: placa.front)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

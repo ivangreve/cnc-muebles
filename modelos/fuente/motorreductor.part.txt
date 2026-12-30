@@ -1,0 +1,23 @@
+partdown 3
+part "Motor con reductor 5:1" {
+  material "Aluminium and steel" (density: 5000 kg/m3)
+  color "#b4b9bf"
+  bought
+  designation "NEMA 23 lazo cerrado 3 Nm + planetario 5:1"
+  // Reductor planetario
+  sketch red on xy { p = rect(57 mm, 57 mm, corner: 5 mm) }
+  reductor = extrude(red, 60 mm)
+  sketch reb on xy { p = circle(d: 38 mm) }
+  reborde = extrude(reb, 2 mm, down: true)
+  sketch ej on xy { p = circle(d: 13.9 mm) }
+  eje = extrude(ej, 36 mm, down: true)
+  // Motor lazo cerrado
+  sketch mot on reductor.top { p = rect(57 mm, 57 mm, corner: 4 mm) }
+  motor = extrude(mot, 76 mm)
+  sketch enc on motor.top { p = rect(56 mm, 56 mm, corner: 8 mm) }
+  encoder = extrude(enc, 22 mm)
+  color motor.sides "#4a4f55"
+  roscas = hole(reductor.bottom, at: grid(center: [0, 0], count: [2, 2], step: [47.14 mm, 47.14 mm]), thread: "M5", depth: 10 mm)
+  mass 2600 g
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 3
+part "Varilla de la zapata" {
+  material "Aluminium" (density: 2700 kg/m3)
+  color "#d8dbde"
+  made by saw then thread
+  or bought
+  designation "Varilla 12 mm x 106 mm, M6 en las puntas"
+  sketch s on xy(909 mm) { p = circle(d: 12 mm) }
+  cuerpo = extrude(s, 106 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

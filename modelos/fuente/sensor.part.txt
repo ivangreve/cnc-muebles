@@ -1,0 +1,12 @@
+partdown 3
+part "Sensor inductivo M12" {
+  material "Brass" (density: 8000 kg/m3)
+  color "#c9b27a"
+  bought
+  designation "Sensor inductivo M12 PNP NC, 4 mm"
+  sketch s on xy { p = circle(d: 11.9 mm) }
+  cuerpo = extrude(s, 50 mm)
+  sketch n on xy(9 mm) { p = ngon(6, across: 17 mm) }
+  color cuerpo.bottom "#e2602f"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

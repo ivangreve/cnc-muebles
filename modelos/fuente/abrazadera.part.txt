@@ -1,0 +1,16 @@
+partdown 3
+part "Soporte de husillo 80 mm" {
+  material "Aluminium" (density: 2700 kg/m3)
+  color "#c6cace"
+  bought
+  designation "Soporte de aluminio para husillo 80 mm"
+  sketch s on xy(1015 mm) {
+    p = rect(130 mm, 112 mm, center: [0, -154.1 mm], corner: 6 mm) - circle(d: 80.1 mm, center: [0, -158.1 mm]) - rect(3 mm, 40 mm, center: [0, -212.7 mm])
+  }
+  cuerpo = extrude(s, 90 mm)
+  pasantes = hole(cuerpo.front, at: [[-52 mm, 1035 mm], [52 mm, 1035 mm], [-52 mm, 1085 mm], [52 mm, 1085 mm]], d: 9 mm)
+  // Roscas para las dos varillas de la zapata
+  a_varillas = hole(cuerpo.bottom, at: [[-56 mm, 177.7 mm], [56 mm, 177.7 mm]], thread: "M6", depth: 14 mm)
+  frame t8 = axis(pasantes, at: cuerpo.front)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

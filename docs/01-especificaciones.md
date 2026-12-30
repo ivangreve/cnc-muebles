@@ -5,13 +5,14 @@ Valores provisorios, hasta que termine la revisión del diseño.
 | Dato | Valor |
 | --- | --- |
 | Material para el que se diseñó | Melamina sobre MDP o MDF de 18 mm, y fibrofácil fino |
-| Placa máxima | 2750 x 1830 mm |
+| Placa máxima | 2750 x 1830 mm. Los 40 mm de cada borde quedan para las 11 prensas |
 | Recorrido a lo ancho (X) | 1850 mm |
 | Recorrido a lo largo (Y) | 2783 mm |
 | Recorrido vertical (Z) | 170 mm |
-| Espacio que ocupa la máquina sola | 2,5 x 3,5 m |
-| Espacio con el cerco | Unos 3,7 x 4,9 m, más el lugar para mover placas |
-| Peso | Unos 690 kg, sin el cerco |
+| Espacio que ocupa la máquina sola | 2,5 x 3,4 m |
+| Espacio con la jaula | 3,8 x 5,2 m, más 3 m adelante para entrar las placas y 1 m atrás para abrir el tablero |
+| Peso de la máquina | Unos 670 kg, sin tablero ni jaula |
+| Peso de la jaula | Unos 515 kg |
 | Motor de la fresa | 2,2 kW, con variador de entrada monofásica 220 V |
 | Estructura | Perfiles de aluminio atornillados, sin soldadura |
 | Placas de unión | Acero cortado por láser |

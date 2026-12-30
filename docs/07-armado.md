@@ -1,0 +1,532 @@
+# Armado paso a paso
+
+> [!WARNING]
+> **Borrador, todavía sin revisión de seguridad.** Lo de 220 V lo hace un electricista matriculado. El circuito de paradas, alguien con experiencia en seguridad de máquinas.
+
+## Antes de empezar
+
+### Medí el lugar y la electricidad
+
+Con su cerco ocupa unos 3,8 m x 5,2 m. Sumá 3 m adelante para entrar las placas, y 1 m atrás para abrir el tablero.
+
+Piso firme y nivelado. Fijate que las vigas de 3,2 m pasen por la puerta.
+
+Preguntale a un electricista matriculado si tu conexión de 220 V aguanta máquina y aspiradora juntas: pueden ser 6 kW.
+
+### Confirmá medidas con cada proveedor
+
+El modelo usa medidas típicas. Antes de cortar chapas, pedí el plano de perfiles, patines HGH20, reductor, husillo y borde sensible, y comparalos con las piezas.
+
+Hacé revisar el diseño por un técnico mecánico: nadie construyó todavía esta máquina.
+
+## Preparar las piezas
+
+### Pedí los perfiles cortados a medida
+
+_Lo hace un tercero._
+
+Llevá la tabla de cortes de la [lista de compras](06-compras.md). Tolerancia de 0,5 mm y puntas a 90°: los travesaños tienen que ser todos iguales.
+
+Si no hacen la rosca en las puntas, la hacés vos en el paso siguiente.
+
+### Pedí los paneles transparentes cortados
+
+_Lo hace un tercero._
+
+En una casa de acrílicos, con las medidas de la [lista de compras](06-compras.md) y los cantos lijados.
+
+### Roscá el soporte del husillo
+
+Dos M6 de 14 mm de hondo en la cara de abajo, a 112 mm entre sí. No pases de ahí: arriba están los agujeros de los M8.
+
+Piezas: Soporte de husillo 80 mm.
+
+### Roscá las puntas de los 4 perfiles
+
+M10 de 30 mm de hondo en los 4 agujeros de las esquinas de cada punta. Son 32.
+
+Aceite de corte, y media vuelta atrás cada dos.
+
+Piezas: Perfil 80x160.
+
+### Roscá patas y postes de esquina
+
+Los 6 largos de 586 mm y los 4 postes de 1990 mm, en una sola punta: 4 agujeros M10 de 30 mm. Los travesaños no llevan rosca.
+
+Piezas: Perfil 80x80.
+
+### Mandá a cortar por láser
+
+_Lo hace un tercero._
+
+Acero S235, con los archivos de [modelos/laser](../modelos/laser/README.md). Pedí la chapa plana.
+
+En 12,7 mm, que marquen los agujeros chicos y los hagan con mecha. Para la placa del cabezal va el STEP.
+
+Piezas: las placas de acero.
+
+### Pedí agujeros y roscas
+
+_Lo hace un tercero._
+
+Las roscas y medidas están en el modelo de cada pieza, dentro de `modelos/maquina/maquina.step`. Los agujeros de los pernos, con calisuar.
+
+Piezas: las placas de acero.
+
+### Pedí la pintura en polvo
+
+_Lo hace un tercero._
+
+Que tapen las roscas y las caras donde apoyan patines, guías y perfiles: la pintura ahí tuerce la máquina.
+
+Piezas: las placas de acero.
+
+### Pedí los agujeros
+
+_Lo hace un tercero._
+
+Las roscas y medidas están en el modelo de cada pieza, dentro de `modelos/maquina/maquina.step`. Los agujeros de los pernos, con calisuar.
+
+Piezas: las placas de acero.
+
+### Mandá a cortar por láser
+
+_Lo hace un tercero._
+
+Chapa de 2 mm. Si 3,2 m no entra en su máquina, en dos tramos.
+
+Piezas: Bandeja portacable.
+
+### Pedí el plegado
+
+_Lo hace un tercero._
+
+Con el mismo proveedor del láser.
+
+Piezas: Bandeja portacable.
+
+### Pedí la pintura en polvo
+
+_Lo hace un tercero._
+
+Pintura en polvo, del mismo color.
+
+Piezas: Bandeja portacable.
+
+### Mandá a cortar por láser
+
+_Lo hace un tercero._
+
+Chapa de 1,5 mm. Pedí uno derecho y uno izquierdo.
+
+Piezas: Carenado del motor.
+
+### Cortá las 2 varillas
+
+Aluminio redondo de 12 mm. Las dos iguales.
+
+Piezas: Varilla de la zapata.
+
+### Roscá las puntas
+
+Mecha de 5 mm y rosca M6, 15 mm de hondo en cada punta.
+
+Piezas: Varilla de la zapata.
+
+### Roscá los 10 postes angostos
+
+Solo los largos de 1990 mm, en una punta: 2 agujeros M10 de 30 mm. Los demás no llevan rosca.
+
+Piezas: Perfil 40x80.
+
+### Pedí los agujeros de los paneles
+
+_Lo hace un tercero._
+
+De 9 mm, como marca el plano. Más chicos lo rajan con el calor.
+
+Piezas: Panel transparente.
+
+### Encargá las 11 mordazas
+
+_Lo hace un tercero._
+
+Aluminio 6061, en un taller con sierra y fresadora, con el STEP. Tienen que ser de aluminio: si la fresa las toca, el acero la hace estallar.
+
+Piezas: Mordaza baja.
+
+### Pedí el panel con paso de cables
+
+_Lo hace un tercero._
+
+Es uno solo, para atrás del tablero: lleva además una ventana de 70 x 50 mm.
+
+Piezas: Panel transparente con paso de cables.
+
+## Armar
+
+### 1. Armá los pies de las 6 patas
+
+Atornillá cada placa a la punta roscada de la pata con 4 M10 x 25.
+
+Enroscá el pie M16 y dejá la contratuerca floja.
+
+### 2. Armá el costado derecho en el piso
+
+Acostalo sobre cartón, entre dos.
+
+Patas de las puntas al ras de la viga; la del medio, con su centro a 1600 mm de la punta de adelante. Largueros con su canto de abajo a 92 mm de la punta de abajo de las patas.
+
+Escuadras con M8 y tuerca T, apenas ajustadas.
+
+### 3. Armá el costado izquierdo en el piso
+
+Igual al otro, en espejo.
+
+### 4. Unilos con los travesaños de las puntas
+
+Puede caerse de costado: una persona sostiene cada lado hasta que estén los 6 travesaños.
+
+Cada costado pesa unos 75 kg. Levantalos entre dos o más, o con aparejo.
+
+Primero los altos 1, 5 y 9 (80x80), al ras de arriba de la viga. Después los 3 bajos (40x80).
+
+### 5. Agregá los otros 6 travesaños
+
+Centros a 390 mm uno del otro, medidos desde el primero; el 8 va a 385 mm del 7.
+
+Apoyá una regla larga a través: todos tienen que quedar al ras de las vigas.
+
+### 6. Atornillá las placas de esquina de adelante
+
+Antes, poné el tope de goma con su tuerca M8.
+
+4 M10 x 25 a la punta de la viga y 8 M8 con tuerca T. Las de atrás van después: por ahí entran los patines.
+
+### 7. Nivelá y escuadrá la mesa
+
+De esto depende la precisión de toda la máquina.
+
+1. Nivelá con los pies: las dos vigas a la misma altura, sin torsión. Cruzá dos hilos entre esquinas: tienen que apenas tocarse en el centro.
+
+2. Medí las dos diagonales por arriba. Que difieran menos de 1 mm.
+
+3. Recién ahí apretá todo: M8 a 20 N·m, M10 a 35 N·m, y las contratuercas de los pies.
+
+### 8. Atornillá las 4 guías del largo
+
+M5 x 20 con tuerca T en cada agujero. Limpiá la viga antes.
+
+Empezá por la de abajo a la derecha: alineala con hilo tenso o regla y apretá del centro hacia las puntas, a 6 N·m.
+
+La de arriba: paralela, con el comparador sobre un patín. Repetí del otro lado.
+
+### 9. Pasá los 8 patines desde atrás
+
+No los saques nunca de la guía sin su plástico: se caen las bolillas.
+
+Apoyá el plástico contra la punta de la guía y empujá el patín. Tienen que correr suave con un dedo.
+
+### 10. Colocá las cremalleras del largo
+
+Van en la ranura del medio de cada viga, con los dientes para arriba. M5 x 16 con tuerca T: la cabeza tiene que quedar dentro de su caja, para no rozar el piñón.
+
+Para la unión, prensá un pedazo de cremallera al revés sobre los dientes de las dos: así el paso no se corta.
+
+### 11. Cerrá con las placas de atrás
+
+Igual que adelante, con sus topes. Volvé a medir las diagonales.
+
+### 12. Colocá la cama de MDF
+
+Dejá las placas dos días en el taller antes.
+
+Primera placa: 27 M6 x 25 fresados con tuerca T, 3 por travesaño, con la cabeza 3 mm hundida.
+
+Segunda placa: tornillos 4 x 20 cada 40 cm, con la cabeza 8 mm hundida. Esta se gasta y se cambia.
+
+### 13. Uní las dos vigas del puente
+
+Sobre caballetes, bien planas y con las puntas al ras.
+
+4 placas de unión por abajo, con M8 x 16 y tuerca T.
+
+### 14. Poné guías, patines y cremallera del ancho
+
+Guías adelante, centradas: sobran 10 mm por punta. Alinealas como las otras.
+
+Pasá los 4 patines ahora: después las placas tapan las puntas.
+
+Cremallera arriba, con M5 x 16 y tuerca T.
+
+### 15. Atornillá las placas laterales
+
+8 M10 x 35 por lado, a las puntas roscadas. Antes, poné el tope chico adentro con su tuerca M6.
+
+Controlá con la escuadra: 90° entre placa y viga.
+
+### 16. Bajá el puente sobre los patines
+
+Pesa unos 115 kg y puede aplastarte una mano: usá aparejo, o cuatro personas.
+
+Primero juntá los patines a su lugar. Bajalo derecho y apoyá las vigas sobre 4 tacos de 150 mm puestos en la cama.
+
+4 M5 x 18 por patín, sin apretar. Sacá los tacos, corré el puente de punta a punta y apretá de a poco: si se frena, aflojá y repetí.
+
+### 17. Montá los dos motores del puente
+
+Piñón en el eje, con chaveta y fijador de roscas.
+
+M5 x 20 desde adentro. Bajá el motor hasta que el piñón apoye y dejá una hoja de papel de juego.
+
+Corré el puente a mano: sin puntos duros.
+
+### 18. Colocá carenados y bordes sensibles
+
+Los bordes tienen que frenar la máquina si toca a alguien: no los dejes para después.
+
+3 M5 x 12 por carenado: la llave entra por los agujeros de enfrente.
+
+Dos bordes por carenado, con 4 M4 x 12 y tuerca cada uno. Los dos largos, abajo del puente de punta a punta, con M5 x 12 y tuerca T.
+
+### 19. Prepará la placa del cabezal
+
+Dos escuadras atrás, con los M8 x 16 que traen. Arriba, la placa del motor con M8 x 25 y tuerca.
+
+### 20. Atornillala a los 4 patines
+
+M5 x 12, 16 en total. No uses más largos: hacen tope en el patín y no aprietan.
+
+Correla de lado a lado mientras apretás.
+
+### 21. Montá el motor del ancho
+
+Igual que los otros: piñón, 4 M5 x 16 y una hoja de papel de juego.
+
+### 22. Poné las guías verticales y sus patines
+
+M5 x 20, 7 por guía, a la placa roscada. Una primero, con escuadra; la otra, paralela con el comparador.
+
+Pasá dos patines en cada una y poneles cinta abajo para que no se salgan.
+
+### 23. Montá la placa del husillo con la tuerca
+
+En el banco: la tuerca a bolas en su soporte y el soporte a la placa, con M5 x 16 fresados. Enroscá el tornillo desde abajo; el collar queda abajo y es el freno de caída.
+
+Si la tuerca vino puesta en el tornillo, no la saques: se caen las bolillas.
+
+Después la placa a los patines: 16 M5 x 18. Es pesada: sostenela con un taco abajo.
+
+### 24. Fijá el tornillo a bolas arriba
+
+Placa superior con 4 M6 x 30.
+
+FK12 a las 4 roscas de la placa, con M4 x 20.
+
+Subí y bajá el eje a mano: si se pone duro, aflojá el FK12, dejalo acomodarse y apretá.
+
+### 25. Montá el motor vertical con freno
+
+Sin el freno, el husillo se cae al cortar la luz: comprobá que el eje esté trabado con el motor desconectado.
+
+4 separadores, acople de 12 a 8 mm y 4 M5 x 16. Que el acople no quede forzado.
+
+### 26. Montá el cabezal de fresado
+
+Todo el conjunto se cambia con 4 tornillos: los 2 pernos lo vuelven a su lugar.
+
+Soporte a la placa naranja con 4 M8 x 120. Metelo sobre los pernos y apretá 4 M8 x 25.
+
+Husillo desde arriba. Apretá el soporte parejo y sin forzar: si se deforma, se traban los rulemanes.
+
+### 27. Colocá la zapata de aspiración
+
+Un espárrago M6 x 20 en cada rosca de abajo del soporte, y ahí las varillas.
+
+Zapata con 2 M6 x 16. Pegá el cepillo en todo el borde: tiene que rozar la placa.
+
+Guía de manguera arriba, con 2 M5 x 20.
+
+### 28. Poné sensores y banderas
+
+Una bandera de acero en cada viga, a 75 mm de la punta de adelante. Lijá y pegá con epoxi de metal.
+
+Sensores M12: cara a 2 o 3 mm de lo que detectan. Hay uno por cada motor del puente, uno para el ancho y uno para la altura.
+
+### 29. Colgá paradas, bandejas y clips
+
+4 paradas de emergencia en la mesa, dos adelante y dos atrás: M5 x 16 con tuerca T.
+
+Bandeja del largo: 3 ángulos a las patas izquierdas, con M8 x 16. Bandeja del puente: 4 M8 arriba de la viga de atrás.
+
+6 clips impresos en el larguero izquierdo, para los cables fijos.
+
+### 30. Armá los 14 postes del cerco
+
+El cerco está para que nadie entre con la máquina en marcha: no la prendas sin él.
+
+Cada poste a su base con M10 x 30 fresados, desde abajo: 4 en las esquinas y 2 en los demás. La cabeza no puede asomar.
+
+### 31. Parálos y uní los travesaños
+
+Un poste suelto puede caerse encima de alguien: trabajen de a dos y empiecen por una esquina.
+
+Marcá el rectángulo en el piso con hilo: centros de esquina a 3600 x 4800 mm, diagonales de 6000 mm. La mesa va centrada a lo ancho.
+
+Travesaños con su canto de abajo a 1060 mm del piso, y el dintel de la puerta arriba de todo.
+
+### 32. Anclá las bases al piso
+
+Antes, averiguá si pasan caños, cables o losa radiante por ahí: un agujero puede ser grave.
+
+Postes a plomo. Mecha de widia de 12 mm, 85 mm de hondo; soplá el polvo con anteojos y barbijo.
+
+4 anclajes por base, a la fuerza que diga el fabricante. Hace falta hormigón sano de 12 cm o más.
+
+### 33. Atornillá los paneles por afuera
+
+Policarbonato abajo y malla arriba. 6 M8 x 14 con tuerca T por panel, con arandela en el policarbonato y sin aplastarlo.
+
+Que no quede ninguna abertura de más de 40 mm.
+
+### 34. Armá las dos hojas de la puerta
+
+Sobre el piso, con las diagonales iguales. Son iguales en espejo.
+
+Bisagras, manija y llave de la traba con M8 x 16 y tuerca T.
+
+### 35. Colgá las puertas entre dos
+
+Abren hacia afuera. Cada hoja pesa unos 45 kg: una persona la sostiene y otra atornilla.
+
+Dejá la misma luz arriba y abajo.
+
+### 36. Poné trabas, botonera y baliza
+
+Una traba por hoja, en el dintel: la llave tiene que entrar sin forzar. El botón verde de escape queda del lado de adentro.
+
+Botonera afuera, desde donde se ve toda la máquina. Desde adentro no se tiene que alcanzar el rearme.
+
+### 37. Colgá el tablero afuera del cerco
+
+Pesa 25 kg o más: entre dos.
+
+Va atrás, al travesaño del medio, con 4 M8 x 20 y tuerca T. Agujerealo vacío.
+
+La bandeja corta va de la mesa al cerco. Los cables pasan por la ventana del panel, que queda tapada por el tablero: poné prensacables.
+
+### 38. Pasá los cables, todo desenchufado
+
+Portacables: uno al largo, sobre la bandeja izquierda; otro al ancho, sobre el puente. La punta móvil va con un ángulo M6 a la parte que se mueve.
+
+Cables flexibles y mallados para husillo y motores, separados de los de sensores. Dejá una curva libre en cada punta y rotulá los dos extremos.
+
+Mové los tres ejes a mano: ningún cable tira ni se pellizca.
+
+### 39. Encargá el tablero a un electricista
+
+_Lo hace un tercero._
+
+Los 220 V pueden matar: esta parte la hace un electricista matriculado, incluida la línea nueva hasta la pared.
+
+Orden: llave general trabable, diferencial, térmica propia para el variador y otra para las fuentes. La aspiradora va en una línea aparte.
+
+El diferencial tiene que ser del tipo que pida el manual del variador: uno común puede no actuar o saltar solo.
+
+Tierra en estrella a mesa, puente, cabezal, motor, tablero y manguera de aspiración.
+
+Mostrale también el paso siguiente.
+
+### 40. Armá el circuito de parada
+
+De este circuito depende que la máquina pare: que lo haga y lo pruebe alguien con experiencia en seguridad de máquinas.
+
+Dos canales. Las paradas en serie, con un contacto NC en cada canal, van al relé de seguridad. Los bordes sensibles van a su entrada propia, según el manual del relé.
+
+Sumá en el mismo circuito las dos trabas de las puertas y la parada de la botonera, cada una con sus dos canales. Los bordes son de 8k2.
+
+Las trabas solo sueltan cuando el husillo ya paró, por el variador o un temporizador de seguridad.
+
+El relé corta dos contactores en serie, que alimentan las fuentes de los motores. Al husillo le ordena frenar por la entrada de paro del variador.
+
+Avisá también a la controladora, pero nunca uses solo el software para parar.
+
+Rearme con botón: soltar una parada no puede hacer arrancar nada.
+
+### 41. Conectá motores, sensores y husillo
+
+4 drivers a 36 V: corriente según la placa de cada motor, 1600 pulsos por vuelta en todos.
+
+Los dos motores del puente van a salidas separadas, cada uno con su sensor. Freno del eje vertical a 24 V, por un relé que lo suelta solo con los drivers listos.
+
+Sensores PNP NC a 24 V.
+
+Variador: 220 V, 400 Hz máximo, 120 Hz mínimo, y la corriente de la placa del husillo. Hacelo antes de prenderlo: con los valores de fábrica se quema.
+
+Nunca desconectes el husillo con el variador encendido.
+
+### 42. Probá las paradas sin fresa
+
+No sigas si algo de esta lista falla.
+
+Sin fresa y a baja velocidad, con el puente andando, probá de a una: cada una de las 5 paradas, cada uno de los 6 bordes y cada puerta. Los bordes, con un bloque de espuma en el recorrido, nunca con la mano.
+
+En marcha, las puertas no se tienen que poder abrir. Con una abierta, nada arranca. El botón de escape abre desde adentro y para todo.
+
+Cada vez: los motores quedan sin fuerza, el husillo frena, el cabezal no cae, y nada arranca solo al soltar. Desconectá un cable de cada circuito: también tiene que parar.
+
+Medí cuánto tarda en frenar el husillo: la puerta no puede soltar antes.
+
+Repetí esta prueba todas las semanas.
+
+### 43. Verificá sentido y medida de los ejes
+
+Con el puente en el medio, movelo de a 1 mm. Si los dos motores no van para el mismo lado, pará ya: invertí uno.
+
+Pulsos por mm con 1600 por vuelta: largo y ancho 84,88; vertical 320.
+
+Mové 2000 mm, abrí la puerta para cortar los motores, medí con cinta y corregí: valor nuevo = valor x pedido / medido.
+
+Límites por software: 2780 de largo, 1850 de ancho y 170 de alto.
+
+### 44. Escuadrá el puente con dos diagonales
+
+Activá la búsqueda de cero con dos motores en el largo.
+
+Con una mecha de 3 mm, a 3 mm de hondo, marcá 4 puntos en la cama: rectángulo de 1800 x 2400 mm. Cada diagonal tiene que dar 3000 mm.
+
+Si difieren, corregí el cero de un solo lado en 0,7 veces la diferencia y repetí. Buscá menos de 0,5 mm.
+
+### 45. Poné el husillo a plomo y aplaná la cama
+
+Desenchufá el husillo del variador apagado. Con el comparador en un brazo de 100 mm, girá a mano: menos de 0,1 mm de diferencia. Corregí con láminas de acero atrás de la placa naranja.
+
+Después rectificá toda la cama con la fresa de 25 mm, de a 0,5 mm. Antes, revisá que ningún tornillo quede a menos de 5 mm de la superficie.
+
+### 46. Hacé el primer corte en MDF
+
+Una fresa rota o una pieza suelta sale despedida: todos fuera del cerco, con anteojos y protección auditiva. Antes de rearmar, mirá que no quede nadie adentro.
+
+11 mordazas bien apretadas, que pisan 25 mm de placa. En el programa, dejá 40 mm de borde sin cortar y marcalas como zona prohibida. Las piezas, con puentes de 6 x 3 mm para que no se suelten.
+
+Compresión de 6 mm: 18000 rpm, 3000 mm/min, dos pasadas; la primera de 10 mm. Aspiración siempre prendida.
+
+Cortá un cuadrado de 500 mm y medilo: buscá menos de 0,3 mm de error.
+
+### 47. Pasá a melamina y subí de a poco
+
+El polvo de MDP hace mal y se prende: aspiración, barbijo P2 y matafuego a mano. Nunca la dejes cortando sola.
+
+Subí de a 500 mm/min, hasta 5000, mirando el canto. Si quema, avanzá más rápido; si vibra, bajá.
+
+Para el armario: probá primero la ranura del LED, de 18 x 7 mm, en un recorte con el perfil.
+
+### 48. Mantenela con esta rutina
+
+Cada día: vaciar la aspiradora, limpiar guías y cremalleras, revisar la fresa.
+
+Cada semana: probar paradas, bordes y puertas, revisar cables y mangueras.
+
+Cada mes: grasa en patines y tornillo, aceite fino en cremalleras, ajuste de tornillos y diagonales.
+
+Cortá la llave general y ponele candado antes de meter las manos.

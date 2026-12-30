@@ -1,0 +1,10 @@
+partdown 3
+part "Tope de goma chico" {
+  material "Rubber" (density: 1200 kg/m3)
+  color "#3a3d41"
+  bought
+  designation "Tope de goma 18x14 M6"
+  sketch s on xy { p = circle(d: 18 mm) }
+  goma = extrude(s, 14 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

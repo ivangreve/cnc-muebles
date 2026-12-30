@@ -1,0 +1,13 @@
+partdown 3
+part "Clip de cable" {
+  material "PETG"
+  color "#3aa0ad"
+  made by print(walls: 4, infill: 50)
+  or bought
+  // Se atornilla a la ranura con un M5 y tuerca T
+  sketch s on xz { p = rect(40 mm, 5 mm, center: [0, 2.5 mm]) + circle(d: 24 mm, center: [-8 mm, 13 mm]) - circle(d: 17 mm, center: [-8 mm, 14 mm]) - rect(11 mm, 14 mm, center: [-8 mm, 23 mm]) }
+  cuerpo = extrude(s, 14 mm, both: true)
+  a_perfil = hole(cuerpo.top.near([13 mm, 0, 5 mm]), at: [13 mm, 0], d: 5.5 mm)
+  frame print_bed = place(cuerpo.front, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

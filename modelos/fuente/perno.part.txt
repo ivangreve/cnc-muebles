@@ -1,0 +1,10 @@
+partdown 3
+part "Perno guia 8 mm" {
+  material "Hardened steel" (density: 7850 kg/m3)
+  color "#d3d7db"
+  bought
+  designation "ISO 2338 8 m6 x 24"
+  sketch s on xy { p = circle(d: 8 mm) }
+  cuerpo = extrude(s, 24 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

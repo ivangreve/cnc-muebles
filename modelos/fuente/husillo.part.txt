@@ -1,0 +1,20 @@
+partdown 3
+part "Husillo 2,2 kW" {
+  material "Steel" (density: 7850 kg/m3)
+  color "#9aa1a8"
+  bought
+  designation "Husillo 2,2 kW 220 V D80 aire ER20, 24000 rpm"
+  // Refrigerado por aire, pinza ER20
+  sketch s on xy(915 mm) { p = circle(d: 80 mm) }
+  cuerpo = extrude(s, 215 mm)
+  sketch t on cuerpo.top { p = circle(d: 78 mm) }
+  tapa = extrude(t, 22 mm)
+  sketch rj on tapa.top { p = spin(slot(from: [16 mm, 0], to: [32 mm, 0], width: 4 mm), count: 16) }
+  rejilla = cut(rj, depth: 6 mm)
+  sketch n on cuerpo.bottom { p = circle(d: 34 mm) }
+  tuerca = extrude(n, 25 mm)
+  color cuerpo.sides "#c9ced3"
+  color tapa.sides "#3e444a"
+  mass 5500 g
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

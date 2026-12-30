@@ -1,0 +1,17 @@
+partdown 3
+part "Placa de cambio de cabezal" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#e2602f"
+  made by laser then drill then thread then coat
+  or made by waterjet
+  or made by plasma
+  // Se cambia el cabezal entero con 4 tornillos; los pernos lo reubican
+  sketch cara on xz(85.4 mm) { p = rect(200 mm, 110 mm, center: [0, 1060 mm], corner: 8 mm) }
+  placa = extrude(cara, 12.7 mm)
+  a_soporte = hole(placa.front, at: [[-52 mm, 1035 mm], [52 mm, 1035 mm], [-52 mm, 1085 mm], [52 mm, 1085 mm]], thread: "M8")
+  a_cambio = hole(placa.front, at: [[-85 mm, 1020 mm], [85 mm, 1020 mm], [-85 mm, 1100 mm], [85 mm, 1100 mm]], d: 9 mm)
+  a_guias = hole(placa.front, at: [[-72 mm, 1060 mm], [72 mm, 1060 mm]], d: 8.02 mm)
+  frame t8 = axis(a_cambio, at: placa.front)
+  frame guias = axis(a_guias, at: placa.front)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

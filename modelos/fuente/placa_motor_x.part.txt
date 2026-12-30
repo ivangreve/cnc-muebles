@@ -1,0 +1,16 @@
+partdown 3
+part "Placa del motor X" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then coat
+  or made by waterjet
+  or made by plasma
+  sketch s on xy(1190 mm) { p = rect(160 mm, 120 mm, center: [0, 30 mm], corner: 8 mm) }
+  placa = extrude(s, 8 mm)
+  a_pinon = hole(placa.top, at: [0, 41.05 mm], d: 40 mm)
+  sketch aj on placa.top { p = repeat(slot(from: [0, -2 mm], to: [0, 2 mm], width: 5.5 mm), at: grid(center: [0, 41.05 mm], count: [2, 2], step: [47.14 mm, 47.14 mm])) }
+  a_motor = cut(aj)
+  a_escuadras = hole(placa.top, at: [[-50 mm, -5 mm], [50 mm, -5 mm], [-50 mm, 32 mm], [50 mm, 32 mm]], d: 9 mm)
+  frame eje_pinon = place(origin: [0, 41.05 mm, 1161.5 mm], z: [0, 0, 1], x: [0, -1, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

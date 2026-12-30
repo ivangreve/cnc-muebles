@@ -1,5 +1,7 @@
 # Puesta en marcha y calibración
 
+Es un resumen. El detalle está en los pasos 42 a 48 del [armado](07-armado.md).
+
 Háganlo entre dos: una persona maneja y la otra queda junto a una parada de emergencia, afuera del cerco.
 
 ## 1. Antes de mover nada
@@ -30,8 +32,8 @@ Si algo falla, se corta la energía y no se sigue.
 
 ## 4. Escuadra del puente
 
-1. Con un lápiz o una punta en lugar de la fresa, marcar un rectángulo de 1600 x 1200 mm.
-2. Medir las dos diagonales. Las dos tienen que dar 2000 mm.
+1. Con un lápiz o una punta en lugar de la fresa, marcar un rectángulo de 1800 x 2400 mm.
+2. Medir las dos diagonales. Las dos tienen que dar 3000 mm.
 3. Si difieren más de 0,5 mm, corregir el desfase entre los dos motores del eje largo y repetir.
 
 ## 5. Husillo a plomo
@@ -41,7 +43,7 @@ Con la energía cortada y bloqueada, fijar un comparador al husillo y girarlo **
 ## 6. Primera fresa
 
 1. Aplanar la base de sacrificio con pasadas de 0,5 mm como máximo.
-2. En un recorte, cortar un cuadrado de 100 x 100 mm.
+2. En un recorte, cortar un cuadrado de 500 x 500 mm.
 3. Medirlo y corregir el diámetro real de la fresa en el programa.
 
 ## Parámetros para empezar en melamina de 18 mm
@@ -53,7 +55,7 @@ Son un punto de partida prudente. Manda lo que indique el fabricante de la fresa
 | Fresa | Compresión de 6 mm, metal duro, 2 filos |
 | Vueltas | 18000 rpm |
 | Avance | 3000 mm/min |
-| Profundidad por pasada | 6 mm, y con fresa de compresión que la primera pase su tramo de corte ascendente |
+| Pasadas | Dos. La primera de 10 mm, para que la fresa de compresión pase su tramo de corte ascendente |
 | Entrada | En rampa, nunca en picada |
 
 Si el canto sale quemado, el avance es bajo para esas vueltas. Si vibra o se frena, bajen la profundidad.

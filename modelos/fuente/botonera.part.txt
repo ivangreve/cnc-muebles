@@ -1,0 +1,20 @@
+partdown 3
+part "Puesto de mando exterior" {
+  material "ABS"
+  color "#dcdfe1"
+  bought
+  designation "Botonera con parada de emergencia, rearme azul con llave y marcha verde"
+  // why: el rearme va afuera del cerco, donde no se llega desde adentro
+  sketch s on xz { p = rect(90 mm, 260 mm, corner: 8 mm) }
+  caja = extrude(s, 60 mm)
+  sketch h on caja.front { p = circle(d: 42 mm, center: [0, 75 mm]) }
+  hongo = extrude(h, 26 mm)
+  sketch a on caja.front { p = circle(d: 28 mm, center: [0, -5 mm]) }
+  rearme = extrude(a, 10 mm)
+  sketch v on caja.front { p = circle(d: 28 mm, center: [0, -75 mm]) }
+  marcha = extrude(v, 8 mm)
+  color hongo "#c62828"
+  color rearme "#2563b8"
+  color marcha "#2e9d57"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

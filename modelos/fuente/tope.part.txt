@@ -1,0 +1,11 @@
+partdown 3
+part "Tope de goma" {
+  material "Rubber" (density: 1200 kg/m3)
+  color "#3a3d41"
+  bought
+  designation "Tope de goma 30x30 M8"
+  sketch s on xy { p = circle(d: 30 mm) }
+  goma = extrude(s, 30 mm)
+  blando = fillet(edges(goma.top, goma.sides), 4 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

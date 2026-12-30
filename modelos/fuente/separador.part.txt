@@ -1,0 +1,12 @@
+partdown 3
+part "Separador hexagonal" {
+  material "Steel" (density: 7850 kg/m3)
+  color "#c3c7cb"
+  bought
+  designation "Separador M5 macho-hembra x 70"
+  sketch s on xy { p = ngon(6, across: 9 mm) }
+  cuerpo = extrude(s, 70 mm)
+  sketch r on xy { p = circle(d: 5 mm) }
+  espiga = extrude(r, 10 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

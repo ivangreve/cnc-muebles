@@ -1,0 +1,11 @@
+partdown 3
+part "Pinon de 20 dientes" {
+  material "C45 steel" (density: 7850 kg/m3)
+  color "#8b9299"
+  bought
+  designation "Pinon M1,5 Z20 ancho 15, eje 14"
+  param fase = 0 deg in -20..20 deg "Fase"
+  sketch s on xy { p = gear(20, module: 1.5 mm, backlash: 0.15 mm, turn: fase) - circle(d: 14 mm) }
+  dientes = extrude(s, 15 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

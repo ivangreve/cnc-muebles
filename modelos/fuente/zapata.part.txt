@@ -1,0 +1,18 @@
+partdown 3
+part "Zapata de aspiracion" {
+  material "PETG"
+  color "#3aa0ad"
+  made by print(walls: 4, infill: 40)
+  or made by laser then glue, material "Polycarbonate" (density: 1200 kg/m3)
+  or made by cnc_router, material "Polycarbonate" (density: 1200 kg/m3)
+  // Entra en una impresora de 220 mm; boca para manguera de 100 mm
+  sketch s on xy(903 mm) { p = rect(200 mm, 215 mm, center: [0, -222.5 mm], corner: 16 mm) - circle(d: 62 mm, center: [0, -158.1 mm]) - circle(d: 92 mm, center: [0, -265 mm]) }
+  placa = extrude(s, 6 mm)
+  sketch b on xy(903 mm) { p = circle(d: 100 mm, center: [0, -265 mm]) - circle(d: 92 mm, center: [0, -265 mm]) }
+  boca = extrude(b, 60 mm)
+  // Refuerzo al pie de la boca
+  union = fillet(edges(placa.top, boca, concave), 3 mm)
+  a_varillas = hole(placa.top, at: [[-56 mm, -177.7 mm], [56 mm, -177.7 mm]], d: 6.5 mm)
+  frame print_bed = place(placa.bottom, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

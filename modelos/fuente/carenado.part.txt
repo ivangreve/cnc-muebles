@@ -1,0 +1,26 @@
+partdown 3
+part "Carenado del motor" {
+  material "Sheet steel" (density: 7850 kg/m3)
+  color "#1f5f6b"
+  made by laser then bend then coat
+  or made by shear then bend
+  // Tapa motor, pinon y punto de atrape
+  sketch planta on xy(645 mm) { p = polygon([[1062.7 mm, -122 mm], [1250 mm, -122 mm], [1250 mm, 162 mm], [1062.7 mm, 162 mm]], corner: [0.5 mm, 12 mm, 12 mm, 0.5 mm]) }
+  caja = extrude(planta, 350 mm)
+  hueco = shell(open: caja.left + caja.bottom, wall: 1.5 mm)
+  // Ventilacion
+  sketch rejas on yz(1240 mm) { p = repeat(slot(from: [-40 mm, 0], to: [80 mm, 0], width: 8 mm), at: row(from: [0, 860 mm], to: [0, 960 mm], count: 6)) }
+  rejilla = cut(rejas, depth: 30 mm, both: true)
+  // Pestanas contra la placa
+  sketch pes on yz(1062.7 mm) { p = repeat(rect(30 mm, 24 mm), at: [[-106 mm, 833 mm], [146 mm, 735 mm], [146 mm, 960 mm]]) }
+  pestanas = extrude(pes, 1.5 mm)
+  // Fijacion con M5 a la placa, y agujeros de enfrente para meter la llave
+  sketch fij on yz(1062.7 mm) { p = repeat(circle(d: 5.5 mm), at: [[-100 mm, 833 mm], [140 mm, 735 mm], [140 mm, 960 mm]]) }
+  a_placa = cut(fij, depth: 5 mm, both: true)
+  sketch acc on yz(1250 mm) { p = repeat(circle(d: 12 mm), at: [[-100 mm, 833 mm], [140 mm, 735 mm], [140 mm, 960 mm]]) }
+  acceso = cut(acc, depth: 10 mm, both: true)
+  // Cuatro M4 por borde sensible, adelante y atras
+  sketch bor on xz { p = repeat(circle(d: 4.5 mm), at: grid(center: [1168 mm, 820 mm], count: [2, 2], step: [120 mm, 240 mm])) }
+  a_bordes = cut(bor)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,29 @@
+partdown 3
+part "Placa lateral del puente" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then drill then thread then coat
+  or made by waterjet
+  or made by plasma
+  // Acero de 12,7 mm (1/2 pulgada)
+  sketch cara on yz(1050 mm) {
+    p = polygon([[-130 mm, 640 mm], [170 mm, 640 mm], [170 mm, 1175 mm], [-54 mm, 1175 mm], [-54 mm, 1010 mm], [-130 mm, 850 mm]], corner: 18 mm)
+  }
+  placa = extrude(cara, 12.7 mm)
+  a_viga = hole(placa.right, at: [[20 mm, 1020 mm], [60 mm, 1020 mm], [100 mm, 1020 mm], [140 mm, 1020 mm], [20 mm, 1140 mm], [60 mm, 1140 mm], [100 mm, 1140 mm], [140 mm, 1140 mm]], d: 11 mm)
+  a_patines = hole(placa.right, at: [[-103 mm, 658 mm], [-67 mm, 658 mm], [-103 mm, 690 mm], [-67 mm, 690 mm], [107 mm, 658 mm], [143 mm, 658 mm], [107 mm, 690 mm], [143 mm, 690 mm], [-103 mm, 778 mm], [-67 mm, 778 mm], [-103 mm, 810 mm], [-67 mm, 810 mm], [107 mm, 778 mm], [143 mm, 778 mm], [107 mm, 810 mm], [143 mm, 810 mm]], d: 5.5 mm)
+  // Paso del pinon y ranuras para ajustar el juego con la cremallera
+  a_pinon = hole(placa.right, at: [20 mm, 735 mm], d: 46 mm)
+  sketch ajuste on placa.right { p = repeat(slot(from: [0, -2 mm], to: [0, 2 mm], width: 5.5 mm), at: grid(center: [20 mm, 735 mm], count: [2, 2], step: [47.14 mm, 47.14 mm])) }
+  a_motor = cut(ajuste)
+  a_sensor_y = hole(placa.right, at: [-100 mm, 735 mm], d: 12.3 mm)
+  a_sensor_x = hole(placa.right, at: [-36 mm, 1125 mm], d: 12.3 mm)
+  a_tope = hole(placa.right, at: [-36 mm, 1080 mm], d: 6.5 mm)
+  a_carenado = hole(placa.right, at: [[-100 mm, 833 mm], [140 mm, 735 mm], [140 mm, 960 mm]], thread: "M5")
+  frame t10 = axis(a_viga, at: placa.right)
+  frame t5 = axis(a_patines, at: placa.right)
+  frame eje_y = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame eje_x = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame eje_pinon = place(origin: [1022 mm, 20 mm, 735.05 mm], z: [1, 0, 0], x: [0, 0, -1])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

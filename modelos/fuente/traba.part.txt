@@ -1,0 +1,14 @@
+partdown 3
+part "Traba de seguridad de puerta" {
+  material "ABS"
+  color "#c62828"
+  bought
+  designation "Enclavamiento de seguridad con bloqueo, 24 V, 2 canales NC, liberacion de escape desde adentro"
+  // why: mantiene la puerta cerrada hasta que la fresa y los ejes paran; el boton verde abre desde adentro
+  sketch s on xy { p = rect(42 mm, 40 mm, corner: 4 mm) }
+  cuerpo = extrude(s, 120 mm)
+  sketch b on cuerpo.back { p = circle(d: 28 mm, center: [0, 45 mm]) }
+  escape = extrude(b, 14 mm)
+  color escape "#2e9d57"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

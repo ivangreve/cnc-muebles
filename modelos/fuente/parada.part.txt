@@ -1,0 +1,15 @@
+partdown 3
+part "Parada de emergencia" {
+  material "ABS" 
+  color "#f0c419"
+  bought
+  designation "Parada de emergencia con caja, 2 contactos NC, enclavada"
+  sketch s on xy { p = rect(72 mm, 72 mm, corner: 6 mm) }
+  caja = extrude(s, 50 mm)
+  sketch h on caja.top { p = circle(d: 40 mm) }
+  hongo = extrude(h, 22 mm)
+  redondo = fillet(edges(hongo.top, hongo.sides), 6 mm)
+  color hongo "#c62828"
+  color redondo "#c62828"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

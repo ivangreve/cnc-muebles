@@ -1,0 +1,21 @@
+partdown 3
+part "Placa del cabezal" {
+  material "S235 steel" (density: 7850 kg/m3, modulus: 210000 MPa, yield: 235 MPa, ultimate: 360 MPa)
+  color "#1f5f6b"
+  made by laser then drill then thread then coat
+  or made by waterjet
+  or made by plasma
+  // Acero 12,7 mm. Atras lleva los patines X, adelante las guias Z
+  sketch cara on xz(30 mm) { p = rect(200 mm, 447 mm, center: [0, 1148.5 mm], corner: 8 mm) }
+  placa = extrude(cara, 12.7 mm)
+  // Lugar para el soporte de la tuerca
+  sketch vent on placa.front { p = rect(64 mm, 256 mm, center: [0, 1134 mm], corner: 8 mm) }
+  ventana = cut(vent)
+  a_patines = hole(placa.front, at: [[-42 mm, 1004 mm], [-42 mm, 1036 mm], [-42 mm, 1124 mm], [-42 mm, 1156 mm], [-78 mm, 1004 mm], [-78 mm, 1036 mm], [-78 mm, 1124 mm], [-78 mm, 1156 mm], [42 mm, 1004 mm], [42 mm, 1036 mm], [42 mm, 1124 mm], [42 mm, 1156 mm], [78 mm, 1004 mm], [78 mm, 1036 mm], [78 mm, 1124 mm], [78 mm, 1156 mm]], d: 5.5 mm, counterbore_d: 9.5 mm, counterbore_depth: 5.5 mm)
+  a_guias = hole(placa.front, at: [[-75 mm, 965 mm], [-75 mm, 1025 mm], [-75 mm, 1085 mm], [-75 mm, 1145 mm], [-75 mm, 1205 mm], [-75 mm, 1265 mm], [-75 mm, 1325 mm], [75 mm, 965 mm], [75 mm, 1025 mm], [75 mm, 1085 mm], [75 mm, 1145 mm], [75 mm, 1205 mm], [75 mm, 1265 mm], [75 mm, 1325 mm]], thread: "M5")
+  a_escuadras = hole(placa.back, at: [[-50 mm, 1223 mm], [50 mm, 1223 mm], [-50 mm, 1260 mm], [50 mm, 1260 mm]], thread: "M8", depth: 11 mm)
+  a_superior = hole(placa.top, at: [[-85 mm, -36.35 mm], [-45 mm, -36.35 mm], [45 mm, -36.35 mm], [85 mm, -36.35 mm]], thread: "M6", depth: 20 mm)
+  frame desliza = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame eje_z = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

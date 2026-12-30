@@ -1,0 +1,11 @@
+partdown 3
+part "Borde sensible de seguridad" {
+  material "Foam rubber" (density: 300 kg/m3)
+  color "#f0b81c"
+  bought
+  designation "Borde sensible 150x40x310 mm, 8k2"
+  // Al apretarlo, corta el movimiento por el rele de seguridad
+  sketch s on xy { p = rect(150 mm, 40 mm, corner: [12 mm, 12 mm, 2 mm, 2 mm]) }
+  goma = extrude(s, 310 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 3
+part "Cepillo de la zapata" {
+  material "Nylon brush" (density: 300 kg/m3)
+  color "#4c545c"
+  bought
+  designation "Cepillo de nylon en tira 50 mm, 85 cm"
+  // Encierra viruta y tapa la fresa hasta la placa
+  sketch s on xy(851 mm) { a = rect(196 mm, 211 mm, center: [0, -222.5 mm], corner: 14 mm)
+    p = a - offset(a, -9 mm) }
+  pelo = extrude(s, 52 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 3
+part "Soporte con tuerca 1605" {
+  material "Aluminium" (density: 2700 kg/m3)
+  color "#d8dbde"
+  bought
+  designation "DSG16H con tuerca SFU1605"
+  sketch s on xy(1040 mm) { p = rect(52 mm, 40 mm, center: [0, -52.7 mm], corner: 2 mm) - circle(d: 16.2 mm, center: [0, -52.7 mm]) }
+  cuerpo = extrude(s, 40 mm)
+  roscas = hole(cuerpo.front, at: grid(center: [0, 1060 mm], count: [2, 2], step: [38 mm, 24 mm]), thread: "M5", depth: 12 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

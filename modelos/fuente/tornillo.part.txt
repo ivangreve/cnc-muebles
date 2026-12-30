@@ -1,0 +1,17 @@
+partdown 3
+part "Tornillo Allen" {
+  material "Steel" (density: 7850 kg/m3)
+  color "#8d939a"
+  bought
+  designation "DIN 912 8.8 M{d:mm} x {largo:mm}"
+  param d = 8 mm in 4..12 mm "Diametro"
+  param largo = 16 mm in 8..130 mm "Largo"
+  // Cabeza y cuerpo
+  sketch cabeza_p on xy { c = circle(d: d * 1.5) }
+  cabeza = extrude(cabeza_p, d)
+  sketch cuerpo_p on xy { c = circle(d: d) }
+  cuerpo = extrude(cuerpo_p, largo, down: true)
+  sketch hex_p on cabeza.top { h = ngon(6, across: d * 0.75) }
+  allen = cut(hex_p, depth: d * 0.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
